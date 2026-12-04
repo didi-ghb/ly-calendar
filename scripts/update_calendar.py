@@ -14,7 +14,6 @@
 import argparse, datetime as dt, hashlib, json, re, sys, time, urllib.request, urllib.parse
 
 API = "https://ly.govapi.tw/v2/meets"
-TERM = 11
 TZ = "Asia/Taipei"
 DELAY = 3.5          # LYAPI 要求請求間隔（實測約 3.4 秒以上）
 MAX_PAGES = 6        # 每頁 100 筆，依日期由新到舊；只需最近幾頁
@@ -29,7 +28,7 @@ def fetch_all(past_days):
     cutoff = (dt.date.today() - dt.timedelta(days=past_days)).isoformat()
     out, seen = [], set()
     for page in range(1, MAX_PAGES + 1):
-        q = urllib.parse.urlencode({"屆": TERM, "limit": 100, "page": page})
+        q = urllib.parse.urlencode({"limit": 100, "page": page})  # 不限屆期，依日期由新到舊
         req = urllib.request.Request(f"{API}?{q}", headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=60) as r:
             j = json.load(r)
@@ -213,7 +212,7 @@ def main():
     if not events:
         sys.exit("沒有取得任何事件，不覆寫既有檔案")
 
-    cals = {"all.ics": ("立法院會議（全部）", "第11屆立法院全部公開會議", events),
+    cals = {"all.ics": ("立法院會議（全部）", "立法院全部公開會議", events),
             "gongguang.ics": ("立法院會議｜公廣關注", "教文委員會全部＋機關或關鍵字相關（★）",
                               [e for e in events if e["gg"]]),
             "yuan.ics": ("立法院會議｜院會", "院會", [e for e in events if e["kind"] == "院會"]),
