@@ -17,22 +17,27 @@
 
 | 日曆 | 完整網址 |
 |---|---|
-| 公廣關注：教育及文化委員會全部會議，加上機關或會議事由與公共電視、文化部、國家通訊傳播委員會、數位發展部等相關的會議（標題前有 ★） | `https://didi-ghb.github.io/ly-calendar/gongguang.ics` |
+| 公廣關注（Taiwan Broadcasting System，TBS）：教育及文化委員會全部會議，加上機關為文化部、國家通訊傳播委員會、客家委員會，或會議事由提到公視、公共電視、公共媒體、客家電視、華視、TaiwanPlus 的會議（標題前有 ★） | `https://didi-ghb.github.io/ly-calendar/tbs.ics` |
 | 全部公開會議 | `https://didi-ghb.github.io/ly-calendar/all.ics` |
-| 院會 | `https://didi-ghb.github.io/ly-calendar/yuan.ics` |
+| 院會 | `https://didi-ghb.github.io/ly-calendar/plenary.ics` |
 | 朝野黨團協商 | `https://didi-ghb.github.io/ly-calendar/caucus.ics` |
 | 公聽會 | `https://didi-ghb.github.io/ly-calendar/hearing.ics` |
-| 內政委員會 | `https://didi-ghb.github.io/ly-calendar/committee-15.ics` |
-| 經濟委員會 | `https://didi-ghb.github.io/ly-calendar/committee-19.ics` |
-| 財政委員會 | `https://didi-ghb.github.io/ly-calendar/committee-20.ics` |
-| 教育及文化委員會 | `https://didi-ghb.github.io/ly-calendar/committee-22.ics` |
-| 交通委員會 | `https://didi-ghb.github.io/ly-calendar/committee-23.ics` |
-| 社會福利及衛生環境委員會 | `https://didi-ghb.github.io/ly-calendar/committee-26.ics` |
-| 程序委員會 | `https://didi-ghb.github.io/ly-calendar/committee-27.ics` |
-| 外交及國防委員會 | `https://didi-ghb.github.io/ly-calendar/committee-35.ics` |
-| 司法及法制委員會 | `https://didi-ghb.github.io/ly-calendar/committee-36.ics` |
+| 內政委員會 | `https://didi-ghb.github.io/ly-calendar/internal-administration.ics` |
+| 經濟委員會 | `https://didi-ghb.github.io/ly-calendar/economics.ics` |
+| 財政委員會 | `https://didi-ghb.github.io/ly-calendar/finance.ics` |
+| 教育及文化委員會 | `https://didi-ghb.github.io/ly-calendar/education-culture.ics` |
+| 交通委員會 | `https://didi-ghb.github.io/ly-calendar/transportation.ics` |
+| 社會福利及衛生環境委員會 | `https://didi-ghb.github.io/ly-calendar/social-welfare-environmental-hygiene.ics` |
+| 程序委員會 | `https://didi-ghb.github.io/ly-calendar/procedure.ics` |
+| 外交及國防委員會 | `https://didi-ghb.github.io/ly-calendar/foreign-affairs-defense.ics` |
+| 司法及法制委員會 | `https://didi-ghb.github.io/ly-calendar/judiciary-organic-laws.ics` |
 
-同一場會議可能同時出現在多份日曆中（例如教文委員會的會議在「公廣關注」與「教育及文化委員會」都有），同時訂閱會重複顯示，請擇一。委員會的代號或名稱若因換屆而改變，上表可能需要更新。
+同一場會議可能同時出現在多份日曆中（例如教文委員會的會議在「公廣關注」與「教育及文化委員會」都有），同時訂閱會重複顯示，請擇一。委員會的檔名是依立法院英文網站的名稱命名；換屆後若出現新委員會，檔名會暫時是 `committee-<代號>.ics`，上表可能需要更新。
+
+## 名詞說明
+
+- **公廣集團**（英文 Taiwan Broadcasting System, TBS）：公視基金會旗下的各電視台，目前包含公視、小公視、華視、客家電視台、台語台與 TaiwanPlus。原住民族電視台已於 2014 年脫離，由原住民族文化事業基金會經營，因此不在「公廣關注」範圍內。
+- 本日曆的「公廣關注」只是依機關與關鍵字做的簡單篩選，不代表會議一定討論公廣議題，也可能漏掉。
 
 ## 內容說明
 
