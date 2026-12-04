@@ -6,20 +6,33 @@
 
 ## 訂閱方式
 
-在電腦版 Google 日曆：左側「其他日曆」旁的 ＋ →「透過網址新增」，貼上下表其中一個網址，按「新增日曆」。要訂幾份就各加一次，每份是獨立日曆，可分別改顏色或隱藏。手機 App 沒有新增入口，但在電腦設定好後會同步顯示。
+1. 在**電腦版** Google 日曆，左側「其他日曆」旁點 ＋ →「透過網址新增」。
+2. 從下表複製你要的日曆的**完整網址**（整串，包含最後的 `.ics`），貼上後按「新增日曆」。
+3. 想訂幾份就各加一次；每份是獨立日曆，可分別改顏色或隱藏。手機 App 沒有新增入口，但在電腦設定好後會同步顯示。
 
-網址格式：`https://didi-ghb.github.io/ly-calendar/<檔名>`
+注意：
+- 要貼的是 `.ics` 檔的網址，不是 `https://didi-ghb.github.io/ly-calendar/` 這個首頁網址。
+- 下表網址是純文字，請整串選取複製；把網址貼進瀏覽器網址列只會下載檔案，不會訂閱。
+- 網址若顯示 404，通常是少打檔名或 `.ics`，或網站剛更新還沒生效，等幾分鐘再試。
 
-| 檔名 | 內容 |
+| 日曆 | 完整網址 |
 |---|---|
-| `all.ics` | 全部公開會議 |
-| `gongguang.ics` | 公廣關注：教育及文化委員會全部會議，加上機關或會議事由與公共電視、文化部、國家通訊傳播委員會、數位發展部等相關的會議（標題前有 ★） |
-| `yuan.ics` | 院會 |
-| `caucus.ics` | 朝野黨團協商 |
-| `hearing.ics` | 公聽會 |
-| `committee-<代號>.ics` | 各委員會（代號見 `index.txt`，例如 22 為教育及文化委員會） |
+| 公廣關注：教育及文化委員會全部會議，加上機關或會議事由與公共電視、文化部、國家通訊傳播委員會、數位發展部等相關的會議（標題前有 ★） | `https://didi-ghb.github.io/ly-calendar/gongguang.ics` |
+| 全部公開會議 | `https://didi-ghb.github.io/ly-calendar/all.ics` |
+| 院會 | `https://didi-ghb.github.io/ly-calendar/yuan.ics` |
+| 朝野黨團協商 | `https://didi-ghb.github.io/ly-calendar/caucus.ics` |
+| 公聽會 | `https://didi-ghb.github.io/ly-calendar/hearing.ics` |
+| 內政委員會 | `https://didi-ghb.github.io/ly-calendar/committee-15.ics` |
+| 經濟委員會 | `https://didi-ghb.github.io/ly-calendar/committee-19.ics` |
+| 財政委員會 | `https://didi-ghb.github.io/ly-calendar/committee-20.ics` |
+| 教育及文化委員會 | `https://didi-ghb.github.io/ly-calendar/committee-22.ics` |
+| 交通委員會 | `https://didi-ghb.github.io/ly-calendar/committee-23.ics` |
+| 社會福利及衛生環境委員會 | `https://didi-ghb.github.io/ly-calendar/committee-26.ics` |
+| 程序委員會 | `https://didi-ghb.github.io/ly-calendar/committee-27.ics` |
+| 外交及國防委員會 | `https://didi-ghb.github.io/ly-calendar/committee-35.ics` |
+| 司法及法制委員會 | `https://didi-ghb.github.io/ly-calendar/committee-36.ics` |
 
-同一場會議可能同時出現在多份日曆中（例如教文委員會的會議在 `gongguang.ics` 與 `committee-22.ics` 都有），同時訂閱會重複顯示，請擇一。
+同一場會議可能同時出現在多份日曆中（例如教文委員會的會議在「公廣關注」與「教育及文化委員會」都有），同時訂閱會重複顯示，請擇一。委員會的代號或名稱若因換屆而改變，上表可能需要更新。
 
 ## 內容說明
 
