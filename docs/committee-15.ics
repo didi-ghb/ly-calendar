@@ -1,0 +1,594 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ly-calendar//zh-TW//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:立法院會議｜內政委員會
+X-WR-CALDESC:內政委員會
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026100766-2026-10-08@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261008T090000
+DTEND;TZID=Asia/Taipei:20261008T120000
+SUMMARY:內政委員會第1次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：(當場推舉)委員\n時間：115/10/08 09:00-12:0
+ 0\n\n會議事由：\n選舉第11屆第6會期本會召集委員\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026100766/details?meetingDate=11
+ 5/10/08\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026100898-2026-10-14@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261014T090000
+DTEND;TZID=Asia/Taipei:20261014T173000
+SUMMARY:內政委員會第2次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：廖先翔委員\n時間：115/10/14 09:00-17:30\n\n
+ 會議事由：\n邀請原住民族委員會主任委員率同所屬及財
+ 團法人原住民族文化事業基金會董事長與財團法人原住
+ 民族語言研究發展基金會董事長列席報告業務概況(含上
+ 會期臨時提案辦理情形)，並備質詢。 【10月14日及15日二
+ 天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261008
+ 98/details?meetingDate=115/10/14\n會議影片：https://ivod.ly.gov.tw/De
+ mand/Meetvod?Meet=00962604576174675361\n11-6會期內政委員會業務報
+ 告【原民會】：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026100898/00621302120355061002.pdf\n11-6會期內政委員會業務報告
+ 【原文會】：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6100898/36000011300412629003.pdf\n11-6會期內政委員會業務報告【
+ 原語會】：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 0898/43011000661022356004.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY
+ -4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026100897-2026-10-15@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261015T090000
+DTEND;TZID=Asia/Taipei:20261015T173000
+SUMMARY:內政委員會第2次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：廖先翔委員\n時間：115/10/15 09:00-17:30\n\n
+ 會議事由：\n邀請原住民族委員會主任委員率同所屬及財
+ 團法人原住民族文化事業基金會董事長與財團法人原住
+ 民族語言研究發展基金會董事長列席報告業務概況(含上
+ 會期臨時提案辦理情形)，並備質詢。  【10月14日及15日
+ 二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 00897/details?meetingDate=115/10/15\n會議影片：https://ivod.ly.gov.tw
+ /Demand/Meetvod?Meet=00086877965160641860\n\n資料來源：LYAPI（OpenFu
+ n），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101966-2026-10-21@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261021T090000
+DTEND;TZID=Asia/Taipei:20261021T173000
+SUMMARY:內政委員會第3次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：李柏毅委員\n時間：115/10/21 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算關於內政部
+ 主管預算凍結案計12案。二、邀請內政部部長率同所屬列
+ 席報告業務概況(含上會期臨時提案辦理情形)，並備質詢
+ 。三、審查行政院函請審議「災害防救法部分條文修正
+ 草案」案。四、審查委員郭國文等19人擬具「災害防救法
+ 部分條文修正草案」案。五、審查委員傅崐萁等21人擬具
+ 「災害防救法部分條文修正草案」案。六、審查委員廖
+ 偉翔等19人擬具「災害防救法部分條文修正草案」案。七
+ 、審查委員鄭天財Sra Kacaw等18人擬具「災害防救法部分條
+ 文修正草案」案。八、審查委員許宇甄等20人擬具「災害
+ 防救法第二十二條條文修正草案」案。九、審查委員林
+ 倩綺等17人擬具「災害防救法第二十二條條文修正草案」
+ 案。十、審查委員葉元之等19人擬具「災害防救法第二十
+ 三條條文修正草案」案。十一、審查委員傅崐萁等18人擬
+ 具「災害防救法第二十三條條文修正草案」案。十二、
+ 審查委員蘇巧慧等17人擬具「災害防救法第四十條及第五
+ 十一條條文修正草案」案。【本次會議合併詢答，法案
+ 僅詢答】【第一案及第七案如未經各黨團簽署不復議同
+ 意書，則不予處理或審查】【10月21日及22日二天一次會
+ 】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101966/details?m
+ eetingDate=115/10/21\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod
+ ?Meet=00234327715524107549\n環境部書面報告：https://ppg.ly.gov.tw/
+ ppg/SittingAttachment/download/2026101966/PPGB60500_4000_20959_1151021_001
+ 6.pdf\n核安會書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment
+ /download/2026101966/PPGB60500_4000_20959_1151021_0017.docx\n人事總處
+ 書面報告_審查「災害防救法部分條文修正草案」：https:/
+ /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/02121460117901600
+ 002.pdf\n立法院第11屆第6會期內政委員會－內政部業務報
+ 告(口頭報告)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026101966/16020128010027139002.pdf\n立法院第11屆第6會期內政委
+ 員會－內政部業務報告(書面報告)：https://ppg.ly.gov.tw/ppg/S
+ ittingAttachment/download/2026101966/12904067814101002003.pdf\n1151021災
+ 害防救法部分條文修正草案立法院書面報告（法務部）
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/2330221
+ 6020000980002.pdf\n1151021經濟部立法院書面報告審查災害防救
+ 法：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/8220
+ 0160221010502002.pdf\n銓敘部書面報告-1151021：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026101966/40021122016010067002.pdf\n1151
+ 021-內政部主管115年度預算解凍案報告：https://ppg.ly.gov.tw/
+ ppg/SittingAttachment/download/2026101966/02131022501065003002.pdf\n「災
+ 害防救法部分條文希正草案」書面意見-原民會：https://pp
+ g.ly.gov.tw/ppg/SittingAttachment/download/2026101966/14020115026090209003
+ .pdf\n內政委員會書面報告-勞動部：https://ppg.ly.gov.tw/ppg/Si
+ ttingAttachment/download/2026101966/00130002122216680002.pdf\n115102122內
+ 政-災害防救法部分條文修正草案_書面報告(衛福部)：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/02003112216604
+ 800003.pdf\n1151021工程會書面報告：https://ppg.ly.gov.tw/ppg/Sitti
+ ngAttachment/download/2026101966/02021000120186005002.pdf\n農業部書面
+ 報告1151021 內政審查災法法部分條文修訂-修V3a：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026101966/58800202004011026003.
+ pdf\n1151021交通部報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026101966/00610102642402800004.pdf\n1151020-災害防救法部
+ 分條文修正草案書面報告：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026101966/24026000092128100002.pdf\n1151020 內政委員
+ 會審查災害防救法修法-書面報告(內政部消防署）：https:
+ //ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/0002012001270025
+ 6003.pdf\n1151021-內政-11-6-3-高金素梅委員-書面質詢-內政部
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/6106010
+ 0420031002002.pdf\n1151021-內政-11-6-3-丁學忠委員-書面質詢-內
+ 政部：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/1
+ 9126110004200023002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0
+ ；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101965-2026-10-22@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261022T090000
+DTEND;TZID=Asia/Taipei:20261022T173000
+SUMMARY:內政委員會第3次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：李柏毅委員\n時間：115/10/22 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算關於內政部
+ 主管預算凍結案計12案。二、邀請內政部部長率同所屬列
+ 席報告業務概況(含上會期臨時提案辦理情形)，並備質詢
+ 。三、審查行政院函請審議「災害防救法部分條文修正
+ 草案」案。四、審查委員郭國文等19人擬具「災害防救法
+ 部分條文修正草案」案。五、審查委員傅崐萁等21人擬具
+ 「災害防救法部分條文修正草案」案。六、審查委員廖
+ 偉翔等19人擬具「災害防救法部分條文修正草案」案。七
+ 、審查委員鄭天財Sra Kacaw等18人擬具「災害防救法部分條
+ 文修正草案」案。八、審查委員許宇甄等20人擬具「災害
+ 防救法第二十二條條文修正草案」案。九、審查委員林
+ 倩綺等17人擬具「災害防救法第二十二條條文修正草案」
+ 案。十、審查委員葉元之等19人擬具「災害防救法第二十
+ 三條條文修正草案」案。十一、審查委員傅崐萁等18人擬
+ 具「災害防救法第二十三條條文修正草案」案。十二、
+ 審查委員蘇巧慧等17人擬具「災害防救法第四十條及第五
+ 十一條條文修正草案」案。【本次會議合併詢答，法案
+ 僅詢答】【第一案及第七案如未經各黨團簽署不復議同
+ 意書，則不予處理或審查】【10月21日及22日二天一次會
+ 】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101965/details?m
+ eetingDate=115/10/22\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod
+ ?Meet=00459807352245446868\n人事總處書面報告_審查「災害防救
+ 法部分條文修正草案」：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026101965/0090170112203621002.pdf\n1151021災害防救法部
+ 分條文修正草案立法院書面報告（法務部）：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026101965/69028350012620000002.pdf
+ \n銓敘部書面報告-1151021：https://ppg.ly.gov.tw/ppg/SittingAttachm
+ ent/download/2026101965/0402011490020162002.pdf\n115102122內政-災害防
+ 救法部分條文修正草案_書面報告(衛福部)：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026101965/00240220013660166002.pdf\n\
+ n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102206-2026-11-04@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261104T090000
+DTEND;TZID=Asia/Taipei:20261104T173000
+SUMMARY:內政委員會第4次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：李柏毅委員\n時間：115/11/04 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算有關海洋委
+ 員會及所屬預算凍結書面報告案計7案。二、邀請海洋委
+ 員會主任委員率同所屬列席報告業務概況，並備質詢。
+ 三、審查116年度中央政府總預算案關於海洋委員會部分
+ 。四、審查116年度中央政府總預算案關於海洋委員會海
+ 巡署及所屬、海洋委員會海洋保育署、國家海洋研究院
+ 部分。五、審查116年度中央政府總預算案關於直轄市及
+ 縣市政府一般性補助款海洋委員會、海洋保育署部分。
+ 六、審查116年度中央政府總預算案附屬單位預算非營業
+ 部分關於海洋委員會主管特別收入基金－海洋污染防治
+ 基金。【詢答及處理，所列預算提案於115年10月30日(星期
+ 五)中午12時截止收件。】\n【11月4日、5日兩天一次會】\n
+ \n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102206/details?meetin
+ gDate=115/11/04\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet
+ =00296595611034425523\n海洋委員會主管115年度預算解凍報告：
+ https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102206/0125213304
+ 6012010002.pdf\n20261030-海洋委員會11-6業務報告：https://ppg.ly.
+ gov.tw/ppg/SittingAttachment/download/2026102206/15161502110200303003.pdf\
+ n海洋委員會主管116年度單位預算案暨附屬單位預算案報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102206/0001
+ 0122016035164004.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
+ 以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102917-2026-11-04@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261104T090000
+DTEND;TZID=Asia/Taipei:20261104T173000
+SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
+ 通、社會福利及衛生環境委員會第1次聯席會議【含秘密
+ 會議】
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：賴惠員委員\n時間：115/11/04 09:00-17:30\n\n
+ 會議事由：\n審查中華民國115年度中央政府總預算追加預
+ 算案。【（業經各黨團同意不提出復議），詢答】\n【預
+ 算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
+ 日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
+ 26102917/details?meetingDate=115/11/04\n會議影片：https://ivod.ly.gov
+ .tw/Demand/Meetvod?Meet=00001404159775404394\n11-6財七會聯席(115追
+ 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026102917/PPGB60500_2100_20977_1151029_0001.pdf\n
+ 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102917/02316110540263000002.pdf\n1104財
+ 政聯席-115年度追加預算案報告-農業部-完整：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026102917/00101210620061126002.pdf
+ \n11511041105內政部財政委員會與各委員會聯席書面報告：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/20006420225
+ 811100002.pdf\n115年追加預算報告：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026102917/08016902006001221002.pdf\n1151104_人事
+ 總處_115年度調整軍公教人員待遇準備報告：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026102917/00017253615392504002.pdf\n
+ 115年度追加預算書面報告-經濟部：https://ppg.ly.gov.tw/ppg/Si
+ ttingAttachment/download/2026102917/00701029610031021002.pdf\n115年度追
+ 加預算案-核安會書面報告：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026102917/16200100619030062003.pdf\n1151104財政-115年
+ 度追加預算書面報告書面報告(衛福部)：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026102917/03100001186207122002.pdf\n11511
+ 04交通部報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026102917/72060011300126231002.pdf\n115年度中央政府總預算追加
+ 預算案編列情形報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026102917/72070340162012310003.pdf\n\n資料來源：LYAPI（Ope
+ nFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102205-2026-11-05@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261105T090000
+DTEND;TZID=Asia/Taipei:20261105T173000
+SUMMARY:內政委員會第4次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：李柏毅委員\n時間：115/11/05 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算有關海洋委
+ 員會及所屬預算凍結書面報告案計7案。二、邀請海洋委
+ 員會主任委員率同所屬列席報告業務概況，並備質詢。
+ 三、審查116年度中央政府總預算案關於海洋委員會部分
+ 。四、審查116年度中央政府總預算案關於海洋委員會海
+ 巡署及所屬、海洋委員會海洋保育署、國家海洋研究院
+ 部分。五、審查116年度中央政府總預算案關於直轄市及
+ 縣市政府一般性補助款海洋委員會、海洋保育署部分。
+ 六、審查116年度中央政府總預算案附屬單位預算非營業
+ 部分關於海洋委員會主管特別收入基金－海洋污染防治
+ 基金。【詢答及處理，所列預算提案於115年10月30日(星期
+ 五)中午12時截止收件。】\n【11月4日、5日兩天一次會】\n
+ \n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102205/details?meetin
+ gDate=115/11/05\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet
+ =00920115046930267195\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
+ 以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102918-2026-11-05@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261105T090000
+DTEND;TZID=Asia/Taipei:20261105T173000
+SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
+ 通、社會福利及衛生環境委員會第1次聯席會議【含秘密
+ 會議】
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：林德福委員\n時間：115/11/05 09:00-17:30\n\n
+ 會議事由：\n審查中華民國115年度中央政府總預算追加預
+ 算案。【（業經各黨團同意不提出復議），處理】\n【預
+ 算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
+ 日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
+ 26102918/details?meetingDate=115/11/05\n會議影片：https://ivod.ly.gov
+ .tw/Demand/Meetvod?Meet=00564856889143193879\n11-6財七會聯席(115追
+ 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026102918/PPGB60500_2100_20977_1151029_0001.pdf\n
+ 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102918/6013209016210020002.pdf\n1151104財
+ 政-115年度追加預算書面報告書面報告(衛福部)：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026102918/20201110100360522002.
+ pdf\n115年度中央政府總預算追加預算案口頭報告-原民會
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0696412
+ 011120030002.pdf\n海洋委員會主管115年度追加預算案書面報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0320
+ 6101004295106002.pdf\n1151104財委會115年度中央政府總預算追加
+ 預算案財源籌措情形報告：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026102918/80005006101211326002.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110678-2026-11-11@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261111T090000
+DTEND;TZID=Asia/Taipei:20261111T173000
+SUMMARY:內政委員會第5次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：廖先翔委員\n時間：115/11/11 09:00-17:30\n\n
+ 會議事由：\n一、審查116年度中央政府總預算案關於警政
+ 署及所屬、中央警察大學、消防署及所屬、移民署、空
+ 中勤務總隊部分。二、審查116年度中央政府總預算案關
+ 於直轄市及縣市政府一般性補助款消防署及所屬、移民
+ 署、警政署及所屬部分。三、審查116年度中央政府總預
+ 算案附屬單位預算非營業部分關於內政部主管特別收入
+ 基金—新住民發展基金、警察消防海巡移民空勤人員及
+ 協勤民力安全基金。四、審查116年度中央政府總預算案
+ 附屬單位預算非營業部分關於內政部主管信託基金—在
+ 校學生獎學基金、誠園獎學基金、劉竹琛先生警察子女
+ 獎學基金。五、審查內政部函送財團法人義勇人員安全
+ 濟助基金會、財團法人警察學術研究基金會、財團法人
+ 義勇消防人員安全濟助基金會等3家財團法人116年度預算
+ 書案。【警政署、消防署部分預算以秘密會議進行審查
+ 】【僅詢答；相關預算提案於115年11月25日(星期三)中午12
+ 時前截止收件。】【11月11日及12日二天一次會】\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026110678/details?meetingDate=11
+ 5/11/11\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0087576
+ 3624900890569\n1151111-內政部主管116年度預算案報告(警政署
+ 等5機關)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110
+ 678/22070001116022011002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-
+ 4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110677-2026-11-12@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261112T090000
+DTEND;TZID=Asia/Taipei:20261112T173000
+SUMMARY:內政委員會第5次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：廖先翔委員\n時間：115/11/12 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算有關大陸委
+ 員會預算凍結書面報告案計2案。二、邀請大陸委員會主
+ 任委員及財團法人海峽交流基金會董事長列席報告業務
+ 概況，並備質詢。三、審查116年度中央政府總預算案關
+ 於大陸委員會部分。四、審查大陸委員會函送財團法人
+ 海峽交流基金會116年度預算書案。五、審查大陸委員會
+ 函送財團法人臺港經濟文化合作策進會116年度預算書案
+ 。【僅詢答；相關預算提案於115年12月3日(星期四)中午12
+ 時前截止收件。】【11月11日及12日二天一次會】\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026110677/details?meetingDate=11
+ 5/11/12\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0085590
+ 3862907159750\n1151112陸委會書面業務報告：https://ppg.ly.gov.tw/
+ ppg/SittingAttachment/download/2026110677/10921069090610102002.pdf\n115111
+ 2陸委會口頭業務報告：https://ppg.ly.gov.tw/ppg/SittingAttachment
+ /download/2026110677/14026001010203161003.pdf\n1151112陸委會116年度
+ 預算案報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6110677/61100161101002602004.pdf\n1151112陸委會115年度預算解凍報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110677/9176
+ 0101028026101005.pdf\n1151112海基會報告：https://ppg.ly.gov.tw/ppg/S
+ ittingAttachment/download/2026110677/6076020100021112006.pdf\n1151112策
+ 進會報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 0677/61611002062102620007.pdf\n陸委會- 1151112書面及口頭質詢回
+ 復：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110677/0420
+ 1016200015220002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
+ 以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110566-2026-11-16@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261116T090000
+DTEND;TZID=Asia/Taipei:20261116T173000
+SUMMARY:內政委員會第6次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：廖先翔委員\n時間：115/11/16 09:00-17:30\n\n
+ 會議事由：\n一、審查116年度中央政府總預算案關於行政
+ 院部分。二、審查116年度中央政府總預算案關於原住民
+ 族委員會、原住民族文化發展中心部分。三、審查116年
+ 度中央政府總預算案關於直轄市及縣市政府一般性補助
+ 款原住民族委員會、原住民族文化發展中心部分。四、
+ 審查116年度中央政府總預算案附屬單位預算非營業部分
+ 關於原住民族委員會主管作業基金—原住民族綜合發展
+ 基金。五、審查原住民族委員會函送財團法人原住民族
+ 文化事業基金會及財團法人原住民族語言研究發展基金
+ 會116年度預算書案。【僅詢答；相關預算提案於115年12月
+ 4日(星期五)中午12時前截止收件。】\n\n詳細頁：https://ppg
+ .ly.gov.tw/ppg/sittings/2026110566/details?meetingDate=115/11/16\n會議
+ 影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00180656497129790400\n
+ 116年預算報告-原民會：https://ppg.ly.gov.tw/ppg/SittingAttachment
+ /download/2026110566/60327206111201060002.pdf\n116年預算報告-原文
+ 會：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110566/0118
+ 1414260622911002.pdf\n116年預算報告-原語會：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026110566/52116651120801112003.pdf\n行
+ 政院116年度施政計畫及收支預算案報告：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026110566/29661120837911016002.pdf\n附
+ 件1至3(行政院116年度施政計畫及收支預算案報告)：https:/
+ /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110566/02100156166223160
+ 03.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110690-2026-11-18@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261118T090000
+DTEND;TZID=Asia/Taipei:20261118T173000
+SUMMARY:內政委員會第7次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：李柏毅委員\n時間：115/11/18 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算有關內政部
+ 主管預算凍結書面報告案計26案。二、審查116年度中央政
+ 府總預算案關於內政部部分。三、審查116年度中央政府
+ 總預算案關於國土管理署及所屬、國家公園署及所屬、
+ 建築研究所部分。四、審查116年度中央政府總預算案關
+ 於直轄市及縣市政府一般性補助款內政部、國家公園署
+ 及所屬、國土管理署及所屬部分。五、審查116年度中央
+ 政府總預算案附屬單位預算非營業部分關於內政部主管
+ 作業基金－營建建設基金、實施平均地權基金。六、審
+ 查116年度中央政府總預算案附屬單位預算非營業部分關
+ 於內政部主管特別收入基金－研發及產業訓儲替代役基
+ 金、國土永續發展基金。七、審查116年度中央政府總預
+ 算案附屬單位預算非營業部分關於內政部主管信託基金
+ －黃瑞景先生獎學基金、胡原洲女士獎(助)學基金部分。
+ 八、審查內政部函送財團法人二二八事件紀念基金會、
+ 財團法人威權統治時期國家不法行為被害者權利回復基
+ 金會、財團法人台灣建築中心、財團法人臺灣營建研究
+ 院、財團法人中央營建技術顧問研究社等5家財團法人116
+ 年度預算書案。九、審查內政部函送國家住宅及都市更
+ 新中心116年度預算書案。【詢答及處理，所列預算提案
+ 於115年11月13日(星期五)中午12時前截止收件。】【第一案
+ 所列預算凍結案，如經院會復議則不予處理。】【11月18
+ 日及19日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sit
+ tings/2026110690/details?meetingDate=115/11/18\n會議影片：https://ivo
+ d.ly.gov.tw/Demand/Meetvod?Meet=00779586357450127268\n1151118-內政部主
+ 管115年度預算解凍案報告：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026110690/71027242003106121002.pdf\n1151118-內政部主
+ 管116年度預算案報告(內政部等4機關)：https://ppg.ly.gov.tw/p
+ pg/SittingAttachment/download/2026110690/00617216016010629002.pdf\n1151118
+ -內政-11-6-7-王美惠委員-書面質詢-內政部：https://ppg.ly.gov
+ .tw/ppg/SittingAttachment/download/2026110690/12360211421202600002.pdf\n
+ 國土管理署立法院第11-6-7-王美惠委員-質詢答復(函)：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110690/24610210310000
+ 251002.pdf\n社會住宅包租代管業評鑑案書面回復資料(稿附
+ 件)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110690/380
+ 01102672040101003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
+ 以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110689-2026-11-19@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261119T090000
+DTEND;TZID=Asia/Taipei:20261119T173000
+SUMMARY:內政委員會第7次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：李柏毅委員\n時間：115/11/19 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算有關內政部
+ 主管預算凍結書面報告案計26案。二、審查116年度中央政
+ 府總預算案關於內政部部分。三、審查116年度中央政府
+ 總預算案關於國土管理署及所屬、國家公園署及所屬、
+ 建築研究所部分。四、審查116年度中央政府總預算案關
+ 於直轄市及縣市政府一般性補助款內政部、國家公園署
+ 及所屬、國土管理署及所屬部分。五、審查116年度中央
+ 政府總預算案附屬單位預算非營業部分關於內政部主管
+ 作業基金－營建建設基金、實施平均地權基金。六、審
+ 查116年度中央政府總預算案附屬單位預算非營業部分關
+ 於內政部主管特別收入基金－研發及產業訓儲替代役基
+ 金、國土永續發展基金。七、審查116年度中央政府總預
+ 算案附屬單位預算非營業部分關於內政部主管信託基金
+ －黃瑞景先生獎學基金、胡原洲女士獎(助)學基金部分。
+ 八、審查內政部函送財團法人二二八事件紀念基金會、
+ 財團法人威權統治時期國家不法行為被害者權利回復基
+ 金會、財團法人台灣建築中心、財團法人臺灣營建研究
+ 院、財團法人中央營建技術顧問研究社等5家財團法人116
+ 年度預算書案。九、審查內政部函送國家住宅及都市更
+ 新中心116年度預算書案。【詢答及處理，所列預算提案
+ 於115年11月13日(星期五)中午12時前截止收件。】【第一案
+ 所列預算凍結案，如經院會復議則不予處理。】【11月18
+ 日及19日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sit
+ tings/2026110689/details?meetingDate=115/11/19\n會議影片：https://ivo
+ d.ly.gov.tw/Demand/Meetvod?Meet=00945603003740769501\n\n資料來源：LYA
+ PI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111949-2026-11-30@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261130T090000
+DTEND;TZID=Asia/Taipei:20261130T173000
+SUMMARY:內政委員會第8次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：李柏毅委員\n時間：115/11/30 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算有關行政院
+ 預算凍結案計9案。二、處理115年度中央政府總預算有關
+ 客家委員會預算凍結書面報告案計3案。三、處理115年度
+ 中央政府總預算有關中央選舉委員會預算凍結書面報告
+ 案計3案。四、處理115年度中央政府總預算有關不當黨產
+ 處理委員會預算凍結書面報告案計2案。五、邀請客家委
+ 員會主任委員率同所屬及財團法人客家公共傳播基金會
+ 董事長列席報告業務概況，並備質詢。六、審查116年度
+ 中央政府總預算案關於客家委員會部分。七、審查116年
+ 度中央政府總預算案關於直轄市及縣市政府一般性補助
+ 款客家委員會部分。八、審查客家委員會函送財團法人
+ 客家公共傳播基金會116年度預算書案。九、邀請中央選
+ 舉委員會主任委員列席報告業務概況，並備質詢。十、
+ 審查116年度中央政府總預算案關於中央選舉委員會部分
+ 。十一、審查116年度中央政府總預算案關於不當黨產處
+ 理委員會部分。【本次會議綜合詢答；預算詢答及處理
+ ，所列預算提案於115年11月25日(星期三)中午12時截止收件
+ 。】【11月30日、12月2日二天一次會】\n\n詳細頁：https://p
+ pg.ly.gov.tw/ppg/sittings/2026111949/details?meetingDate=115/11/30\n會議
+ 影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00388508151919456744\n
+ 1151130-行政院115年度預算解凍報告：https://ppg.ly.gov.tw/ppg/S
+ ittingAttachment/download/2026111949/26809001192102621002.pdf\n11-6客家
+ 委員會業務及116年預算口頭報告：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026111949/62912108216600101003.pdf\n11-6客家委
+ 員會業務書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026111949/0126202861112020004.pdf\n11-6客家委員會及所屬116
+ 年度施政計畫暨收支預算案報告：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026111949/2808602012261061005.pdf\n11-6客家委
+ 員會116年度補(捐)助及委辧經費預算科目細部計畫說明表
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111949/6021168
+ 7200102812006.pdf\n中央選舉委員會-業務報告：https://ppg.ly.gov
+ .tw/ppg/SittingAttachment/download/2026111949/11220302020271601002.pdf\n
+ 中央選舉委員會-115年度中央政府總預算案凍結項目動支
+ 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111949/0
+ 6212101013007826003.pdf\n中央選舉委員會-116年施政計畫及收支
+ 預算案口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
+ ad/2026111949/10025122061327010004.pdf\n11-6客傳會-工作計畫暨收
+ 支預算案報告（口頭報告）：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026111949/10620467602112202002.pdf\n11-6客傳會-工
+ 作計畫暨收支預算案報告（書面報告）：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026111949/21806346007021261003.pdf\n11-6
+ 客傳會-業務報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/downl
+ oad/2026111949/25400416712617200004.pdf\n\n資料來源：LYAPI（OpenFun
+ ），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111948-2026-12-02@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261202T090000
+DTEND;TZID=Asia/Taipei:20261202T173000
+SUMMARY:內政委員會第8次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：李柏毅委員\n時間：115/12/02 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算有關行政院
+ 預算凍結案計9案。二、處理115年度中央政府總預算有關
+ 客家委員會預算凍結書面報告案計3案。三、處理115年度
+ 中央政府總預算有關中央選舉委員會預算凍結書面報告
+ 案計3案。四、處理115年度中央政府總預算有關不當黨產
+ 處理委員會預算凍結書面報告案計2案。五、邀請客家委
+ 員會主任委員率同所屬及財團法人客家公共傳播基金會
+ 董事長列席報告業務概況，並備質詢。六、審查116年度
+ 中央政府總預算案關於客家委員會部分。七、審查116年
+ 度中央政府總預算案關於直轄市及縣市政府一般性補助
+ 款客家委員會部分。八、審查客家委員會函送財團法人
+ 客家公共傳播基金會116年度預算書案。九、邀請中央選
+ 舉委員會主任委員列席報告業務概況，並備質詢。十、
+ 審查116年度中央政府總預算案關於中央選舉委員會部分
+ 。十一、審查116年度中央政府總預算案關於不當黨產處
+ 理委員會部分。【本次會議綜合詢答；預算詢答及處理
+ ，所列預算提案於115年11月25日(星期三)中午12時截止收件
+ 。】【11月30日、12月2日二天一次會】\n\n詳細頁：https://p
+ pg.ly.gov.tw/ppg/sittings/2026111948/details?meetingDate=115/12/02\n會議
+ 影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00067835637825221077\n
+ 11-6客家委員會及所屬116年度施政計畫暨收支預算案報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111948/1022106
+ 510206327004.pdf\n11-6客家委員會116年度補(捐)助及委辧經費
+ 預算科目細部計畫說明表：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026111948/17260056201163220005.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120393-2026-12-07@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261207T090000
+DTEND;TZID=Asia/Taipei:20261207T173000
+SUMMARY:內政委員會第9次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：廖先翔委員\n時間：115/12/07 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查116年度中央政府總預算案關於
+ 大陸委員會部分。二、繼續審查大陸委員會函送財團法
+ 人海峽交流基金會116年度預算書案。三、繼續審查大陸
+ 委員會函送財團法人臺港經濟文化合作策進會116年度預
+ 算書案。【處理預算提案】\n\n詳細頁：https://ppg.ly.gov.tw/
+ ppg/sittings/2026120393/details?meetingDate=115/12/07\n會議影片：http
+ s://ivod.ly.gov.tw/Demand/Meetvod?Meet=00433367125881031595\n\n資料來
+ 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+END:VCALENDAR

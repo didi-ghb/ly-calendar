@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ly-calendar//zh-TW//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:立法院會議｜司法及法制委員會
+X-WR-CALDESC:司法及法制委員會
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026100160-2026-10-08@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261008T090000
+DTEND;TZID=Asia/Taipei:20261008T120000
+SUMMARY:司法及法制委員會第1次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：當場推舉委員\n時間：115/10/08 09:00-12:00\
+ n\n會議事由：\n選舉第11屆第6會期本會召集委員\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026100160/details?meetingDate=11
+ 5/10/08\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026100885-2026-10-14@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261014T090000
+DTEND;TZID=Asia/Taipei:20261014T173000
+SUMMARY:司法及法制委員會第2次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：張雅琳委員\n時間：115/10/14 09:00-17:30\n\n
+ 會議事由：\n邀請法務部部長率所屬單位主管列席報告業
+ 務概況及立法計畫，並備質詢。\n【10月14日及15日兩天一
+ 次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026100885/det
+ ails?meetingDate=115/10/14\n會議影片：https://ivod.ly.gov.tw/Demand/M
+ eetvod?Meet=00536498429965121132\n11-6-2開會通知單及議事日程：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026100885/PPGB60500_4
+ 300_21074_1151012_0001.pdf\n立法院第11屆第6會期-法務部業務報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026100885/0012
+ 9000332160012002.pdf\n立法院第11屆第6會期-法務部立法計畫：
+ https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026100885/7903100226
+ 1310800003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立
+ 法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026100884-2026-10-15@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261015T090000
+DTEND;TZID=Asia/Taipei:20261015T173000
+SUMMARY:司法及法制委員會第2次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：張雅琳委員\n時間：115/10/15 09:00-17:30\n\n
+ 會議事由：\n邀請法務部部長率所屬單位主管列席報告業
+ 務概況及立法計畫，並備質詢。\n【10月14日及15日兩天一
+ 次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026100884/det
+ ails?meetingDate=115/10/15\n會議影片：https://ivod.ly.gov.tw/Demand/M
+ eetvod?Meet=00837087315455972327\n11-6-2開會通知單及議事日程：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026100884/PPGB60500_4
+ 300_21074_1151012_0001.pdf\n立法院第11屆第6會期-法務部業務報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026100884/0012
+ 3091641027200002.pdf\n立法院第11屆第6會期-法務部立法計畫：
+ https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026100884/9150050106
+ 0223001003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立
+ 法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101422-2026-10-21@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261021T090000
+DTEND;TZID=Asia/Taipei:20261021T173000
+SUMMARY:司法及法制委員會第3次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：陳昭姿委員\n時間：115/10/21 09:00-17:30\n\n
+ 會議事由：\n一、邀請法務部部長、農業部部長就「賄選
+ 查賄量化認定標準與對價關係」進行專題報告，並備質
+ 詢。\n二、邀請法務部部長、內政部警政署署長就「我國
+ 毒品防治政策與檢察官吸毒的法務部應對措施」進行專
+ 題報告，並備質詢。\n【10月21日及22日兩天一次會】\n\n
+ 詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101422/details?meetingD
+ ate=115/10/21\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
+ 0699445219692309258\n11-6-3開會通知單及議事日程：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026101422/PPGB60500_4300_21074_115
+ 1019_0001.pdf\n農業部書面報告1021司委會「賄選查賄量化認
+ 定標準與對價關係」：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026101422/83207101912206000002.pdf\n1151021法務部書面報告
+ (含附件)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101
+ 422/18761402200200640002.pdf\n1151021司法及法制委員會書面報告(
+ 警政署)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261014
+ 22/03120206050172018002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4
+ .0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101423-2026-10-22@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261022T090000
+DTEND;TZID=Asia/Taipei:20261022T173000
+SUMMARY:司法及法制委員會第3次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：陳昭姿委員\n時間：115/10/22 09:00-17:30\n\n
+ 會議事由：\n邀請銓敘部部長、法務部部長、農業部部長
+ 就「公務機關與公務人員於選舉期間違反公務人員行政
+ 中立法查辦情形」進行專題報告，並備質詢。\n【10月21
+ 日及22日兩天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sit
+ tings/2026101423/details?meetingDate=115/10/22\n會議影片：https://ivo
+ d.ly.gov.tw/Demand/Meetvod?Meet=00822647630365657769\n11-6-3開會通知
+ 單及議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026101423/PPGB60500_4300_21074_1151019_0001.pdf\n1151022-銓敘部書面
+ 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101423/0
+ 7011122016002022002.pdf\n農業部書面報告1022司委會「公務人員
+ 行政中立法查辦情形」：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026101423/70013110062200219002.pdf\n1151022法務部書面報
+ 告_選舉期間違反公務人員行政中立法查辦情形：https://pp
+ g.ly.gov.tw/ppg/SittingAttachment/download/2026101423/51220764170216611002
+ .pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
+ 公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102173-2026-10-28@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261028T090000
+DTEND;TZID=Asia/Taipei:20261028T173000
+SUMMARY:司法及法制委員會第4次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：張雅琳委員\n時間：115/10/28 09:00-17:30\n\n
+ 會議事由：\n一、邀請行政院人事行政總處人事長列席報
+ 告業務概況及立法計畫，並備質詢。\n二、處理115年度中
+ 央政府總預算關於行政院人事行政總處及所屬主管預算
+ 凍結項目共4案。【本案如經院會復議，則不予處理】\n
+ 三、審查116年度中央政府總預算案關於行政院人事行政
+ 總處及所屬主管收支部分。\n四、審查116年度中央政府總
+ 預算案附屬單位預算非營業部分關於行政院人事行政總
+ 處主管「中央公教人員急難救助基金」收支部分。\n      
+  【開會事由三、四僅進行詢答；預算提案於11月4日下午2
+ 時截止收件】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 02173/details?meetingDate=115/10/28\n會議影片：https://ivod.ly.gov.tw
+ /Demand/Meetvod?Meet=00997221226879220914\n11-6-4開會通知單及議事
+ 日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102173/P
+ PGB60500_4300_21074_1151022_0001.pdf\n行政院人事行政總處業務概
+ 況及立法計畫與116年度預算案報告：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026102173/81207012026007218002.pdf\n行政院
+ 人事行政總處暨所屬機構115年度單位預算解凍案報告：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102173/211001600002
+ 27285003.pdf\n中央公教人員急難救助基金116年度業務計畫及
+ 收支預算案口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026102173/20220070760362811004.pdf\n\n資料來源：LYAPI（Ope
+ nFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102812-2026-11-04@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261104T090000
+DTEND;TZID=Asia/Taipei:20261104T173000
+SUMMARY:司法及法制委員會第5次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/04 09:00-17:30\n\n
+ 會議事由：\n一、邀請考試院秘書長、考選部部長、銓敘
+ 部部長及公務人員保障暨培訓委員會主任委員列席報告
+ 業務概況及立法計畫，並備質詢。\n二、處理115年度中央
+ 政府總預算關於考試院及所屬主管預算凍結項目共7案。\
+ n三、審查116年度中央政府總預算案關於考試院及所屬主
+ 管收支部分。\n四、審查116年度中央政府總預算案附屬單
+ 位預算非營業部分關於考試院考選部主管「考選業務基
+ 金」收支部分。\n五、審查116年度中央政府總預算案附屬
+ 單位預算非營業部分關於考試院銓敘部主管「公務人員
+ 退休撫卹基金」收支部分。\n六、審查116年度中央政府總
+ 預算案附屬單位預算非營業部分關於考試院銓敘部主管
+ 「公教人員個人專戶制退撫儲金基金」收支部分。\n【開
+ 會事由三至六僅進行詢答；預算提案於11月11日下午2時截
+ 止收件】\n【11月4日及5日兩天一次會】\n\n詳細頁：https:/
+ /ppg.ly.gov.tw/ppg/sittings/2026102812/details?meetingDate=115/11/04\n會
+ 議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0082875646761554557
+ 2\n11-6-5開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026102812/PPGB60500_4300_21074_1151102_0001.pdf\n116
+ 年退撫基金及公教儲金口頭報告：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026102812/1011036000121223002.pdf\n考試院業
+ 務概況、立法計畫、115年度預算凍結案及116年度預算案
+ 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102812/1
+ 1006023206610612003.pdf\n1151104銓敘部暨基金管理局業務+115解
+ 凍+116預算報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download
+ /2026102812/03000192061211210004.pdf\n立法院第11屆第6會期考選部
+ 業務概況報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026102812/81264201302641493002.pdf\n保訓會第11屆第6會期業務概
+ 況報告(全)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026
+ 102812/18301032418634922002.pdf\n\n資料來源：LYAPI（OpenFun），CC-
+ BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102813-2026-11-05@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261105T090000
+DTEND;TZID=Asia/Taipei:20261105T173000
+SUMMARY:司法及法制委員會第5次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/05 09:00-17:30\n\n
+ 會議事由：\n一、邀請法務部部長、大陸委員會主任委員
+ 、司法院、外交部、內政部、國家安全局就「跨境鎮壓
+ 對我國民主法治及人民基本權利之侵害與法律防制機制
+ 」進行專題報告，並備質詢。\n二、處理115年度中央政府
+ 總預算關於法務部及所屬主管預算凍結項目共17案。【本
+ 案如經院會復議，則不予處理】\n【11月4日及5日兩天一
+ 次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102813/det
+ ails?meetingDate=115/11/05\n會議影片：https://ivod.ly.gov.tw/Demand/M
+ eetvod?Meet=00911071059955049712\n11-6-5開會通知單及議事日程：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102813/PPGB60500_4
+ 300_21074_1151102_0001.pdf\n1151105外交部_司法會立法院專題報
+ 告_「跨境鎮壓對我國民主法制及人民基本權利之侵害與
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102813/PPGB605
+ 00_4300_21040_1151105_0010.pdf\n1151105-國安局專題報告封面：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102813/14355210011006
+ 002002.pdf\n1151105-國安局專題報告內容：https://ppg.ly.gov.tw/pp
+ g/SittingAttachment/download/2026102813/24012111010006160003.pdf\n1151105-
+ 法務部書面報告-司委會跨境鎮壓專報：https://ppg.ly.gov.tw/
+ ppg/SittingAttachment/download/2026102813/7418610612220134002.pdf\n1151105
+ -法務部書面報告-115年度預算凍結事項報告：https://ppg.ly.
+ gov.tw/ppg/SittingAttachment/download/2026102813/41091141162203668003.pdf\
+ n陸委會-1105書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026102813/41348211024601168004.pdf\n1151105立法院司法及法
+ 制委員會專題報告 (內政部)：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026102813/02015175720100614002.pdf\n立法院115年11
+ 月5日專題報告(跨境鎮壓)-司法院：https://ppg.ly.gov.tw/ppg/Si
+ ttingAttachment/download/2026102813/0209206601001214002.pdf\n\n資料來
+ 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110450-2026-11-11@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261111T090000
+DTEND;TZID=Asia/Taipei:20261111T173000
+SUMMARY:司法及法制委員會第6次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：張雅琳委員\n時間：115/11/11 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查116年度中央政府總預算案關於
+ 行政院人事行政總處及所屬主管收支部分。\n二、繼續審
+ 查116年度中央政府總預算案附屬單位預算非營業部分關
+ 於行政院人事行政總處主管「中央公教人員急難救助基
+ 金」收支部分。\n【11月11日及12日兩天一次會】\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026110450/details?meetingDate=11
+ 5/11/11\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0052190
+ 4985749301549\n11-6-6開會通知單及議事日程：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026110450/PPGB60500_4300_21074_1151106_0
+ 001.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110451-2026-11-12@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261112T090000
+DTEND;TZID=Asia/Taipei:20261112T173000
+SUMMARY:司法及法制委員會第6次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：張雅琳委員\n時間：115/11/12 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算關於國家安
+ 全會議預算凍結項目共3案。【本案如經院會復議，則不
+ 予處理】\n二、繼續併案審查\n（一）考試院函請審議「
+ 公務人員考試法第四條、第五條及第二十八條條文修正
+ 草案」案。\n（二）台灣民眾黨黨團擬具「公務人員考試
+ 法第五條、第六條及第二十八條條文修正草案」案。\n（
+ 三）委員張宏陸等19人擬具「公務人員考試法第四條條文
+ 修正草案」案。\n（四）委員張雅琳等20人擬具「公務人
+ 員考試法第四條、第五條及第二十八條條文修正草案」
+ 案。\n（五）委員范雲等16人擬具「公務人員考試法第四
+ 條、第五條及第二十八條條文修正草案」案。\n（六）委
+ 員羅智強等17人擬具「公務人員考試法第四條、第五條及
+ 第二十八條條文修正草案」案。\n（七）委員邱鎮軍等18
+ 人擬具「公務人員考試法第四條、第五條及第二十八條
+ 條文修正草案」案。\n【11月11日及12日兩天一次會】\n\n
+ 詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026110451/details?meetingD
+ ate=115/11/12\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
+ 0592642579286393596\n11-6-6開會通知單及議事日程：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026110451/PPGB60500_4300_21074_115
+ 1106_0001.pdf\n1151112_考選部書面報告：https://ppg.ly.gov.tw/ppg/S
+ ittingAttachment/download/2026110451/10162152027101012002.pdf\n\n資料來
+ 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111105-2026-11-18@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261118T090000
+DTEND;TZID=Asia/Taipei:20261118T173000
+SUMMARY:司法及法制委員會第7次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/18 09:00-17:30\n\n
+ 會議事由：\n一、邀請法務部、司法院、法務部調查局、
+ 內政部警政署針對「刑事偵查拘提、搜索及扣押程序之
+ 合法性與人權保障—檢討誘騙搜索及違法取證之證據能
+ 力」進行專題報告，並備質詢。\n二、邀請法務部、司法
+ 院、銓敘部、行政院人事行政總處、公務人員保障暨培
+ 訓委員會針對「司法人員輪班制度與健康權保障之檢討
+ 」進行專題報告，並備質詢。\n【11月18日及19日兩天一次
+ 會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026111105/detail
+ s?meetingDate=115/11/18\n會議影片：https://ivod.ly.gov.tw/Demand/Meet
+ vod?Meet=00947817169151002415\n11-6-7開會通知單及議事日程：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111105/PPGB60500_4300
+ _21074_1151113_0001.pdf\n保訓會司法人員輪班制度與健康權保
+ 障之檢討專題報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026111105/11700997012266210002.pdf\n1151118司法院書面報告-
+ 司法人員輪班制度與健康權保障之檢討：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026111105/15301202162874071002.pdf\n司
+ 法人員輪班制度與健康權保障之檢討專題報告-銓敘部：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111105/64815502571
+ 720511002.pdf\n1151118司法及法制委員會書面報告(警政署)：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111105/125961245701
+ 00001002.pdf\n行政院人事行政總處_司法人員輪班制度與健
+ 康權保障之檢討：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
+ ad/2026111105/03705110021052164003.pdf\n1151118立法院司委會法務部
+ 專題報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 1105/21133111373277086002.pdf\n1151117司法院專題報告：https://ppg.
+ ly.gov.tw/ppg/SittingAttachment/download/2026111105/20912711083001060002.p
+ df\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
+ 公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111106-2026-11-19@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261119T090000
+DTEND;TZID=Asia/Taipei:20261119T173000
+SUMMARY:司法及法制委員會第7次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/19 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算關於立法院
+ 主管預算凍結項目共5案。【本案如經院會復議，則不予
+ 處理】\n二、審查116年度中央政府總預算案關於立法院主
+ 管收支部分。【預算提案於11月17日中午12時截止收件】\n
+ 【11月18日及19日兩天一次會】\n\n詳細頁：https://ppg.ly.gov.
+ tw/ppg/sittings/2026111106/details?meetingDate=115/11/19\n會議影片：h
+ ttps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00652648990659445158\n11-6-7開
+ 會通知單及議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026111106/PPGB60500_4300_21074_1151113_0001.pdf\n立法院主管
+ 116年度預算案口頭報告(全)：https://ppg.ly.gov.tw/ppg/SittingAtt
+ achment/download/2026111106/PPGB60500_4300_20929_1151118_0002.pdf\n\n資
+ 料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為
+ 準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026112556-2026-12-02@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261202T090000
+DTEND;TZID=Asia/Taipei:20261202T173000
+SUMMARY:司法及法制委員會第8次全體委員會議
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/02 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查116年度中央政府總預算案關於
+ 考試院及所屬主管收支部分。\n二、繼續審查116年度中央
+ 政府總預算案附屬單位預算非營業部分關於考試院考選
+ 部主管「考選業務基金」收支部分。\n三、繼續審查116年
+ 度中央政府總預算案附屬單位預算非營業部分關於考試
+ 院銓敘部主管「公務人員退休撫卹基金」收支部分。\n四
+ 、繼續審查116年度中央政府總預算案附屬單位預算非營
+ 業部分關於考試院銓敘部主管「公教人員個人專戶制退
+ 撫儲金基金」收支部分。\n五、繼續併案審查\n（一）考
+ 試院函請審議「公務人員考績法修正草案」案。\n（二）
+ 委員翁曉玲等17人擬具「公務人員考績法部分條文修正草
+ 案」案。\n【12月2日及3日兩天一次會】\n\n詳細頁：https:/
+ /ppg.ly.gov.tw/ppg/sittings/2026112556/details?meetingDate=115/12/02\n會
+ 議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0098264130728122051
+ 8\n11-6-8開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026112556/PPGB60500_4300_21074_1151127_0001.pdf\n115
+ 1202司法院書面報告-立法院審議考績法修正草案：https://p
+ pg.ly.gov.tw/ppg/SittingAttachment/download/2026112556/211126802000210002.
+ pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
+ 公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026112557-2026-12-03@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261203T090000
+DTEND;TZID=Asia/Taipei:20261203T173000
+SUMMARY:司法及法制委員會第8次全體委員會議
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/03 09:00-17:30\n\n
+ 會議事由：\n一、審查116年度中央政府總預算案關於法務
+ 部及所屬主管收支部分。\n二、審查116年度中央政府總預
+ 算案附屬單位預算非營業部分關於法務部主管「法務部
+ 矯正機關作業基金」收支部分。\n三、審查116年度中央政
+ 府總預算案附屬單位預算非營業部分關於法務部主管「
+ 毒品防制基金」收支部分。\n四、審查法務部函送財團法
+ 人臺灣更生保護會、財團法人福建更生保護會及財團法
+ 人犯罪被害人保護協會116年度預算書案。\n【僅進行詢答
+ ；預算提案於12月10日下午2時截止收件】\n【12月2日及3日
+ 兩天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 12557/details?meetingDate=115/12/03\n會議影片：https://ivod.ly.gov.tw
+ /Demand/Meetvod?Meet=00622949460957699293\n11-6-8開會通知單及議事
+ 日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026112557/P
+ PGB60500_4300_21074_1151127_0001.pdf\n116年度毒品防制基金預算案
+ 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026112557/0
+ 2269300220021002002.pdf\n116年度財團法人犯罪被害人保護協會
+ 預算報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 2557/00082002122402062003.pdf\n116年度福建更生保護會預算報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026112557/0260001
+ 0225070722004.pdf\n116年度臺灣更生保護會預算報告：https://pp
+ g.ly.gov.tw/ppg/SittingAttachment/download/2026112557/20601220020023027005
+ .pdf\n116年度矯正機關作業基金預算案報告：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026112557/27029200006120520006.pdf\n
+ 法務部主管財團法人116預算書面報告：https://ppg.ly.gov.tw/p
+ pg/SittingAttachment/download/2026112557/10209605020020202007.pdf\n法務
+ 部主管116年度施政計畫及收支預算案報告：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026112557/20610982200282000008.pdf\n\
+ n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
+END:VEVENT
+END:VCALENDAR

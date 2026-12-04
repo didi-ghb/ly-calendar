@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ly-calendar//zh-TW//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:立法院會議｜程序委員會
+X-WR-CALDESC:程序委員會
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026100879-2026-10-13@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261013T120000
+DTEND;TZID=Asia/Taipei:20261013T140000
+SUMMARY:程序委員會第1次會議
+LOCATION:紅樓201會議室
+DESCRIPTION:召集人：翁曉玲委員\n時間：115/10/13 12:00-14:00\n\n
+ 會議事由：\n審定本院第11屆第6會期第3次會議議事日程
+ 及人民請願案\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 00879/details?meetingDate=115/10/13\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101650-2026-10-20@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261020T120000
+DTEND;TZID=Asia/Taipei:20261020T140000
+SUMMARY:程序委員會第2次會議
+LOCATION:紅樓201會議室
+DESCRIPTION:召集人：（由在場推舉）委員\n時間：115/10/20 12:
+ 00-14:00\n\n會議事由：\n一、選舉第11屆第6會期本會召集委
+ 員  二、審定本院第11屆第6會期第4次會議議事日程及人
+ 民請願案\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101650/
+ details?meetingDate=115/10/20\n\n資料來源：LYAPI（OpenFun），CC-BY
+ -4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102707-2026-10-27@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261027T120000
+DTEND;TZID=Asia/Taipei:20261027T140000
+SUMMARY:程序委員會第3次會議
+LOCATION:紅樓201會議室
+DESCRIPTION:召集人：沈發惠委員\n時間：115/10/27 12:00-14:00\n\n
+ 會議事由：\n審定本院第11屆第6會期第5次會議議事日程
+ 及人民請願案\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 02707/details?meetingDate=115/10/27\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102920-2026-11-03@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261103T120000
+DTEND;TZID=Asia/Taipei:20261103T140000
+SUMMARY:程序委員會第4次會議
+LOCATION:紅樓201會議室
+DESCRIPTION:召集人：葛如鈞委員\n時間：115/11/03 12:00-14:00\n\n
+ 會議事由：\n審定本院第11屆第6會期第6次會議議事日程
+ 及人民請願案\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 02920/details?meetingDate=115/11/03\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110554-2026-11-10@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261110T120000
+DTEND;TZID=Asia/Taipei:20261110T140000
+SUMMARY:程序委員會第5次會議
+LOCATION:紅樓201會議室
+DESCRIPTION:召集人：沈發惠委員\n時間：115/11/10 12:00-14:00\n\n
+ 會議事由：\n審定本院第11屆第6會期第7次會議議事日程
+ 及人民請願案\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 10554/details?meetingDate=115/11/10\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111213-2026-11-17@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261117T120000
+DTEND;TZID=Asia/Taipei:20261117T140000
+SUMMARY:程序委員會第6次會議
+LOCATION:紅樓201會議室
+DESCRIPTION:召集人：葛如鈞委員\n時間：115/11/17 12:00-14:00\n\n
+ 會議事由：\n審定本院第11屆第6會期第8次會議議事日程
+ 及人民請願案\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 11213/details?meetingDate=115/11/17\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120302-2026-12-08@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261208T120000
+DTEND;TZID=Asia/Taipei:20261208T140000
+SUMMARY:程序委員會第7次會議
+LOCATION:紅樓201會議室
+DESCRIPTION:召集人：沈發惠委員\n時間：115/12/08 12:00-14:00\n\n
+ 會議事由：\n審定本院第11屆第6會期第10次會議議事日程
+ 及人民請願案\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 20302/details?meetingDate=115/12/08\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+END:VCALENDAR

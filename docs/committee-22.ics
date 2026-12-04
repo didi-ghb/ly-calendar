@@ -1,0 +1,625 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ly-calendar//zh-TW//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:立法院會議｜教育及文化委員會
+X-WR-CALDESC:教育及文化委員會
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026100767-2026-10-08@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261008T090000
+DTEND;TZID=Asia/Taipei:20261008T120000
+SUMMARY:教育及文化委員會第1次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：當場推舉委員\n時間：115/10/08 09:00-12:00\
+ n\n會議事由：\n選舉第11屆第6會期本會召集委員\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026100767/details?meetingDate=11
+ 5/10/08\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026100894-2026-10-15@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261015T090000
+DTEND;TZID=Asia/Taipei:20261015T173000
+SUMMARY:教育及文化委員會第2次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳培瑜委員\n時間：115/10/15 09:00-17:30\n\n
+ 會議事由：\n審查\n(一) 行政院函請審議「國民體育法修
+ 正草案」案。\n(二) 委員范雲等18人擬具「國民體育法第
+ 三十九條條文修正草案」案。\n(三) 委員林宜瑾等30人擬
+ 具「國民體育法第二十三條條文修正草案」案。\n(四) 委
+ 員莊瑞雄等16人擬具「國民體育法第三十條及第三十三條
+ 條文修正草案」案。\n(五) 台灣民眾黨黨團擬具「國民體
+ 育法第十八條及第四十四條條文修正草案」案。\n(六) 委
+ 員陳菁徽等16人擬具「國民體育法第二十五條條文修正草
+ 案」案。\n(七) 委員邱志偉等16人擬具「國民體育法第三
+ 十八條及第四十三條條文修正草案」案。\n(八) 委員陳瑩
+ 等17人擬具「國民體育法第三十八條條文修正草案」案。
+ \n(九) 委員何欣純等23人擬具「國民體育法增訂第十五條
+ 之一、第十七條之一及第十八條之一條文草案」案。\n(
+ 十) 委員林倩綺等23人擬具「國民體育法第六條、第七條
+ 及第九條條文修正草案」案。\n(十一) 委員林倩綺等22人
+ 擬具「國民體育法第十九條條文修正草案」案。\n（……
+ ………………………因系統字數限制，請詳見議事日程)\
+ n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026100894/details?meeti
+ ngDate=115/10/15\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Mee
+ t=00628105880863966582\n11-6-2議事日程：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026100894/PPGB60500_2300_21036_1151008_0001.pdf\n
+ 附件_國民體育法關係文書：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026100894/PPGB60500_2300_21036_1151008_0002.pdf\n11-6-2
+ 開會通知：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 0894/PPGB60500_2300_21036_1151012_0003.pdf\n1151015法務部書面報告-
+ 國民體育法修正草案條文：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026100894/10961020100480027002.pdf\n教育部國民體育
+ 法修正草案書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026100894/06908114291201020002.pdf\n更新教育部國民體育
+ 法修正草案書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026100894/0012908016214602003.pdf\n1151015教文-審議國民體
+ 育法修正草案_書面報告(衛福部)：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026100894/00091025006295801002.pdf\n\n資料來
+ 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101534-2026-10-21@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261021T090000
+DTEND;TZID=Asia/Taipei:20261021T173000
+SUMMARY:教育及文化委員會第3次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳培瑜委員\n時間：115/10/21 09:00-17:30\n\n
+ 會議事由：\n邀請教育部政務次長張廖萬堅列席就「從共
+ 融到共榮：我國普特融合教育政策推動與教育現場支持
+ 體系之檢討」進行專題報告，並備質詢。\n\n詳細頁：http
+ s://ppg.ly.gov.tw/ppg/sittings/2026101534/details?meetingDate=115/10/21\n
+ 會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0026066884306551
+ 9622\n11-6-3開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026101534/PPGB60500_2300_21036_1151016_0001.pdf\n11-6-3議事日
+ 程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101534/PPGB
+ 60500_2300_21036_1151016_0002.pdf\n1151021教文-我國普特融合教育
+ 政策推動與教育支持體系檢討書面報告：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026101534/72020000012461643002.pdf\n1151
+ 021教文會普特融合專報_教育部書面報告：https://ppg.ly.gov.
+ tw/ppg/SittingAttachment/download/2026101534/02121060110780002002.pdf\n115
+ 1021教文會普特融合專報_教育部口頭報告：https://ppg.ly.gov
+ .tw/ppg/SittingAttachment/download/2026101534/2321028002101600003.pdf\n115
+ 1021矯正署書面報告-教文-普特融合專案報告：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026101534/90165001200220039002.pdf
+ \n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
+ 告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101525-2026-10-22@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261022T090000
+DTEND;TZID=Asia/Taipei:20261022T173000
+SUMMARY:★交通、教育及文化委員會第1次聯席會議
+LOCATION:紅樓201會議室
+DESCRIPTION:召集人：林俊憲委員\n時間：115/10/22 09:00-17:30\n\n
+ 會議事由：\n審查行政院函送國家通訊傳播委員會委員提
+ 名名單，袁秀慧為委員並為主任委員，蕭蘋為委員並為
+ 副主任委員，王怡惠、游家牧、張春炎、張克豪及陳春
+ 木均為委員，請同意案。\n【10月19日（星期一）依序分
+ 別審查袁被提名人秀慧、蕭被提名人蘋及王被提名人怡
+ 惠；10月21日（星期三）、10月22日(星期四)依序分別審查
+ 游被提名人家牧、張被提名人春炎、張被提名人克豪及
+ 陳被提名人春木。】【10月19日、21日及22日三天一次會】
+ \n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101525/details?meet
+ ingDate=115/10/22\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Me
+ et=00201623414504424225\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0
+ ；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101535-2026-10-22@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261022T090000
+DTEND;TZID=Asia/Taipei:20261022T173000
+SUMMARY:教育及文化委員會第4次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：葉元之委員\n時間：115/10/22 09:00-17:30\n\n
+ 會議事由：\n邀請教育部部長鄭英耀、法務部、內政部警
+ 政署及衛生福利部列席就「毒品校園篩檢、毒品滲入校
+ 園現況及防制、科技查緝策略暨跨部會輔導戒治機制」
+ 進行專題報告，並備質詢\n\n詳細頁：https://ppg.ly.gov.tw/ppg
+ /sittings/2026101535/details?meetingDate=115/10/22\n會議影片：https:/
+ /ivod.ly.gov.tw/Demand/Meetvod?Meet=00388834359976489726\n11-6-4開會通
+ 知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101535/P
+ PGB60500_2300_21036_1151016_0001.pdf\n11-6-4議事日程：https://ppg.ly.
+ gov.tw/ppg/SittingAttachment/download/2026101535/PPGB60500_2300_21036_1151
+ 016_0002.pdf\n1151022法務部書面報告-校園反毒查緝：https://pp
+ g.ly.gov.tw/ppg/SittingAttachment/download/2026101535/60010602221000611002
+ .pdf\n1151022教文-毒品校園篩檢、毒品滲入校園現況及防制
+ 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 1535/21760021011800822002.pdf\n1151022教育及文化委員會-警政署
+ 專題報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 1535/12100912608214000002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY
+ -4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102172-2026-10-29@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261029T090000
+DTEND;TZID=Asia/Taipei:20261029T173000
+SUMMARY:教育及文化委員會第5次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳培瑜委員\n時間：115/10/29 09:00-17:30\n\n
+ 會議事由：\n邀請教育部部長鄭英耀列席報告業務概況，
+ 並備質詢。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261021
+ 72/details?meetingDate=115/10/29\n會議影片：https://ivod.ly.gov.tw/De
+ mand/Meetvod?Meet=00665637079131256137\n(教育部)1151022口頭報告：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102172/26200190010
+ 029021002.pdf\n1151022教文會校園反毒專題報告_教育部書面報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102172/0061
+ 9020109217021003.pdf\n【書面報告】立法院第11屆第6會期教育
+ 部業務概況報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
+ ad/2026102172/01800215268040012002.pdf\n【口頭報告】立法院第11
+ 屆第6會期教育部業務概況報告：https://ppg.ly.gov.tw/ppg/Sitti
+ ngAttachment/download/2026102172/0100218002621881003.pdf\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026103027-2026-11-02@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261102T090000
+DTEND;TZID=Asia/Taipei:20261102T173000
+SUMMARY:教育及文化委員會第6次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：葉元之委員\n時間：115/11/02 09:00-17:30\n\n
+ 會議事由：\n一、 邀請國立故宮博物院院長蕭宗煌列席
+ 報告業務概況，並備質詢。\n二、 審查116年度中央政府
+ 總預算案有關國立故宮博物院單位預算案。\n三、 審查11
+ 6年度中央政府總預算案有關國立故宮博物院主管故宮文
+ 物藝術發展基金附屬單位預算案。\n【僅進行詢答；預算
+ 提案請於11月23日中午12時前提出】\n\n詳細頁：https://ppg.l
+ y.gov.tw/ppg/sittings/2026103027/details?meetingDate=115/11/02\n會議影
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00455472538775361230\n11-
+ 6-6開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026103027/PPGB60500_2300_21036_1151030_0001.pdf\n11-6-6議事日程：htt
+ ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103027/PPGB60500_230
+ 0_21036_1151102_0006.pdf\n1-1故宮_第11-6會期業務報告：https://pp
+ g.ly.gov.tw/ppg/SittingAttachment/download/2026103027/00152003431120860002
+ .pdf\n1-2故宮_第11-6會期預算報告：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026103027/01120030068280722003.pdf\n2故宮_第11-
+ 6會期業務報告暨預算報告_簡報：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026103027/08331610053622000004.pdf\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102917-2026-11-04@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261104T090000
+DTEND;TZID=Asia/Taipei:20261104T173000
+SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
+ 通、社會福利及衛生環境委員會第1次聯席會議【含秘密
+ 會議】
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：賴惠員委員\n時間：115/11/04 09:00-17:30\n\n
+ 會議事由：\n審查中華民國115年度中央政府總預算追加預
+ 算案。【（業經各黨團同意不提出復議），詢答】\n【預
+ 算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
+ 日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
+ 26102917/details?meetingDate=115/11/04\n會議影片：https://ivod.ly.gov
+ .tw/Demand/Meetvod?Meet=00001404159775404394\n11-6財七會聯席(115追
+ 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026102917/PPGB60500_2100_20977_1151029_0001.pdf\n
+ 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102917/02316110540263000002.pdf\n1104財
+ 政聯席-115年度追加預算案報告-農業部-完整：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026102917/00101210620061126002.pdf
+ \n11511041105內政部財政委員會與各委員會聯席書面報告：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/20006420225
+ 811100002.pdf\n115年追加預算報告：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026102917/08016902006001221002.pdf\n1151104_人事
+ 總處_115年度調整軍公教人員待遇準備報告：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026102917/00017253615392504002.pdf\n
+ 115年度追加預算書面報告-經濟部：https://ppg.ly.gov.tw/ppg/Si
+ ttingAttachment/download/2026102917/00701029610031021002.pdf\n115年度追
+ 加預算案-核安會書面報告：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026102917/16200100619030062003.pdf\n1151104財政-115年
+ 度追加預算書面報告書面報告(衛福部)：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026102917/03100001186207122002.pdf\n11511
+ 04交通部報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026102917/72060011300126231002.pdf\n115年度中央政府總預算追加
+ 預算案編列情形報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026102917/72070340162012310003.pdf\n\n資料來源：LYAPI（Ope
+ nFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026103033-2026-11-04@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261104T090000
+DTEND;TZID=Asia/Taipei:20261104T173000
+SUMMARY:★教育及文化委員會第7次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：葉元之委員\n時間：115/11/04 09:00-17:30\n\n
+ 會議事由：\n一、邀請文化部部長李遠列席報告業務概況
+ ，並備質詢。\n二、審查116年度中央政府總預算案有關文
+ 化部及所屬單位預算案。\n三、審查116年度中央政府總預
+ 算案有關直轄市及縣市政府一般性補助款文化部主管部
+ 分預算案。\n四、審查116年度中央政府總預算案有關文化
+ 部主管國立文化機構作業基金附屬單位預算案。\n五、審
+ 查116年度中央政府總預算案有關文化部主管文化發展基
+ 金附屬單位預算案。\n六、審查116年度行政法人國家表演
+ 藝術中心、文化內容策進院、國家電影及視聽文化中心
+ 預算案。\n七、審查115年度中央政府總預算有關文化部主
+ 管預算解凍案13案。\n【僅進行詢答；第二至第六案預算
+ 提案請於11月25日中午12時前提出】\n\n詳細頁：https://ppg.l
+ y.gov.tw/ppg/sittings/2026103033/details?meetingDate=115/11/04\n會議影
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00457076315598170893\n11-
+ 6-7開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026103033/PPGB60500_2300_21036_1151030_0001.pdf\n11-6-7議事日程：htt
+ ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103033/PPGB60500_230
+ 0_21036_1151102_0002.pdf\n11-6-7開會通知(新增議程）：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026103033/PPGB60500_2300_21036_
+ 1151102_0003.pdf\n11-6-7議事日程(新增議程)：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026103033/PPGB60500_2300_21036_1151102_00
+ 04.pdf\n文化部預算解凍案：https://ppg.ly.gov.tw/ppg/SittingAttach
+ ment/download/2026103033/PPGB60500_2300_21036_1151102_0005.pdf\n文化部
+ 業務概況報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026103033/37106520013100320002.pdf\n115年度預算凍結項目動支報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103033/3510
+ 051281006042003.pdf\n116 年度文化部監督之行政法人預算編列
+ 情形報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 3033/00020336442250111004.pdf\n116年度中央政府總預算案文化部
+ 及所屬單位預算報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026103033/01000702621401530005.pdf\n116年度文化發展基金
+ 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 3033/02593100160217025006.pdf\n116年度國立文化機構作業基金書
+ 面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610303
+ 3/10026047312715005007.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.
+ 0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102918-2026-11-05@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261105T090000
+DTEND;TZID=Asia/Taipei:20261105T173000
+SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
+ 通、社會福利及衛生環境委員會第1次聯席會議【含秘密
+ 會議】
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：林德福委員\n時間：115/11/05 09:00-17:30\n\n
+ 會議事由：\n審查中華民國115年度中央政府總預算追加預
+ 算案。【（業經各黨團同意不提出復議），處理】\n【預
+ 算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
+ 日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
+ 26102918/details?meetingDate=115/11/05\n會議影片：https://ivod.ly.gov
+ .tw/Demand/Meetvod?Meet=00564856889143193879\n11-6財七會聯席(115追
+ 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026102918/PPGB60500_2100_20977_1151029_0001.pdf\n
+ 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102918/6013209016210020002.pdf\n1151104財
+ 政-115年度追加預算書面報告書面報告(衛福部)：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026102918/20201110100360522002.
+ pdf\n115年度中央政府總預算追加預算案口頭報告-原民會
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0696412
+ 011120030002.pdf\n海洋委員會主管115年度追加預算案書面報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0320
+ 6101004295106002.pdf\n1151104財委會115年度中央政府總預算追加
+ 預算案財源籌措情形報告：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026102918/80005006101211326002.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026103028-2026-11-05@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261105T090000
+DTEND;TZID=Asia/Taipei:20261105T173000
+SUMMARY:教育及文化委員會第8次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：葉元之委員\n時間：115/11/05 09:00-17:30\n\n
+ 會議事由：\n一、邀請國家科學及技術委員會主任委員吳
+ 誠文列席報告業務概況，並備質詢。\n二、審查116年度中
+ 央政府總預算案有關國家科學及技術委員會及所屬單位
+ 預算案。\n三、審查116年度中央政府總預算案有關行政院
+ 主管行政院國家科學技術發展基金附屬單位預算案。\n四
+ 、審查116年度中央政府總預算案有關國家科學及技術委
+ 員會主管科學園區管理局作業基金附屬單位預算案。\n五
+ 、審查116年度行政法人國家災害防救科技中心及國家太
+ 空中心預算案。\n【僅進行詢答；預算提案請於11月26日
+ 中午12時前提出】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/
+ 2026103028/details?meetingDate=115/11/05\n會議影片：https://ivod.ly.g
+ ov.tw/Demand/Meetvod?Meet=00460323833736038134\n11-6-8開會通知單：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/PPGB60500_23
+ 00_21036_1151030_0001.pdf\n11-6-8議事日程：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026103028/PPGB60500_2300_21036_1151030_0002.pd
+ f\n11-6國科會業務報告(書面)：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026103028/62120910001016040002.pdf\n116年度國科會
+ 主管預算書面報告(含附錄)：https://ppg.ly.gov.tw/ppg/SittingAtt
+ achment/download/2026103028/01604141004021062003.pdf\n116年度科發基
+ 金書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6103028/14006200222067181004.pdf\n116年度園區作業基金預算案書
+ 面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610302
+ 8/0130248510621006005.pdf\n116年度災防科技中心預算報告：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/042021106310321
+ 06006.pdf\n116年度太空中心預算編列情形報告：https://ppg.ly.
+ gov.tw/ppg/SittingAttachment/download/2026103028/13030066612002614007.pdf\
+ n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
+ 告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110562-2026-11-11@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261111T090000
+DTEND;TZID=Asia/Taipei:20261111T173000
+SUMMARY:教育及文化委員會第9次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳培瑜委員\n時間：115/11/11 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查\n(一)委員柯志恩等18人擬具「
+ 偏遠地區學校教育發展條例第八條條文修正草案」案。\n
+ (二)委員魯明哲等24人擬具「偏遠地區學校教育發展條例
+ 第十六條條文修正草案」案。\n(三)委員馬文君等17人擬
+ 具「偏遠地區學校教育發展條例第十六條及第十九條條
+ 文修正草案」案。\n(四)委員盧縣一等20人擬具「偏遠地
+ 區學校教育發展條例第八條、第十二條及第二十一條條
+ 文修正草案」案。\n(五)委員伍麗華Saidhai‧Tahovecahe等16人
+ 擬具「偏遠地區學校教育發展條例部分條文修正草案」
+ 案。\n(六)委員陳雪生等20人擬具「偏遠地區學校教育發
+ 展條例第八條條文修正草案」案。\n(七)委員陳雪生等20
+ 人擬具「偏遠地區學校教育發展條例第十八條條文修正
+ 草案」案。\n(八)台灣民眾黨黨團擬具「偏遠地區學校教
+ 育發展條例第七條及第八條條文修正草案」案。\n(九)委
+ 員翁曉玲等17人擬具「偏遠地區學校教育發展條例第五條
+ 條文修正草案」案。\n(十)委員洪孟楷等16人擬具「偏遠
+ 地區學校教育發展條例第八條條文修正草案」案。\n(十
+ 一)委員許宇甄等18人擬具「偏遠地區學校教育發展條例
+ 第八條條文修正草案」案。\n(十二)委員萬美玲等16人擬
+ 具「偏遠地區學校教育發展條例第八條條文修正草案」
+ 案。\n(十三)委員黃建賓等16人擬具「偏遠地區學校教育
+ 發展條例第八條條文修正草案」案。\n(十四)委員廖偉翔
+ 等17人擬具「偏遠地區學校教育發展條例第八條條文修正
+ 草案」案。\n(十五)委員郭昱晴等18人擬具「偏遠地區學
+ 校教育發展條例部分條文修正草案」案。\n(十六)委員羅
+ 廷瑋等16人擬具「偏遠地區學校教育發展條例第八條條文
+ 修正草案」案。\n(十七)委員范雲等16人擬具「偏遠地區
+ 學校教育發展條例部分條文修正草案」案。\n(十八)委員
+ 林倩綺等23人擬具「偏遠地區學校教育發展條例第八條條
+ 文修正草案」案。\n(十九)委員徐欣瑩等16人擬具「偏遠
+ 地區學校教育發展條例部分條文修正草案」案。\n(二十)
+ 台灣民眾黨黨團擬具「偏遠地區學校教育發展條例第二
+ 十一條條文修正草案」案。\n(二十一)委員徐巧芯等20人
+ 擬具「偏遠地區學校教育發展條例第七條及第八條條文
+ 修正草案」案。\n(二十二)委員蔡春綢等19人擬具「偏遠
+ 地區學校教育發展條例第二十一條條文修正草案」案。\n
+ (二十三)委員翁曉玲等16人擬具「偏遠地區學校教育發展
+ 條例第七條條文修正\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sitti
+ ngs/2026110562/details?meetingDate=115/11/11\n會議影片：https://ivod.
+ ly.gov.tw/Demand/Meetvod?Meet=00594286809867973281\n11-6-9開會通知單
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110562/PPGB605
+ 00_2300_21036_1151106_0001.pdf\n11-6-9議事日程：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026110562/PPGB60500_2300_21036_1151106_00
+ 02.pdf\n附件_偏遠地區學校教育發展條例關係文書：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110562/PPGB60500_2300_210
+ 36_1151106_0003.pdf\n1151111逐條審查_偏遠條例法立委提案條文
+ 對照表：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611056
+ 2/02138126010102016002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.
+ 0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110563-2026-11-12@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261112T090000
+DTEND;TZID=Asia/Taipei:20261112T173000
+SUMMARY:教育及文化委員會第9次全體委員會議
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：陳培瑜委員\n時間：115/11/12 09:00-17:30\n\n
+ 會議事由：\n一、審查116年度中央政府總預算案有關教育
+ 部及所屬單位預算案。\n二、審查116年度中央政府總預算
+ 案有關直轄市及縣市政府一般性補助款教育部主管部分
+ 預算案。\n三、審查116年度中央政府總預算案有關教育部
+ 主管47所國立大學校院校務基金、國立臺灣大學附設醫院
+ 作業基金、國立成功大學附設醫院作業基金、國立陽明
+ 交通大學附設醫院作業基金、教育部所屬機構作業基金
+ 、國立高級中等學校校務基金、學產基金、私立高級中
+ 等以上學校退場基金附屬單位預算案。\n四、審查115年度
+ 中央政府總預算有關教育部主管預算解凍案29案。\n【第
+ 一至三案僅進行詢答，預算提案請於11月23日中午12時前
+ 提出；第四案其中9案，如未經各黨團簽署不復議同意書
+ ，則不予審查】\n【11月11日及11月12日二天一次會】\n\n詳
+ 細頁：https://ppg.ly.gov.tw/ppg/sittings/2026110563/details?meetingDate
+ =115/11/12\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0023
+ 3180915087451115\n11-6-9開會通知單：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026110563/PPGB60500_2300_21036_1151106_0001.pdf\n11-
+ 6-9議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6110563/PPGB60500_2300_21036_1151106_0002.pdf\n附件_教育部主管預
+ 算解凍案關係文書：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026110563/PPGB60500_2300_21036_1151106_0003.pdf\n口頭報告：htt
+ ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110563/0001219101627
+ 8016002.pdf\n116年度業務計畫及收支預算案報告：https://ppg.l
+ y.gov.tw/ppg/SittingAttachment/download/2026110563/18110001412210016003.pd
+ f\n116年度施政計畫及歲入歲出預算案報告：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026110563/16268021031110011004.pdf\n1
+ 15年度教育部主管預算解凍報告：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026110563/12131020600181148005.pdf\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111220-2026-11-16@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261116T090000
+DTEND;TZID=Asia/Taipei:20261116T173000
+SUMMARY:教育及文化委員會第10次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：葉元之委員\n時間：115/11/16 09:00-17:30\n\n
+ 會議事由：\n一、邀請運動部部長李洋列席報告業務概況
+ ，並備質詢。\n二、審查116年度中央政府總預算案有關運
+ 動部及所屬單位預算案。\n三、審查116年度中央政府總預
+ 算案有關直轄市及縣市政府一般性補助款運動部主管部
+ 分預算案。\n四、審查116年度中央政府總預算案有關運動
+ 發展基金附屬單位預算案。\n五、審查116年度行政法人國
+ 家運動訓練中心、國家運動科學中心及國家運動產業發
+ 展中心預算案。\n六、審查115年度中央政府總預算有關運
+ 動部主管預算解凍案9案。\n【僅進行詢答；第二至五案
+ 預算提案請於12月7日中午12時前提出；第六案其中2案，
+ 如未經各黨團簽署不復議同意書，則不予審查】\n【11月1
+ 6日及11月18日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/p
+ pg/sittings/2026111220/details?meetingDate=115/11/16\n會議影片：https
+ ://ivod.ly.gov.tw/Demand/Meetvod?Meet=00476737220415580098\n11-6-10開會
+ 通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611122
+ 0/PPGB60500_2300_21036_1151113_0001.pdf\n11-6-10議事日程：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026111220/PPGB60500_2300_21036_
+ 1151113_0002.pdf\n運動部主管預算解凍案：https://ppg.ly.gov.tw/p
+ pg/SittingAttachment/download/2026111220/PPGB60500_2300_21036_1151113_0003
+ .pdf\n運發中心116年度業務計畫及收支預算案報告-1151113：
+ https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111220/PPGB60500_
+ 2300_21036_1151118_0004.pdf\n運動發展基金116年度業務計畫及收
+ 支預算案報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026111220/PPGB60500_2300_21036_1151118_0005.pdf\n運科中心116年度業
+ 務計畫及收支預算案報告-1151113：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026111220/PPGB60500_2300_21036_1151118_0006.pdf\n
+ 國訓中心116年度業務計畫及收支預算案報告-1151113：https:
+ //ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111220/PPGB60500_2300_2
+ 1036_1151118_0007.pdf\n116年度施政計畫及歲入歲出預算案書面
+ 報告-運動部主管：https://ppg.ly.gov.tw/ppg/SittingAttachment/downl
+ oad/2026111220/PPGB60500_2300_21036_1151118_0008.pdf\n\n資料來源：LYA
+ PI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111222-2026-11-18@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261118T090000
+DTEND;TZID=Asia/Taipei:20261118T173000
+SUMMARY:教育及文化委員會第10次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：葉元之委員\n時間：115/11/18 09:00-17:30\n\n
+ 會議事由：\n一、邀請運動部部長李洋列席報告業務概況
+ ，並備質詢。\n二、審查116年度中央政府總預算案有關運
+ 動部及所屬單位預算案。\n三、審查116年度中央政府總預
+ 算案有關直轄市及縣市政府一般性補助款運動部主管部
+ 分預算案。\n四、審查116年度中央政府總預算案有關運動
+ 發展基金附屬單位預算案。\n五、審查116年度行政法人國
+ 家運動訓練中心、國家運動科學中心及國家運動產業發
+ 展中心預算案。\n六、審查115年度中央政府總預算有關運
+ 動部主管預算解凍案9案。\n【僅進行詢答；第二至五案
+ 預算提案請於12月7日中午12時前提出；第六案其中2案，
+ 如未經各黨團簽署不復議同意書，則不予審查】\n【11月1
+ 6日及11月18日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/p
+ pg/sittings/2026111222/details?meetingDate=115/11/18\n會議影片：https
+ ://ivod.ly.gov.tw/Demand/Meetvod?Meet=00379535357341040801\n11-6-10開會
+ 通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611122
+ 2/PPGB60500_2300_21036_1151113_0001.pdf\n11-6-10議事日程：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026111222/PPGB60500_2300_21036_
+ 1151113_0002.pdf\n運動部主管預算解凍案：https://ppg.ly.gov.tw/p
+ pg/SittingAttachment/download/2026111222/PPGB60500_2300_21036_1151113_0003
+ .pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
+ 公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120288-2026-12-07@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261207T090000
+DTEND;TZID=Asia/Taipei:20261207T120000
+SUMMARY:教育及文化委員會第11次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/07 09:00-12:00\n\n
+ 會議事由：\n上午9:00\n一、邀請中央研究院院長陳建仁列
+ 席報告業務概況，並備質詢。\n二、審查116年度中央政府
+ 總預算案有關中央研究院單位預算案。\n三、審查116年度
+ 中央政府總預算案有關中央研究院科學研究基金附屬單
+ 位預算案。\n四、審查114年度中央政府總預算有關中央研
+ 究院科學研究基金附屬單位預算解凍案1案。\n【第二及
+ 三案僅進行詢答，預算提案請於12月14日中午12時前提出
+ 】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026120288/details?m
+ eetingDate=115/12/07\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod
+ ?Meet=00122940147109982883\n11-6-11開會通知單：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026120288/PPGB60500_2300_21036_1151203_00
+ 01.pdf\n11-6-11議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026120288/PPGB60500_2300_21036_1151203_0002.pdf\n附件_中研
+ 院解凍案：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202612
+ 0288/PPGB60500_2300_21036_1151203_0003.pdf\n附件_核安會預算解凍
+ 案：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026120288/PPGB
+ 60500_2300_21036_1151203_0004.pdf\n\n資料來源：LYAPI（OpenFun），C
+ C-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120289-2026-12-07@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261207T143000
+DTEND;TZID=Asia/Taipei:20261207T173000
+SUMMARY:教育及文化委員會第11次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/07 14:30-17:30\n\n
+ 會議事由：\n下午2:30\n一、邀請核能安全委員會副主任委
+ 員張欣列席報告業務概況，並備質詢。\n二、審查116年度
+ 中央政府總預算案有關核能安全委員會單位預算案。\n三
+ 、審查116年度中央政府總預算案有關核能安全委員會主
+ 管核子事故緊急應變基金附屬單位預算案。\n四、審查116
+ 年度行政法人國家原子能科技研究院預算案。\n五、審查
+ 115年度中央政府總預算有關核能安全委員會主管預算解
+ 凍案4案。\n【第二至四案僅進行詢答，預算提案請於12月
+ 14日中午12時前提出】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sitt
+ ings/2026120289/details?meetingDate=115/12/07\n會議影片：https://ivod
+ .ly.gov.tw/Demand/Meetvod?Meet=00290268138800040127\n11-6-11開會通知
+ 單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026120289/PPGB
+ 60500_2300_21036_1151203_0001.pdf\n11-6-11議事日程：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026120289/PPGB60500_2300_21036_115120
+ 3_0002.pdf\n附件_中研院解凍案：https://ppg.ly.gov.tw/ppg/SittingA
+ ttachment/download/2026120289/PPGB60500_2300_21036_1151203_0003.pdf\n附
+ 件_核安會預算解凍案：https://ppg.ly.gov.tw/ppg/SittingAttachment
+ /download/2026120289/PPGB60500_2300_21036_1151203_0004.pdf\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120290-2026-12-09@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261209T090000
+DTEND;TZID=Asia/Taipei:20261209T173000
+SUMMARY:教育及文化委員會第12次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/09 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查116年度中央政府總預算案有關
+ 教育部及所屬單位預算案。\n二、繼續審查116年度中央政
+ 府總預算案有關直轄市及縣市政府一般性補助款教育部
+ 主管部分預算案。\n三、繼續審查116年度中央政府總預算
+ 案有關教育部主管47所國立大學校院校務基金、國立臺灣
+ 大學附設醫院作業基金、國立成功大學附設醫院作業基
+ 金、國立陽明交通大學附設醫院作業基金、教育部所屬
+ 機構作業基金、國立高級中等學校校務基金、學產基金
+ 、私立高級中等以上學校退場基金附屬單位預算案。【12
+ 月9日及12月10日 二天一次會】\n\n詳細頁：https://ppg.ly.gov.
+ tw/ppg/sittings/2026120290/details?meetingDate=115/12/09\n會議影片：h
+ ttps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00325245173784874463\n11-6-12開
+ 會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202612
+ 0290/PPGB60500_2300_21036_1151203_0001.pdf\n11-6-12議事日程：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026120290/PPGB60500_2300_210
+ 36_1151203_0002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120291-2026-12-10@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261210T090000
+DTEND;TZID=Asia/Taipei:20261210T173000
+SUMMARY:教育及文化委員會第12次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/10 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查116年度中央政府總預算案有關
+ 教育部及所屬單位預算案。\n二、繼續審查116年度中央政
+ 府總預算案有關直轄市及縣市政府一般性補助款教育部
+ 主管部分預算案。\n三、繼續審查116年度中央政府總預算
+ 案有關教育部主管47所國立大學校院校務基金、國立臺灣
+ 大學附設醫院作業基金、國立成功大學附設醫院作業基
+ 金、國立陽明交通大學附設醫院作業基金、教育部所屬
+ 機構作業基金、國立高級中等學校校務基金、學產基金
+ 、私立高級中等以上學校退場基金附屬單位預算案。【12
+ 月9日及12月10日二天一次會】\n\n詳細頁：https://ppg.ly.gov.t
+ w/ppg/sittings/2026120291/details?meetingDate=115/12/10\n會議影片：ht
+ tps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00745304206257091807\n11-6-12開
+ 會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202612
+ 0291/PPGB60500_2300_21036_1151203_0001.pdf\n11-6-12議事日程：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026120291/PPGB60500_2300_210
+ 36_1151203_0002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
+END:VEVENT
+END:VCALENDAR

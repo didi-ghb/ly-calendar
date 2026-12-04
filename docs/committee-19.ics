@@ -1,0 +1,567 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ly-calendar//zh-TW//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:立法院會議｜經濟委員會
+X-WR-CALDESC:經濟委員會
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026100771-2026-10-08@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261008T090000
+DTEND;TZID=Asia/Taipei:20261008T120000
+SUMMARY:經濟委員會第1次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：當場推定委員\n時間：115/10/08 09:00-12:00\
+ n\n會議事由：\n選舉立法院第11屆第6會期本會召集委員\n\
+ n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026100771/details?meeting
+ Date=115/10/08\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立
+ 法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026100881-2026-10-14@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261014T090000
+DTEND;TZID=Asia/Taipei:20261014T173000
+SUMMARY:經濟委員會第2次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鄭正鈐委員\n時間：115/10/14 09:00-17:30\n\n
+ 會議事由：\n邀請農業部部長列席報告業務概況，並備質
+ 詢。【10月14日及15日二天一次會】\n\n詳細頁：https://ppg.l
+ y.gov.tw/ppg/sittings/2026100881/details?meetingDate=115/10/14\n會議影
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00601538494889378419\n1) 
+ 11-6-02  開會通知單_函：https://ppg.ly.gov.tw/ppg/SittingAttachment
+ /download/2026100881/PPGB60500_4200_21077_1151008_0001.pdf\n農業部書
+ 面報告-1014立法院經委會-農業部業務報告：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026100881/22101060632051000002.pdf\n\
+ n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026100882-2026-10-15@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261015T090000
+DTEND;TZID=Asia/Taipei:20261015T173000
+SUMMARY:經濟委員會第2次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鄭正鈐委員\n時間：115/10/15 09:00-17:30\n\n
+ 會議事由：\n邀請國家發展委員會主任委員列席報告業務
+ 概況，並備質詢。【10月14日及15日二天一次會】\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026100882/details?meetingDate=11
+ 5/10/15\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0012498
+ 9911551265320\n1) 11-6-02  開會通知單_函：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026100882/PPGB60500_4200_21077_1151008_0001.p
+ df\n11-6本會業務報告(書面)：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026100882/11384000201604402002.pdf\n\n資料來源：LYAP
+ I（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101642-2026-10-21@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261021T090000
+DTEND;TZID=Asia/Taipei:20261021T173000
+SUMMARY:★經濟委員會第3次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/10/21 09:00-17:30\n\n
+ 會議事由：\n邀請經濟部部長、農業部部長、國家發展委
+ 員會主任委員、財政部首長、金融監督管理委員會首長
+ 、國家科學及技術委員會首長、財團法人中小企業信用
+ 保證基金首長及財團法人農業信用保證基金首長就「當
+ 前中小微企業面臨諸如融資、數位及淨零轉型成本偏高
+ 、專業人才不足，以及國內外市場開拓不易，政府資源
+ 能否精準回應企業實際需求」進行報告，並備質詢。\n【
+ 10月21日及22日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/
+ ppg/sittings/2026101642/details?meetingDate=115/10/21\n會議影片：http
+ s://ivod.ly.gov.tw/Demand/Meetvod?Meet=00935724601334383206\n開會通知
+ 單11-6-3_專報：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20
+ 26101642/PPGB60500_4200_21066_1151016_0001.pdf\n【農業部】1151021書
+ 面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610164
+ 2/20800202010063121002.pdf\n【國科會】1151021書面報告：https://p
+ pg.ly.gov.tw/ppg/SittingAttachment/download/2026101642/0311220572000610200
+ 2.pdf\n【財政部】1151021書面報告：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026101642/10600109182700022002.pdf\n【經濟部
+ 】1151021書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/downl
+ oad/2026101642/00260200052007912002.pdf\n【國家發展委員會】115102
+ 1書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261
+ 01642/122501620000002003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-
+ 4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101641-2026-10-22@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261022T090000
+DTEND;TZID=Asia/Taipei:20261022T173000
+SUMMARY:★經濟委員會第3次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/10/22 09:00-17:30\n\n
+ 會議事由：\n邀請公平交易委員會代理主任委員、經濟部
+ 部長、勞動部首長、數位發展部首長及交通部首長就「
+ 公平會就跨境事業併購案之結合審查機制，是否納入複
+ 雜股權結構、勞動權益與資安風險等考量?」進行報告，
+ 並備質詢。\n【10月21日及22日二天一次會】\n\n詳細頁：ht
+ tps://ppg.ly.gov.tw/ppg/sittings/2026101641/details?meetingDate=115/10/22\
+ n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=007284415612336
+ 82127\n開會通知單11-6-3_專報：https://ppg.ly.gov.tw/ppg/SittingAtt
+ achment/download/2026101641/PPGB60500_4200_21066_1151016_0001.pdf\n【數
+ 位發展部】1151022書面報告：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026101641/00012680251209201002.pdf\n【經濟部】115102
+ 2書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261
+ 01641/72502611333122601002.pdf\n【勞動部】1151022書面報告：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101641/132730251620216
+ 27003.pdf\n【公平交易委員會】1151022書面報告：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026101641/60119054165620221002.pdf
+ \n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
+ 告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102283-2026-10-28@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261028T090000
+DTEND;TZID=Asia/Taipei:20261028T173000
+SUMMARY:經濟委員會第4次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鄭正鈐委員\n時間：115/10/28 09:00-17:30\n\n
+ 會議事由：\n邀請經濟部部長就「國際能源價格波動下我
+ 國發電結構、能源進口依存、國內油氣與電力價格、國
+ 營能源事業營運及能源供應韌性之近十年變化、統計分
+ 析、政策執行成效與因應策略」進行報告，並備質詢。\n
+ 【10月28日及29日二天一次會】\n\n詳細頁：https://ppg.ly.gov.
+ tw/ppg/sittings/2026102283/details?meetingDate=115/10/28\n會議影片：h
+ ttps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00238033259062743506\n1) 11-6-04
+   開會通知單(經+農 二天一次會)_函：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102283/PPGB60500_4200_21077_1151022_0001.p
+ df\n【經濟部】1151028書面報告：https://ppg.ly.gov.tw/ppg/Sitting
+ Attachment/download/2026102283/01228260070606171002.pdf\n\n資料來源：
+ LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102284-2026-10-29@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261029T090000
+DTEND;TZID=Asia/Taipei:20261029T173000
+SUMMARY:經濟委員會第4次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鄭正鈐委員\n時間：115/10/29 09:00-17:30\n\n
+ 會議事由：\n邀請農業部部長就「國際航運成本、貿易保
+ 護措施及主要市場需求變化對我國農產品外銷、農漁業
+ 生產成本、產銷穩定及農民所得之影響暨近五年變化、
+ 統計分析、政策執行成效與因應策略」進行報告，並備
+ 質詢。\n【10月28日及29日二天一次會】\n\n詳細頁：https://
+ ppg.ly.gov.tw/ppg/sittings/2026102284/details?meetingDate=115/10/29\n會
+ 議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0066955156778032456
+ 5\n1) 11-6-04  開會通知單(經+農 二天一次會)_函：https://ppg.
+ ly.gov.tw/ppg/SittingAttachment/download/2026102284/PPGB60500_4200_21077_1
+ 151022_0001.pdf\n書面報告1151029經委會：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026102284/09206128021780081002.pdf\n\n資料
+ 來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準
+ 。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102917-2026-11-04@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261104T090000
+DTEND;TZID=Asia/Taipei:20261104T173000
+SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
+ 通、社會福利及衛生環境委員會第1次聯席會議【含秘密
+ 會議】
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：賴惠員委員\n時間：115/11/04 09:00-17:30\n\n
+ 會議事由：\n審查中華民國115年度中央政府總預算追加預
+ 算案。【（業經各黨團同意不提出復議），詢答】\n【預
+ 算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
+ 日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
+ 26102917/details?meetingDate=115/11/04\n會議影片：https://ivod.ly.gov
+ .tw/Demand/Meetvod?Meet=00001404159775404394\n11-6財七會聯席(115追
+ 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026102917/PPGB60500_2100_20977_1151029_0001.pdf\n
+ 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102917/02316110540263000002.pdf\n1104財
+ 政聯席-115年度追加預算案報告-農業部-完整：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026102917/00101210620061126002.pdf
+ \n11511041105內政部財政委員會與各委員會聯席書面報告：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/20006420225
+ 811100002.pdf\n115年追加預算報告：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026102917/08016902006001221002.pdf\n1151104_人事
+ 總處_115年度調整軍公教人員待遇準備報告：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026102917/00017253615392504002.pdf\n
+ 115年度追加預算書面報告-經濟部：https://ppg.ly.gov.tw/ppg/Si
+ ttingAttachment/download/2026102917/00701029610031021002.pdf\n115年度追
+ 加預算案-核安會書面報告：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026102917/16200100619030062003.pdf\n1151104財政-115年
+ 度追加預算書面報告書面報告(衛福部)：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026102917/03100001186207122002.pdf\n11511
+ 04交通部報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026102917/72060011300126231002.pdf\n115年度中央政府總預算追加
+ 預算案編列情形報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026102917/72070340162012310003.pdf\n\n資料來源：LYAPI（Ope
+ nFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102922-2026-11-04@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261104T090000
+DTEND;TZID=Asia/Taipei:20261104T173000
+SUMMARY:經濟委員會第5次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/04 09:00-17:30\n\n
+ 會議事由：\n一、	審查116年度中央政府總預算案關於農
+ 業部及所屬單位預算部分。\n二、	審查116年度中央政府
+ 總預算案直轄市及縣市政府一般性補助款—農業部主管
+ 部分預算。\n三、	審查116年度中央政府總預算案附屬單
+ 位預算非營業部分關於農業部主管：農業作業基金、農
+ 田水利事業作業基金、農業特別收入基金及農民退休基
+ 金。【詢答及處理，所列預算提案於115年11月2日(星期一)
+ 下午5時截止收件。】\n【11月4日及5日二天一次會】\n\n詳
+ 細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102922/details?meetingDate
+ =115/11/04\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0008
+ 6022883246365027\n開會通知單11-6-5(二天一次會)：https://ppg.ly.
+ gov.tw/ppg/SittingAttachment/download/2026102922/PPGB60500_4200_21066_1151
+ 029_0001.pdf\n1104經委會農業部書面報告116年度預算併基金
+ 版：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102922/0031
+ 0118611020623002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
+ 以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102918-2026-11-05@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261105T090000
+DTEND;TZID=Asia/Taipei:20261105T173000
+SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
+ 通、社會福利及衛生環境委員會第1次聯席會議【含秘密
+ 會議】
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：林德福委員\n時間：115/11/05 09:00-17:30\n\n
+ 會議事由：\n審查中華民國115年度中央政府總預算追加預
+ 算案。【（業經各黨團同意不提出復議），處理】\n【預
+ 算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
+ 日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
+ 26102918/details?meetingDate=115/11/05\n會議影片：https://ivod.ly.gov
+ .tw/Demand/Meetvod?Meet=00564856889143193879\n11-6財七會聯席(115追
+ 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026102918/PPGB60500_2100_20977_1151029_0001.pdf\n
+ 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102918/6013209016210020002.pdf\n1151104財
+ 政-115年度追加預算書面報告書面報告(衛福部)：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026102918/20201110100360522002.
+ pdf\n115年度中央政府總預算追加預算案口頭報告-原民會
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0696412
+ 011120030002.pdf\n海洋委員會主管115年度追加預算案書面報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0320
+ 6101004295106002.pdf\n1151104財委會115年度中央政府總預算追加
+ 預算案財源籌措情形報告：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026102918/80005006101211326002.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102923-2026-11-05@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261105T090000
+DTEND;TZID=Asia/Taipei:20261105T173000
+SUMMARY:經濟委員會第5次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/05 09:00-17:30\n\n
+ 會議事由：\n一、	審查116年度中央政府總預算案關於農
+ 業部及所屬單位預算部分。\n二、	審查116年度中央政府
+ 總預算案直轄市及縣市政府一般性補助款—農業部主管
+ 部分預算。\n三、	審查116年度中央政府總預算案附屬單
+ 位預算非營業部分關於農業部主管：農業作業基金、農
+ 田水利事業作業基金、農業特別收入基金及農民退休基
+ 金。【詢答及處理，所列預算提案於115年11月2日(星期一)
+ 下午5時截止收件。】\n【11月4日及5日二天一次會】\n\n詳
+ 細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102923/details?meetingDate
+ =115/11/05\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0070
+ 2703810000795527\n開會通知單11-6-5(二天一次會)：https://ppg.ly.
+ gov.tw/ppg/SittingAttachment/download/2026102923/PPGB60500_4200_21066_1151
+ 029_0001.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法
+ 院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110569-2026-11-11@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261111T090000
+DTEND;TZID=Asia/Taipei:20261111T173000
+SUMMARY:經濟委員會第6次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鄭正鈐委員\n時間：115/11/11 09:00-17:30\n\n
+ 會議事由：\n一、邀請國家發展委員會主任委員及法務部
+ 首長就「國家發展基金各項投資業務(含創業天使投資方
+ 案)執行成效、共同投資機制、投資審議及利益衝突迴避
+ 機制檢討」進行報告，並備質詢。\n二、邀請國家發展委
+ 員會主任委員、財政部首長及金融監督管理委員會首長
+ 就「國家發展基金與公股及泛公股金融機構共同投資之
+ 風險控管及監督管理機制檢討」進行報告，並備質詢。
+ 【11月11日及12日二天一次會】\n\n詳細頁：https://ppg.ly.gov.
+ tw/ppg/sittings/2026110569/details?meetingDate=115/11/11\n會議影片：h
+ ttps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00477910527313114605\n1) 11-6-06
+   開會通知單(二天一次會)_函：https://ppg.ly.gov.tw/ppg/Sitting
+ Attachment/download/2026110569/PPGB60500_4200_21077_1151105_0001.pdf\n1151
+ 111 經濟委員會_金管會專題報告：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026110569/00002210151262100002.pdf\n1151111經委
+ 員會財政部「國發基金共同持股事業之風控機制」專題
+ 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110569/5
+ 0550121220010621003.pdf\n國家發展基金與公股及泛公股金融機
+ 構共同投資之風險控管及監督機制專案報告：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026110569/1081611201208671002.pdf\
+ n國發基金各項投資審議及利益衝突迴避機制檢討專案報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110569/1280
+ 1711010600216003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
+ 以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110570-2026-11-12@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261112T090000
+DTEND;TZID=Asia/Taipei:20261112T173000
+SUMMARY:經濟委員會第6次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鄭正鈐委員\n時間：115/11/12 09:00-17:30\n\n
+ 會議事由：\n一、邀請國家發展委員會主任委員及法務部
+ 首長就「國家發展基金各項投資業務(含創業天使投資方
+ 案)執行成效、共同投資機制、投資審議及利益衝突迴避
+ 機制檢討」進行報告，並備質詢。\n二、邀請國家發展委
+ 員會主任委員、財政部首長及金融監督管理委員會首長
+ 就「國家發展基金與公股及泛公股金融機構共同投資之
+ 風險控管及監督管理機制檢討」進行報告，並備質詢。
+ 【11月11日及12日二天一次會】\n\n詳細頁：https://ppg.ly.gov.
+ tw/ppg/sittings/2026110570/details?meetingDate=115/11/12\n會議影片：h
+ ttps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00240271913374358446\n1) 11-6-06
+   開會通知單(二天一次會)_函：https://ppg.ly.gov.tw/ppg/Sitting
+ Attachment/download/2026110570/PPGB60500_4200_21077_1151105_0001.pdf\n\n
+ 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110999-2026-11-16@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261116T090000
+DTEND;TZID=Asia/Taipei:20261116T173000
+SUMMARY:經濟委員會第7次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/16 09:00-17:30\n\n
+ 會議事由：\n一、	處理或審查115年度中央政府總預算有
+ 關經濟部及所屬主管預算凍結案等24案。\n二、	審查116年
+ 度中央政府總預算案附屬單位預算營業部分關於經濟部
+ 主管：台灣電力股份有限公司、台灣糖業股份有限公司
+ 。\n【所列預算提案於115年11月12日(星期四)中午12時截止
+ 收件】\n【11/16、11/18及11/19三天一次會】\n\n詳細頁：https
+ ://ppg.ly.gov.tw/ppg/sittings/2026110999/details?meetingDate=115/11/16\n
+ 會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0033679961789193
+ 8108\n開會通知單_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment
+ /download/2026110999/PPGB60500_4200_21066_1151110_0001.pdf\n開會通知
+ 單(變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026110999/PPGB60500_4200_21066_1151110_0002.pdf\n開會通知單(
+ 再變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment/down
+ load/2026110999/PPGB60500_4200_21066_1151116_0008.pdf\n開會通知單(第
+ 3次變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026110999/PPGB60500_4200_21066_1151117_0009.pdf\n【經濟部】115
+ 預算解凍口頭報告(含附表)：https://ppg.ly.gov.tw/ppg/SittingAtt
+ achment/download/2026110999/20122221006010512002.pdf\n台糖公司116年
+ 度經營概況及營業預算報告：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026110999/10127260000201913002.pdf\n【經濟部】116
+ 年度營業預算報告(台電、台糖)：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026110999/51010360609002211002.pdf\n116年度台
+ 電公司經營概況及營業預算報告：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026110999/6200130021141011003.pdf\n116年度台
+ 糖公司經營概況及營業預算報告：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026110999/11000122230600611004.pdf\n賴惠員委
+ 員-台糖答復-糖會歲字第1150016920號：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026110999/01212210602202004002.pdf\n賴瑞隆
+ 委員-台糖答復-糖會歲字第1150016921號：https://ppg.ly.gov.tw/p
+ pg/SittingAttachment/download/2026110999/52620430060110210003.pdf\n邱議
+ 瑩委員-台糖答覆-糖會歲字第1150016963號：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026110999/43128016305120020002.pdf\n\n
+ 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110902-2026-11-18@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261118T090000
+DTEND;TZID=Asia/Taipei:20261118T173000
+SUMMARY:經濟委員會第7次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/18 09:00-17:30\n\n
+ 會議事由：\n一、處理或審查115年度中央政府總預算有關
+ 農業部及所屬單位預算凍結案等23案。\n二、併案審查：
+ （一）行政院函請審議「專利法部分條文修正草案」案
+ 。（二）本院委員陳亭妃等17人擬具「專利法部分條文修
+ 正草案」案。\n【以上各案如有未接獲議事處來函者，則
+ 不予審查】\n【11/16、11/18及11/19三天一次會】\n\n詳細頁
+ ：https://ppg.ly.gov.tw/ppg/sittings/2026110902/details?meetingDate=115/1
+ 1/18\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0008991218
+ 9211868596\n開會通知單_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026110902/PPGB60500_4200_21066_1151110_0001.pdf\n開會
+ 通知單(變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026110902/PPGB60500_4200_21066_1151110_0002.pdf\n開會通知
+ 單(再變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026110902/PPGB60500_4200_21066_1151116_0003.pdf\n開會通知單
+ (第3次變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment
+ /download/2026110902/PPGB60500_4200_21066_1151117_0004.pdf\n【經濟部
+ 】書面報告1151118_專利法部分條文修正草案：https://ppg.ly.
+ gov.tw/ppg/SittingAttachment/download/2026110902/PPGB60500_4200_21066_1151
+ 117_0007.pdf\n【農業部】書面報告1151118_115年度預算凍結案
+ 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110902/1
+ 6030212120805170002.pdf\n【法務部】書面報告1151118_專利法部
+ 分條文修正草案：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
+ ad/2026110902/73302121601161251002.pdf\n\n資料來源：LYAPI（OpenFun
+ ），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110903-2026-11-19@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261119T090000
+DTEND;TZID=Asia/Taipei:20261119T173000
+SUMMARY:經濟委員會第7次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/19 09:00-17:30\n\n
+ 會議事由：\n一、處理或審查115年度中央政府總預算有關
+ 農業部及所屬單位預算凍結案等23案。\n二、併案審查：
+ （一）行政院函請審議「專利法部分條文修正草案」案
+ 。（二）本院委員陳亭妃等17人擬具「專利法部分條文修
+ 正草案」案。\n【以上各案如有未接獲議事處來函者，則
+ 不予審查】\n【11/16、11/18及11/19三天一次會】\n\n詳細頁
+ ：https://ppg.ly.gov.tw/ppg/sittings/2026110903/details?meetingDate=115/1
+ 1/19\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0044694993
+ 2065367701\n開會通知單_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026110903/PPGB60500_4200_21066_1151110_0001.pdf\n開會
+ 通知單(變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026110903/PPGB60500_4200_21066_1151110_0002.pdf\n開會通知
+ 單(再變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026110903/PPGB60500_4200_21066_1151116_0003.pdf\n開會通知單
+ (第3次變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment
+ /download/2026110903/PPGB60500_4200_21066_1151117_0004.pdf\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026112552-2026-11-30@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261130T090000
+DTEND;TZID=Asia/Taipei:20261130T173000
+SUMMARY:經濟委員會第8次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鄭正鈐委員\n時間：115/11/30 09:00-17:30\n\n
+ 會議事由：\n審查116年度中央政府總預算案關於公平交易
+ 委員會單位預算及附屬單位預算非營業部分關於公平交
+ 易委員會主管：反托拉斯基金。\n【僅詢答，所列預算提
+ 案於115年12月17日(星期四)下午5時截止收件】\n\n詳細頁：
+ https://ppg.ly.gov.tw/ppg/sittings/2026112552/details?meetingDate=115/11/3
+ 0\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0017991626734
+ 9656320\n開會通知單_11-6-8：https://ppg.ly.gov.tw/ppg/SittingAttachm
+ ent/download/2026112552/PPGB60500_4200_21066_1151125_0001.pdf\n116年度
+ 公平會單位預算及反托拉斯基金附屬單位預算口頭報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026112552/6011612
+ 2070102602002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026112663-2026-12-02@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261202T090000
+DTEND;TZID=Asia/Taipei:20261202T173000
+SUMMARY:經濟委員會第9次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/02 09:00-17:30\n\n
+ 會議事由：\n一、	處理115年度中央政府總預算有關經濟
+ 部預算凍結案等5案。\n二、	處理或審查115年度中央政府
+ 總預算有關國家發展委員會及所屬單位預算凍結案等15案
+ 。\n三、	審查116年度中央政府總預算案關於行政院歲入
+ 預算第5款第1項第2目暨國家發展委員會及所屬單位預算
+ 部分。\n四、	審查116年度中央政府總預算案附屬單位預
+ 算非營業部分關於行政院主管：行政院國家發展基金、
+ 離島建設基金、花東地區永續發展基金及促進轉型正義
+ 基金。\n【第一案所列預算凍結案，如有未接獲議事處來
+ 函者，則不予審查】\n【12月2日及12月3日二天一次會】\n\
+ n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026112663/details?meeting
+ Date=115/12/02\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=
+ 00823311007089097805\n開會通知單_11-6-9：https://ppg.ly.gov.tw/ppg/S
+ ittingAttachment/download/2026112663/PPGB60500_4200_21066_1151126_0001.pdf
+ \n經濟部11512-115預算解凍書面報告(報告事項5案)：https://p
+ pg.ly.gov.tw/ppg/SittingAttachment/download/2026112663/0010621160190022000
+ 2.pdf\n國發會及所屬機關115年度預算凍結案報告：https://pp
+ g.ly.gov.tw/ppg/SittingAttachment/download/2026112663/17119842002600200002
+ .pdf\n國發會及所屬檔案局經管非營業特種基金116年度預
+ 算案編列情形報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026112663/00019252011011462003.pdf\n國發會主管116年度施政
+ 計畫及收支預算案報告：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026112663/11020204000161052004.pdf\n國發基金116年度歲
+ 入口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6112663/06040110122072108005.pdf\n\n資料來源：LYAPI（OpenFun），CC
+ -BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026112665-2026-12-03@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261203T090000
+DTEND;TZID=Asia/Taipei:20261203T173000
+SUMMARY:經濟委員會第9次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/03 09:00-17:30\n\n
+ 會議事由：\n立法院第11屆第6會期經濟委員會第9次全體
+ 委員會議 一、 處理115年度中央政府總預算有關經濟部預
+ 算凍結案等5案。 二、 處理或審查115年度中央政府總預
+ 算有關國家發展委員會及所屬單位預算凍結案等15案。 
+ 三、 審查116年度中央政府總預算案關於行政院歲入預算
+ 第5款第1項第2目暨國家發展委員會及所屬單位預算部分
+ 。 四、 審查116年度中央政府總預算案附屬單位預算非營
+ 業部分關於行政院主管：行政院國家發展基金、離島建
+ 設基金、花東地區永續發展基金及促進轉型正義基金。 \
+ n【第一案所列預算凍結案，如有未接獲議事處來函者，
+ 則不予審查】\n 【12月2日及12月3日二天一次會】\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026112665/details?meetingDate=11
+ 5/12/03\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0015695
+ 0880664879693\n開會通知單_11-6-9：https://ppg.ly.gov.tw/ppg/SittingA
+ ttachment/download/2026112665/PPGB60500_4200_21066_1151126_0001.pdf\n\n資
+ 料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為
+ 準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120308-2026-12-09@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261209T090000
+DTEND;TZID=Asia/Taipei:20261209T173000
+SUMMARY:經濟委員會第10次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鄭正鈐委員\n時間：115/12/09 09:00-17:30\n\n
+ 會議事由：\n一、	審查116年度中央政府總預算案關於經
+ 濟部及所屬單位預算部分。\n二、	審查116年度中央政府
+ 總預算案直轄市及縣市政府一般性補助款—經濟部主管
+ 部分預算。\n【僅詢答，所列預算提案於115年12月17日(星
+ 期四)下午5時截止收件】\n【12月9日及10日二天一次會】\n
+ \n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026120308/details?meetin
+ gDate=115/12/09\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet
+ =00698331792175960279\n1) 11-6-10 開會通知單(二天一次會)_函：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026120308/PPGB60500_4
+ 200_21077_1151204_0001.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.
+ 0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120309-2026-12-10@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261210T090000
+DTEND;TZID=Asia/Taipei:20261210T173000
+SUMMARY:經濟委員會第10次全體委員會議
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鄭正鈐委員\n時間：115/12/10 09:00-17:30\n\n
+ 會議事由：\n一、	審查116年度中央政府總預算案關於經
+ 濟部及所屬單位預算部分。\n二、	審查116年度中央政府
+ 總預算案直轄市及縣市政府一般性補助款—經濟部主管
+ 部分預算。\n【僅詢答，所列預算提案於115年12月17日(星
+ 期四)下午5時截止收件】\n【12月9日及10日二天一次會】\n
+ \n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026120309/details?meetin
+ gDate=115/12/10\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet
+ =00861089780406720539\n1) 11-6-10 開會通知單(二天一次會)_函：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026120309/PPGB60500_4
+ 200_21077_1151204_0001.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.
+ 0；以立法院官方公告為準。
+END:VEVENT
+END:VCALENDAR

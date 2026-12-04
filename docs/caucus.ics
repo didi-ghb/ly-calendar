@@ -1,0 +1,537 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ly-calendar//zh-TW//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:立法院會議｜黨團協商
+X-WR-CALDESC:朝野黨團協商
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026092357-2026-10-08@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261008T120000
+DTEND;TZID=Asia/Taipei:20261008T133000
+SUMMARY:朝野黨團協商：一、本院社會福利及衛生環境委員
+ 會報告併案審查行政院函請審議「性別平等工作法部份
+ 條
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：林月琴委員\n時間：115/10/08 12:00-13:30\n\n
+ 會議事由：\n一、本院社會福利及衛生環境委員會報告併
+ 案審查行政院函請審議「性別平等工作法部份條文修正
+ 草案」及委員提案等共計130案。\n二、本院社會福利及衛
+ 生環境委員會報告併案審查行政院函請審議「就業保險
+ 法部份條文修正草案」及委員提案等共計100案。\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026092357/details?meetingDate=11
+ 5/10/08\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0005210
+ 0446347671012\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCappInfo/do
+ wnload/communique1\\final\\pdf\\115\\78\\LCIDC01_1157801_00021.pdf\n\n資
+ 料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為
+ 準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101314-2026-10-14@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261014T123000
+DTEND;TZID=Asia/Taipei:20261014T133000
+SUMMARY:朝野黨團協商：一、國民黨黨團擬具「老年農民福
+ 利津貼暫行條例第二條、第四條及第七條條文修正草案
+ 」
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：陳菁徽及王正旭委員\n時間：115/10/14 12:
+ 30-13:30\n\n會議事由：\n一、國民黨黨團擬具「老年農民福
+ 利津貼暫行條例第二條、第四條及第七條條文修正草案
+ 」案。\n二、台灣民眾黨黨團擬具「老年農民福利津貼暫
+ 行條例第二條、第四條及第七條條文修正草案」案。　\n
+ 三、行政院函請審議「老年農民福利津貼暫行條例第二
+ 條、第四條及第七條條文修正草案」案。\n四、委員王美
+ 惠等20人擬具「老年農民福利津貼暫行條例第二條、第四
+ 條及第七條條文修正草案」案。\n\n詳細頁：https://ppg.ly.g
+ ov.tw/ppg/sittings/2026101314/details?meetingDate=115/10/14\n會議影片
+ ：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00037435048886315889\n公報
+ 紀錄：https://ppg.ly.gov.tw/ppg/SittingCappInfo/download/communique1\\f
+ inal\\pdf\\115\\78\\LCIDC01_1157801_00022.pdf\n\n資料來源：LYAPI（Op
+ enFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101644-2026-10-16@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261016T110800
+DTEND;TZID=Asia/Taipei:20261016T120000
+SUMMARY:黨團協商：議案協商
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：韓院長國瑜\n時間：115/10/16 11:08-12:00\n\n
+ 會議事由：\n議案協商\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sit
+ tings/2026101644/details?meetingDate=115/10/16\n會議影片：https://ivo
+ d.ly.gov.tw/Demand/Meetvod?Meet=00419219284139364168\n朝野黨團協商
+ 會議紀錄1151016.pdf：https://ppg.ly.gov.tw/ppg/SittingAttachmentCapp/
+ download/2026101644_1.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0
+ ；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101310-2026-10-16@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261016T143000
+DTEND;TZID=Asia/Taipei:20261016T163000
+SUMMARY:朝野黨團協商：一、協商：（一）本院教育及文化
+ 委員會報告併案審查委員林月琴等16人擬具「教保服務
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：羅廷瑋委員\n時間：115/10/16 14:30-16:30\n\n
+ 會議事由：\n一、協商：（一）本院教育及文化委員會報
+ 告併案審查委員林月琴等16人擬具「教保服務人員條例第
+ 三十三條條文修正草案」、委員李彥秀等16人擬具「教保
+ 服務人員條例第十五條、第十六條及第十七條條文修正
+ 草案」、委員王育敏等21人擬具「教保服務人員條例部分
+ 條文修正草案」、委員林月琴等28人擬具「教保服務人員
+ 條例第三十三條條文修正草案」、委員羅廷瑋等17人擬具
+ 「教保服務人員條例部分條文修正草案」、委員陳冠廷
+ 等16人擬具「教保服務人員條例增訂第二十三條之一條文
+ 草案」及委員廖偉翔等19人擬具「教保服務人員條例部分
+ 條文修正草案」案。（二）委員葉元之等19人擬具「教保
+ 服務人員條例部分條文修正草案」案。\n二、協商：（一
+ ）本院教育及文化委員會報告併案審查委員范雲等16人、
+ 委員馬文君等17人、委員魯明哲等24人、委員王育敏等17
+ 人、委員洪孟楷等20人、委員黃健豪等20人分別擬具「學
+ 校供餐法草案」、委員楊瓊瓔等21人擬具「學校供餐條例
+ 草案」、委員林倩綺等21人擬具「學校午餐及營養促進條
+ 例草案」、委員鍾佳濱等17人擬具「學校午餐法草案」、
+ 委員郭昱晴等16人、委員張雅琳等17人分別擬具「學校午
+ 餐及飲食教育法草案」、委員柯志恩等21人、委員陳培瑜
+ 等26人分別擬具「學校午餐及飲食教育條例草案」、台灣
+ 民眾黨黨團擬具「高級中等以下學校及幼兒園午餐供餐
+ 法草案」、委員王鴻薇等20人、委員葉元之等20人分別擬
+ 具「學校飲食健康促進法草案」、委員陳秀寳等20人、委
+ 員林宜瑾等33人分別擬具「學校飲食法草案」、委員劉建
+ 國等17人擬具「學校飲食教育法草案」、委員徐巧芯等19
+ 人擬具「學校營養飲食供餐法草案」、委員邱鎮軍等25人
+ 擬具「高級中等以下學校供餐及飲食教育條例草案」、
+ 委員羅廷瑋等20人擬具「高級中等以下學校午餐及飲食教
+ 育條例草案」、委員萬美玲等19人擬具「學校營養午餐法
+ 草案」、委員葛如鈞等17人擬具「學校供餐法草案」、委
+ 員吳沛憶等20人擬具「學校午餐及飲食教育促進法草案」
+ 、委員陳亭妃等16人、委員王美惠等19人分別擬具「學校
+ 飲食法草案」、委員陳菁徽等22人、委員許宇甄等23人、
+ 委員張嘉郡等19人分別擬具「學校營養午餐法草案」、委
+ 員李彥秀等16人擬具「學校營養午餐及飲食教育條例草案
+ 」、委員鄭天財Sra Kacaw等17人擬具「高級中等以下學校午
+ 餐及飲食教育條例草案」、委員伍麗華Saidhai Tahovecahe等18
+ 人\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101310/details?m
+ eetingDate=115/10/16\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod
+ ?Meet=00013597373267233501\n公報紀錄：https://ppg.ly.gov.tw/ppg/Sitti
+ ngCappInfo/download/communique1\\final\\pdf\\115\\80\\LCIDC01_1158001_0001
+ 0.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102287-2026-10-28@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261028T140000
+DTEND;TZID=Asia/Taipei:20261028T150000
+SUMMARY:朝野黨團協商：(一)本院司法及法制委員會報告併
+ 案審查行政院、司法院函請審議「中華民國刑法第一百
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：翁曉玲委員\n時間：115/10/28 14:00-15:00若
+ 當日議程尚未結束，待議程結束後接續召開\n\n會議事由
+ ：\n(一)本院司法及法制委員會報告併案審查行政院、司
+ 法院函請審議「中華民國刑法第一百八十五條之三條文
+ 修正草案」等56案。\n(二)委員張雅琳等16人擬具「中華民
+ 國刑法第一百八十五條之三條文修正草案」。\n(三)委員
+ 顏寬恒等22人擬具「中華民國刑法第一百八十五條之三條
+ 文修正草案」。\n(四)委員謝衣鳯等16人擬具「中華民國
+ 刑法第一百八十五條之三條文修正草案」。\n(五)委員呂
+ 玉玲等16人擬具「中華民國刑法第一百八十五條之三條文
+ 修正草案」。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 02287/details?meetingDate=115/10/28\n會議影片：https://ivod.ly.gov.tw
+ /Demand/Meetvod?Meet=00402770026578446018\n公報紀錄1：https://ppg.ly.
+ gov.tw/ppg/SittingCappInfo/download/communique1\\final\\pdf\\115\\83\\LCID
+ C01_1158302_00003.pdf\n公報紀錄2：https://ppg.ly.gov.tw/ppg/SittingCa
+ ppInfo/download/communique1\\final\\pdf\\115\\83\\LCIDC01_1158302_00004.pd
+ f\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
+ 告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110243-2026-11-05@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261105T140000
+DTEND;TZID=Asia/Taipei:20261105T150000
+SUMMARY:朝野黨團協商：一、（一）本院台灣民眾黨黨團擬
+ 具「道路交通管理處罰條例第七條之二條文修正草案」
+ ，
+LOCATION:紅樓201會議室
+DESCRIPTION:召集人：洪毓祥委員\n時間：115/11/05 14:00-15:00\n\n
+ 會議事由：\n一、（一）本院台灣民眾黨黨團擬具「道路
+ 交通管理處罰條例第七條之二條文修正草案」，請審議
+ 案。　\n（二）本院委員葉元之等18人擬具「道路交通管
+ 理處罰條例第七條之二條文修正草案」，請審議案。\n（
+ 三）本院委員林俊憲等18人擬具「道路交通管理處罰條例
+ 第七條之二條文修正草案」，請審議案。\n二、本院台灣
+ 民眾黨黨團擬具「道路交通管理處罰條例第九條及第九
+ 十三條條文修正草案」案。\n\n詳細頁：https://ppg.ly.gov.tw/
+ ppg/sittings/2026110243/details?meetingDate=115/11/05\n會議影片：http
+ s://ivod.ly.gov.tw/Demand/Meetvod?Meet=00256414941015015828\n公報紀錄
+ ：https://ppg.ly.gov.tw/ppg/SittingCappInfo/download/communique1\\final\\
+ pdf\\115\\86\\LCIDC01_1158604_00004.pdf\n\n資料來源：LYAPI（OpenFun
+ ），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110345-2026-11-06@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261106T123000
+DTEND;TZID=Asia/Taipei:20261106T133000
+SUMMARY:朝野黨團協商：(一)本院台灣民眾黨黨團擬具「產
+ 業創新條例第三十條條文修正草案」，請審議案。　
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/06 12:30-13:30\n\n
+ 會議事由：\n(一)本院台灣民眾黨黨團擬具「產業創新條
+ 例第三十條條文修正草案」，請審議案。　\n(二)本院台
+ 灣民眾黨黨團擬具「產業創新條例部分條文修正草案」
+ ，請審議案。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 10345/details?meetingDate=115/11/06\n會議影片：https://ivod.ly.gov.tw
+ /Demand/Meetvod?Meet=00126708736834638458\n公報紀錄：https://ppg.ly.g
+ ov.tw/ppg/SittingCappInfo/download/communique1\\final\\pdf\\115\\88\\LCIDC
+ 01_1158802_00001.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
+ 以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110686-2026-11-09@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261109T090000
+DTEND;TZID=Asia/Taipei:20261109T113000
+SUMMARY:朝野黨團協商：一、本院教育及文化委員會報告併
+ 案審查委員范雲等16人、委員馬文君等17人、委員魯
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：羅廷瑋委員\n時間：115/11/09 09:00-11:30\n\n
+ 會議事由：\n一、本院教育及文化委員會報告併案審查委
+ 員范雲等16人、委員馬文君等17人、委員魯明哲等24人、
+ 委員王育敏等17人、委員洪孟楷等20人、委員黃健豪等20
+ 人分別擬具「學校供餐法草案」、委員楊瓊瓔等21人擬具
+ 「學校供餐條例草案」、委員林倩綺等21人擬具「學校午
+ 餐及營養促進條例草案」、委員鍾佳濱等17人擬具「學校
+ 午餐法草案」、委員郭昱晴等16人、委員張雅琳等17人分
+ 別擬具「學校午餐及飲食教育法草案」、委員柯志恩等21
+ 人、委員陳培瑜等26人分別擬具「學校午餐及飲食教育條
+ 例草案」、台灣民眾黨黨團擬具「高級中等以下學校及
+ 幼兒園午餐供餐法草案」、委員王鴻薇等20人、委員葉元
+ 之等20人分別擬具「學校飲食健康促進法草案」、委員陳
+ 秀寳等20人、委員林宜瑾等33人分別擬具「學校飲食法草
+ 案」、委員劉建國等17人擬具「學校飲食教育法草案」、
+ 委員徐巧芯等19人擬具「學校營養飲食供餐法草案」、委
+ 員邱鎮軍等25人擬具「高級中等以下學校供餐及飲食教育
+ 條例草案」、委員羅廷瑋等20人擬具「高級中等以下學校
+ 午餐及飲食教育條例草案」、委員萬美玲等19人擬具「學
+ 校營養午餐法草案」、委員葛如鈞等17人擬具「學校供餐
+ 法草案」、委員吳沛憶等20人擬具「學校午餐及飲食教育
+ 促進法草案」、委員陳亭妃等16人、委員王美惠等19人分
+ 別擬具「學校飲食法草案」、委員陳菁徽等22人、委員許
+ 宇甄等23人、委員張嘉郡等19人分別擬具「學校營養午餐
+ 法草案」、委員李彥秀等16人擬具「學校營養午餐及飲食
+ 教育條例草案」、委員鄭天財Sra Kacaw等17人擬具「高級中
+ 等以下學校午餐及飲食教育條例草案」、委員伍麗華Saidh
+ ai Tahovecahe等18人擬具「學校供餐及飲食教育條例草案」
+ 、委員林月琴等29人擬具「學校供餐及飲食教育法草案」
+ 、委員游顥等17人擬具「學校營養午餐及食品安全衛生管
+ 理法草案」、委員顏寬恒等18人擬具「校園飲食均衡及健
+ 康促進法草案」、委員吳思瑤等17人擬具「學校午餐及飲
+ 食教育條例草案」、委員張智倫等17人擬具「高級中等以
+ 下學校午餐及飲食教育條例草案」、委員蔡易餘等16人擬
+ 具「學校飲食法草案」及委員羅智強等20人擬具「學校營
+ 養飲食供餐法草案」案。　\n二、委員廖偉翔等24人擬具
+ 「學校午餐及飲食教育條例草案」案。　\n三、委員林思
+ 銘等16人擬具「學校營養午餐法草案」案。　\n四、委員
+ 李坤城等21人擬具「學校午餐及飲食教育條例\n\n詳細頁
+ ：https://ppg.ly.gov.tw/ppg/sittings/2026110686/details?meetingDate=115/1
+ 1/09\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0083865693
+ 4955193155\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCappInfo/downl
+ oad/communique1\\final\\pdf\\115\\88\\LCIDC01_1158802_00002.pdf\n\n資料
+ 來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準
+ 。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110991-2026-11-10@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261110T140000
+DTEND;TZID=Asia/Taipei:20261110T150000
+SUMMARY:朝野黨團協商：一、本院台灣民眾黨黨團擬具「空
+ 氣污染防制法第三十條條文修正草案」，請審議案。
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/10 14:00-15:00\n\n
+ 會議事由：\n一、本院台灣民眾黨黨團擬具「空氣污染防
+ 制法第三十條條文修正草案」，請審議案。\n二、本院委
+ 員羅廷瑋等43人擬具「空氣污染防制法第二十七條、第二
+ 十八條及第三十條條文修正草案」，請審議案。\n三、本
+ 院委員王育敏等17人擬具「空氣污染防制法第二十七條、
+ 第二十八條及第三十條條文修正草案」，請審議案。\n\n
+ 詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026110991/details?meetingD
+ ate=115/11/10\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
+ 0853480126441776889\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCappI
+ nfo/download/communique1\\final\\pdf\\115\\88\\LCIDC01_1158802_00003.pdf\n
+ \n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110996-2026-11-11@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261111T123000
+DTEND;TZID=Asia/Taipei:20261111T133000
+SUMMARY:朝野黨團協商：一、本院社會福利及衛生環境委員
+ 會報告併案審查行政院函請審議、民進黨黨團、委員蔡
+ 易
+LOCATION:群賢樓802會議室
+DESCRIPTION:召集人：陳菁徽委員\n時間：115/11/11 12:30-13:30\n\n
+ 會議事由：\n一、本院社會福利及衛生環境委員會報告併
+ 案審查行政院函請審議、民進黨黨團、委員蔡易餘等17人
+ 、委員吳思瑤等18人、委員王美惠等22人、委員陳亭妃等1
+ 6人、委員楊瓊瓔等36人、委員王美惠等17人、委員鄭天財
+ Sra Kacaw等17人、委員張智倫等16人、委員廖偉翔等18人、
+ 委員張嘉郡等17人、委員羅廷瑋等18人、委員陳素月等18
+ 人、委員葉元之等18人、委員林月琴等23人、委員羅智強
+ 等16人、委員王育敏等17人、委員鍾佳濱等19人、委員王
+ 鴻薇等27人、委員王正旭等18人、委員黃捷等18人、國民
+ 黨黨團、委員徐巧芯等19人、委員洪孟楷等26人、委員李
+ 彥秀等16人、台灣民眾黨黨團、委員丁學忠等20人、委員
+ 伍麗華Saidhai Tahovecahe等17人、委員林宜瑾等22人、委員陳
+ 菁徽等18人、委員游顥等16人分別擬具「國民年金法部分
+ 條文修正草案」、委員王美惠等18人、委員劉建國等16人
+ 、委員馬文君等20人、委員徐巧芯等18人、台灣民眾黨黨
+ 團、委員陳俊宇等29人、委員黃秀芳等21人、委員羅廷瑋
+ 等16人、委員郭國文等17人、委員徐富癸等18人、委員林
+ 倩綺等18人、委員許宇甄等17人、委員蘇清泉等19人、委
+ 員林思銘等19人、委員邱鎮軍等19人、委員馬文君等18人
+ 、委員賴士葆等25人、委員涂權吉等18人分別擬具「國民
+ 年金法第五十四條之一條文修正草案」、委員何欣純等17
+ 人擬具「國民年金法第五十四條之一及第五十五條條文
+ 修正草案」、委員邱鎮軍等17人擬具「國民年金法第十五
+ 條及第五十四條之一條文修正草案」、委員邱鎮軍等21人
+ 、台灣民眾黨黨團、委員謝龍介等16人分別擬具「國民年
+ 金法第十五條及第五十條條文修正草案」、委員范雲等18
+ 人擬具「國民年金法第十五條、第五十條及第五十四條
+ 之一條文修正草案」、委員李坤城等20人、委員林思銘等
+ 17人分別擬具「國民年金法第十五條、第三十一條及第五
+ 十條條文修正草案」、委員邱鎮軍等19人擬具「國民年金
+ 法第三十一條條文修正草案」、委員賴士葆等28人擬具「
+ 國民年金法第五十條條文修正草案」、委員盧縣一等17人
+ 、委員高金素梅等18人分別擬具「國民年金法第三十一條
+ 、第五十三條及第五十四條之一條文修正草案」、委員
+ 賴惠員等23人擬具「國民年金法第十三條及第二十八條條
+ 文修正草案」、委員蘇巧慧等16人、委員賴士葆等28人分
+ 別擬具「國民年金法第十二條條文修正草案」、委員牛
+ 煦庭等21人、\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/202611
+ 0996/details?meetingDate=115/11/11\n會議影片：https://ivod.ly.gov.tw/
+ Demand/Meetvod?Meet=00252274395212530636\n公報紀錄：https://ppg.ly.go
+ v.tw/ppg/SittingCappInfo/download/communique1\\final\\pdf\\115\\88\\LCIDC0
+ 1_1158802_00004.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110995-2026-11-11@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261111T140000
+DTEND;TZID=Asia/Taipei:20261111T160000
+SUMMARY:朝野黨團協商：一、本院社會福利及衛生環境委員
+ 會報告併案審查行政院函請審議「性別平等工作法部分
+ 條
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：林月琴委員\n時間：115/11/11 14:00-16:00接
+ 續委員會議程進行\n\n會議事由：\n一、本院社會福利及
+ 衛生環境委員會報告併案審查行政院函請審議「性別平
+ 等工作法部分條文修正草案」及委員提案等共計130案。\n
+ （一）本院委員楊瓊瓔等29人擬具「性別平等工作法第十
+ 五條、第十九條及第二十三條之一條文修正草案」。\n二
+ 、本院社會福利及衛生環境委員會報告併案審查行政院
+ 函請審議「就業保險法部分條文修正草案」及委員提案
+ 等共計100案。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
+ 10995/details?meetingDate=115/11/11\n會議影片：https://ivod.ly.gov.tw
+ /Demand/Meetvod?Meet=00511540656849107174\n公報紀錄：https://ppg.ly.g
+ ov.tw/ppg/SittingCappInfo/download/communique1\\final\\pdf\\115\\88\\LCIDC
+ 01_1158802_00004.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
+ 以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111216-2026-11-13@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261113T090000
+DTEND;TZID=Asia/Taipei:20261113T090000
+SUMMARY:黨團協商：一、研商「國民年金法部分條文修正草
+ 案」等案。
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：韓院長國瑜\n時間：115/11/13 09:00\n\n會議
+ 事由：\n一、研商「國民年金法部分條文修正草案」等案
+ 。\n二、研商「性別平等工作法部分條文修正草案」等案
+ 。\n三、研商「就業保險法部分條文修正草案」案。\n\n
+ 詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026111216/details?meetingD
+ ate=115/11/13\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
+ 0230685325643720236\n公報紀錄1：https://ppg.ly.gov.tw/ppg/SittingCapp
+ Info/download/communique1\\final\\pdf\\115\\86\\LCIDC01_1158604_00005.pdf\
+ n公報紀錄2：https://ppg.ly.gov.tw/ppg/SittingCappInfo/download/commun
+ ique1\\final\\pdf\\115\\86\\LCIDC01_1158604_00006.pdf\n朝野黨團協商
+ 會議紀錄1151113.pdf：https://ppg.ly.gov.tw/ppg/SittingAttachmentCapp/
+ download/2026111216_1.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0
+ ；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111630-2026-11-17@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261117T120000
+DTEND;TZID=Asia/Taipei:20261117T130000
+SUMMARY:朝野黨團協商：國民黨黨團擬具「全民共享經濟成
+ 果及穩定民生特別條例草案」
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：林德福委員\n時間：115/11/17 12:00-13:00\n\n
+ 會議事由：\n國民黨黨團擬具「全民共享經濟成果及穩定
+ 民生特別條例草案」\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sitti
+ ngs/2026111630/details?meetingDate=115/11/17\n會議影片：https://ivod.
+ ly.gov.tw/Demand/Meetvod?Meet=00787774819577446714\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111740-2026-11-19@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261119T143000
+DTEND;TZID=Asia/Taipei:20261119T143000
+SUMMARY:黨團協商：研商 「115年度中央政府總預算追加預算
+ 案」相關事宜。
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：韓院長國瑜\n時間：115/11/19 14:30\n\n會議
+ 事由：\n研商 「115年度中央政府總預算追加預算案」相
+ 關事宜。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026111740/
+ details?meetingDate=115/11/19\n會議影片：https://ivod.ly.gov.tw/Deman
+ d/Meetvod?Meet=00480182883958046807\n公報紀錄：https://ppg.ly.gov.tw/
+ ppg/SittingCappInfo/download/communique1\\final\\pdf\\115\\88\\LCIDC01_115
+ 8802_00006.pdf\n朝野黨團協商會議紀錄1151119.pdf：https://ppg.ly
+ .gov.tw/ppg/SittingAttachmentCapp/download/2026111740_1.pdf\n\n資料來
+ 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111843-2026-11-20@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261120T090000
+DTEND;TZID=Asia/Taipei:20261120T090000
+SUMMARY:黨團協商：一、研商「學校供餐法草案」等案。
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：韓院長國瑜\n時間：115/11/20 09:00\n\n會議
+ 事由：\n一、研商「學校供餐法草案」等案。\n二、研商
+ 「全民共享經濟成果及穩定民生特別條例草案」等案。
+ （國民黨黨團提議）\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sitti
+ ngs/2026111843/details?meetingDate=115/11/20\n會議影片：https://ivod.
+ ly.gov.tw/Demand/Meetvod?Meet=00710648177028022069\n公報紀錄1：https:
+ //ppg.ly.gov.tw/ppg/SittingCappInfo/download/communique1\\final\\pdf\\115\
+ \88\\LCIDC01_1158802_00007.pdf\n公報紀錄2：https://ppg.ly.gov.tw/ppg/
+ SittingCappInfo/download/communique1\\final\\pdf\\115\\88\\LCIDC01_1158802
+ _00008.pdf\n朝野黨團協商會議紀錄1151120.pdf：https://ppg.ly.gov
+ .tw/ppg/SittingAttachmentCapp/download/2026111843_1.pdf\n\n資料來源：
+ LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120280-2026-12-07@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261207T133000
+DTEND;TZID=Asia/Taipei:20261207T143000
+SUMMARY:朝野黨團協商：一、協商(一)本院內政委員會報告
+ 併案審查委員林宜瑾等20人擬具「總統副總統選舉罷
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：廖先翔委員\n時間：115/12/07 13:30-14:30\n\n
+ 會議事由：\n一、協商(一)本院內政委員會報告併案審查
+ 委員林宜瑾等20人擬具「總統副總統選舉罷免法第十一條
+ 及第二十三條條文修正草案」、委員張雅琳等19人擬具「
+ 總統副總統選舉罷免法第十一條、第二十三條及第一百
+ 十七條條文修正草案」、委員范雲等17人、委員柯志恩等
+ 17人、委員王鴻薇等17人、委員陳秀寳等17人、委員吳沛
+ 憶等16人及委員黃捷等20人分別擬具「總統副總統選舉罷
+ 免法第十一條及第二十三條條文修正草案」案。(二)委員
+ 王美惠等17人擬具「總統副總統選舉罷免法第十一條條文
+ 修正草案」案。(三)委員徐富癸等16人擬具「總統副總統
+ 選舉罷免法第十一條及第二十三條條文修正草案」案。(
+ 四)委員伍麗華Saidhai Tahovecahe等20人擬具「總統副總統選
+ 舉罷免法第十一條及第二十三條條文修正草案」案。(五)
+ 委員林月琴等22人擬具「總統副總統選舉罷免法第十一條
+ 及第二十三條條文修正草案」案。(六)委員翁曉玲等20人
+ 擬具「總統副總統選舉罷免法第十一條及第二十三條條
+ 文修正草案」案。(七)委員王世堅等17人擬具「總統副總
+ 統選舉罷免法第十一條及第二十三條條文修正草案」案
+ 。(八)委員羅智強等18人擬具「總統副總統選舉罷免法第
+ 十一條及第二十三條條文修正草案」案。　\n二、協商(
+ 一)本院內政委員會報告併案審查委員林宜瑾等20人擬具
+ 「公職人員選舉罷免法第十四條條文修正草案」、委員
+ 張雅琳等19人擬具「公職人員選舉罷免法第十四條及第一
+ 百三十四條條文修正草案」、委員范雲等17人、委員柯志
+ 恩等18人、委員陳菁徽等17人、台灣民眾黨黨團、委員王
+ 鴻薇等17人、委員陳秀寳等17人、委員吳沛憶等16人及委
+ 員黃捷等20人分別擬具「公職人員選舉罷免法第十四條條
+ 文修正草案」案。(二)委員李坤城等16人擬具「公職人員
+ 選舉罷免法第十四條條文修正草案」案。(三)委員王美惠
+ 等17人擬具「公職人員選舉罷免法第十四條條文修正草案
+ 」案。(四)委員徐富癸等16人擬具「公職人員選舉罷免法
+ 第十四條條文修正草案」案。(五)委員伍麗華Saidhai Tahovec
+ ahe等20人擬具「公職人員選舉罷免法第十四條條文修正草
+ 案」案。(六)委員林思銘等18人擬具「公職人員選舉罷免
+ 法第十四條條文修正草案」案。(七)委員林月琴等22人擬
+ 具「公職人員選舉罷免法第十四條條文修正草案」案。(
+ 八)委員羅廷瑋等16人擬具「公職人員選舉罷免法第十四
+ 條條文修正草案」案。(九)委員翁\n\n詳細頁：https://ppg.ly
+ .gov.tw/ppg/sittings/2026120280/details?meetingDate=115/12/07\n會議影
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00081431197403065000\n\n
+ 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120282-2026-12-08@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261208T140000
+DTEND;TZID=Asia/Taipei:20261208T143000
+SUMMARY:朝野黨團協商：本院台灣民眾黨黨團擬具「預算法
+ 第八十一條之一及第一百條條文修正草案」，請審議案
+ 。
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：洪毓祥委員\n時間：115/12/08 14:00-14:30\n\n
+ 會議事由：\n本院台灣民眾黨黨團擬具「預算法第八十一
+ 條之一及第一百條條文修正草案」，請審議案。\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026120282/details?meetingDate=11
+ 5/12/08\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0063057
+ 9301494859281\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法
+ 院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120284-2026-12-08@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261208T143000
+DTEND;TZID=Asia/Taipei:20261208T150000
+SUMMARY:朝野黨團協商：本院台灣民眾黨黨團，提案要求行
+ 政院在有關水質安全及環評法規檢討完成前，暫停核准
+ 任
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：洪毓祥委員\n時間：115/12/08 14:30-15:00\n\n
+ 會議事由：\n本院台灣民眾黨黨團，提案要求行政院在有
+ 關水質安全及環評法規檢討完成前，暫停核准任何水庫
+ 型光電執照，以避免使國家最關鍵之水資源安全暴露於
+ 高風險之實驗性操作中，致使不當開發侵入民生水源區
+ ，悖離社會公義與公共利益，是否有當？請公決案。\n\n
+ 詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026120284/details?meetingD
+ ate=115/12/08\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
+ 0878156831333707115\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120286-2026-12-08@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261208T150000
+DTEND;TZID=Asia/Taipei:20261208T160000
+SUMMARY:朝野黨團協商：本院台灣民眾黨黨團擬具「法院組
+ 織法第九十條條文修正草案」，請審議案。
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/08 15:00-16:00\n\n
+ 會議事由：\n本院台灣民眾黨黨團擬具「法院組織法第九
+ 十條條文修正草案」，請審議案。\n\n詳細頁：https://ppg.l
+ y.gov.tw/ppg/sittings/2026120286/details?meetingDate=115/12/08\n會議影
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00497843851192924215\n\n
+ 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
+END:VEVENT
+END:VCALENDAR

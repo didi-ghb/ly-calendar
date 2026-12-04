@@ -1,0 +1,514 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ly-calendar//zh-TW//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:立法院會議｜院會
+X-WR-CALDESC:院會
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026093059-2026-10-06@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261006T090000
+DTEND;TZID=Asia/Taipei:20261006T180000
+SUMMARY:院會 第2次會議
+LOCATION:議場
+DESCRIPTION:時間：115/10/06 09:00-18:00\n\n會議事由：\n對行政院
+ 院長施政報告進行質詢。\n\n詳細頁：https://ppg.ly.gov.tw/ppg
+ /sittings/2026093059/details?meetingDate=115/10/06\n會議影片1：https:
+ //ivod.ly.gov.tw/Demand/Meetvod?Meet=00852352100700086986\n會議影片2
+ ：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00432726815054034188\n會議
+ 影片3：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00991396704372047749\
+ n本次會議議事錄：https://ppg.ly.gov.tw/ppg/SittingYuanInfo/downloa
+ d/agendarec1/02/pdf/11/06/02LCEWC03_110602.pdf\n公報紀錄：https://ppg
+ .ly.gov.tw/ppg/sittings/download-publication?meetingNo=2026093059\n11-6-2
+ 開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6093059/PPGB60500_0703_21041_1150930_0001.pdf\n\n資料來源：LYAPI（Op
+ enFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026093059-2026-10-13@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261013T090000
+DTEND;TZID=Asia/Taipei:20261013T180000
+SUMMARY:院會 第2次會議
+LOCATION:議場
+DESCRIPTION:時間：115/10/13 09:00-18:00\n\n會議事由：\n對行政院
+ 院長施政報告進行質詢。\n\n詳細頁：https://ppg.ly.gov.tw/ppg
+ /sittings/2026093059/details?meetingDate=115/10/13\n會議影片1：https:
+ //ivod.ly.gov.tw/Demand/Meetvod?Meet=00852352100700086986\n會議影片2
+ ：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00432726815054034188\n會議
+ 影片3：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00991396704372047749\
+ n本次會議議事錄：https://ppg.ly.gov.tw/ppg/SittingYuanInfo/downloa
+ d/agendarec1/02/pdf/11/06/02LCEWC03_110602.pdf\n公報紀錄：https://ppg
+ .ly.gov.tw/ppg/sittings/download-publication?meetingNo=2026093059\n11-6-2
+ 開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6093059/PPGB60500_0703_21041_1150930_0001.pdf\n\n資料來源：LYAPI（Op
+ enFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101417-2026-10-16@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261016T090000
+DTEND;TZID=Asia/Taipei:20261016T180000
+SUMMARY:院會 第3次會議
+LOCATION:議場
+DESCRIPTION:時間：115/10/16 09:00-18:00\n\n會議事由：\n一、討論
+ 事項：本院社會福利及衛生環境委員會報告併案審查委
+ 員許宇甄等22人擬具「老人福利法增訂第二十二條之一條
+ 文草案」、委員馬文君等16人擬具「老人福利法第二十五
+ 條條文修正草案」、委員張嘉郡等20人、國民黨黨團、委
+ 員黃健豪等17人、委員王育敏等19人分別擬具「老人福利
+ 法第二十二條條文修正草案」及台灣民眾黨黨團擬具「
+ 老人福利法第二十二條及第二十五條條文修正草案」案
+ ；本院委員蘇清泉等27人擬具「老人福利法第二十二條條
+ 文修正草案」，請審議案；本院委員翁曉玲等17人擬具「
+ 老人福利法第二十五條條文修正草案」，請審議案；本
+ 院委員邱若華等20人擬具「老人福利法第二十五條條文修
+ 正草案」，請審議案；本院委員徐欣瑩等21人擬具「老人
+ 福利法第二十五條條文修正草案」，請審議案；本院委
+ 員顏寬恒等18人擬具「老人福利法第二十五條條文修正草
+ 案」，請審議案；本院委員盧縣一等16人擬具「老人福利
+ 法第二十五條條文修正草案」，請審議案；本院委員陳
+ 雪生等31人擬具「老人福利法第二十五條條文修正草案」
+ ，請審議案；本院委員陳超明等17人擬具「老人福利法第
+ 二十二條條文修正草案」，請審議案等3案。二、對行政
+ 院院長施政報告繼續質詢。三、10月16日上午9時至10時為
+ 國是論壇時間。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
+ 26101417/details?meetingDate=115/10/16\n會議影片1：https://ivod.ly.go
+ v.tw/Demand/Meetvod?Meet=00934573338376930587\n會議影片2：https://ivo
+ d.ly.gov.tw/Demand/Meetvod?Meet=00096448369076887715\n11-6-3開會通知
+ 單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101417/PPGB
+ 60500_0703_21041_1151014_0001.pdf\n\n資料來源：LYAPI（OpenFun），C
+ C-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101417-2026-10-20@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261020T090000
+DTEND;TZID=Asia/Taipei:20261020T180000
+SUMMARY:院會 第3次會議
+LOCATION:議場
+DESCRIPTION:時間：115/10/20 09:00-18:00\n\n會議事由：\n一、討論
+ 事項：本院社會福利及衛生環境委員會報告併案審查委
+ 員許宇甄等22人擬具「老人福利法增訂第二十二條之一條
+ 文草案」、委員馬文君等16人擬具「老人福利法第二十五
+ 條條文修正草案」、委員張嘉郡等20人、國民黨黨團、委
+ 員黃健豪等17人、委員王育敏等19人分別擬具「老人福利
+ 法第二十二條條文修正草案」及台灣民眾黨黨團擬具「
+ 老人福利法第二十二條及第二十五條條文修正草案」案
+ ；本院委員蘇清泉等27人擬具「老人福利法第二十二條條
+ 文修正草案」，請審議案；本院委員翁曉玲等17人擬具「
+ 老人福利法第二十五條條文修正草案」，請審議案；本
+ 院委員邱若華等20人擬具「老人福利法第二十五條條文修
+ 正草案」，請審議案；本院委員徐欣瑩等21人擬具「老人
+ 福利法第二十五條條文修正草案」，請審議案；本院委
+ 員顏寬恒等18人擬具「老人福利法第二十五條條文修正草
+ 案」，請審議案；本院委員盧縣一等16人擬具「老人福利
+ 法第二十五條條文修正草案」，請審議案；本院委員陳
+ 雪生等31人擬具「老人福利法第二十五條條文修正草案」
+ ，請審議案；本院委員陳超明等17人擬具「老人福利法第
+ 二十二條條文修正草案」，請審議案等3案。二、對行政
+ 院院長施政報告繼續質詢。三、10月16日上午9時至10時為
+ 國是論壇時間。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
+ 26101417/details?meetingDate=115/10/20\n會議影片1：https://ivod.ly.go
+ v.tw/Demand/Meetvod?Meet=00934573338376930587\n會議影片2：https://ivo
+ d.ly.gov.tw/Demand/Meetvod?Meet=00096448369076887715\n11-6-3開會通知
+ 單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101417/PPGB
+ 60500_0703_21041_1151014_0001.pdf\n\n資料來源：LYAPI（OpenFun），C
+ C-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102170-2026-10-23@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261023T090000
+DTEND;TZID=Asia/Taipei:20261023T180000
+SUMMARY:院會 第4次會議
+LOCATION:議場
+DESCRIPTION:時間：115/10/23 09:00-18:00\n\n會議事由：\n一、行政
+ 院院長、主計長、財政部部長列席報告「115年度中央政
+ 府總預算追加預算案」編製經過並備質詢。（10月23日）
+ 二、行政院院長、主計長、財政部部長列席報告「116年
+ 度中央政府總預算案」編製經過並備質詢。（10月27日）
+ 三、10月23日上午9時至10時為國是論壇時間。四、10月27日
+ 下午2時15分至2時30分為處理臨時提案時間。\n\n詳細頁：h
+ ttps://ppg.ly.gov.tw/ppg/sittings/2026102170/details?meetingDate=115/10/23
+ \n會議影片1：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0034063527597
+ 7877133\n會議影片2：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=006038
+ 80166578793245\n本次會議議事錄：https://ppg.ly.gov.tw/ppg/SittingY
+ uanInfo/download/agendarec1/02/pdf/11/06/04LCEWC03_110604.pdf\n公報紀
+ 錄：https://ppg.ly.gov.tw/ppg/sittings/download-publication?meetingNo=20
+ 26102170\n11-6-4開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachm
+ ent/download/2026102170/PPGB60500_0703_21041_1151021_0001.pdf\n\n資料來
+ 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102170-2026-10-27@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261027T090000
+DTEND;TZID=Asia/Taipei:20261027T180000
+SUMMARY:院會 第4次會議
+LOCATION:議場
+DESCRIPTION:時間：115/10/27 09:00-18:00\n\n會議事由：\n一、行政
+ 院院長、主計長、財政部部長列席報告「115年度中央政
+ 府總預算追加預算案」編製經過並備質詢。（10月23日）
+ 二、行政院院長、主計長、財政部部長列席報告「116年
+ 度中央政府總預算案」編製經過並備質詢。（10月27日）
+ 三、10月23日上午9時至10時為國是論壇時間。四、10月27日
+ 下午2時15分至2時30分為處理臨時提案時間。\n\n詳細頁：h
+ ttps://ppg.ly.gov.tw/ppg/sittings/2026102170/details?meetingDate=115/10/27
+ \n會議影片1：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0034063527597
+ 7877133\n會議影片2：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=006038
+ 80166578793245\n本次會議議事錄：https://ppg.ly.gov.tw/ppg/SittingY
+ uanInfo/download/agendarec1/02/pdf/11/06/04LCEWC03_110604.pdf\n公報紀
+ 錄：https://ppg.ly.gov.tw/ppg/sittings/download-publication?meetingNo=20
+ 26102170\n11-6-4開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachm
+ ent/download/2026102170/PPGB60500_0703_21041_1151021_0001.pdf\n\n資料來
+ 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102811-2026-10-30@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261030T090000
+DTEND;TZID=Asia/Taipei:20261030T180000
+SUMMARY:院會 第5次會議
+LOCATION:議場
+DESCRIPTION:時間：115/10/30 09:00-18:00\n\n會議事由：\n一、本院
+ 司法及法制委員會報告併案審查行政院、司法院函請審
+ 議、委員翁曉玲等17人擬具「中華民國刑法第一百八十五
+ 條之三條文修正草案」、委員廖先翔等17人擬具「中華民
+ 國刑法第一百八十五條之三及第一百八十五條之四條文
+ 修正草案」、委員洪孟楷等18人擬具「中華民國刑法第一
+ 百八十五條之三條文修正草案」、委員徐欣瑩等18人、委
+ 員羅廷瑋等17人分別擬具「中華民國刑法第一百八十五條
+ 之三及第一百八十五條之四條文修正草案」、委員柯志
+ 恩等16人、委員林倩綺等21人、委員邱若華等19人分別擬
+ 具「中華民國刑法第一百八十五條之三條文修正草案」
+ 、委員萬美玲等19人擬具「中華民國刑法第一百八十五條
+ 之三及第一百八十五條之四條文修正草案」、委員陳亭
+ 妃等16人、委員黃秀芳等20人、委員賴瑞隆等16人、委員
+ 林思銘等21人分別擬具「中華民國刑法第一百八十五條之
+ 三條文修正草案」、委員傅崐萁等17人擬具「中華民國刑
+ 法第一百八十五條之三及第一百八十五條之五條文修正
+ 草案」、委員陳菁徽等22人、委員張智倫等16人、委員徐
+ 巧芯等17人分別擬具「中華民國刑法第一百八十五條之三
+ 條文修正草案」、委員邱鎮軍等20人擬具「中華民國刑法
+ 第一百八十五條之三、第一百八十五條之四及第一百八
+ 十五條之五條文修正草案」、台灣民眾黨黨團、委員洪
+ 孟楷等21人、委員葉元之等18人、委員王義川等17人、委
+ 員賴士葆等25人分別擬具「中華民國刑法第一百八十五條
+ 之三條文修正草案」、委員涂權吉等19人擬具「中華民國
+ 刑法第一百八十五條之三及第一百八十五條之五條文修
+ 正草案」、委員楊瓊瓔等31人、委員魯明哲等16人、委員
+ 張嘉郡等21人、委員王育敏等19人、委員黃健豪等17人、
+ 委員王美惠等17人、委員陳素月等17人、委員林淑芬等26
+ 人、委員李坤城等19人分別擬具「中華民國刑法第一百八
+ 十五條之三條文修正草案」、委員盧縣一等16人擬具「中
+ 華民國刑法第一百八十五條之三及第一百八十五條之五
+ 條文修正草案」、委員謝龍介等16人、委員羅智強等18人
+ 、委員翁曉玲等18人、委員李彥秀等18人、委員許宇甄等2
+ 3人、委員萬美玲等17人、委員林楚茵等17人、委員羅美玲
+ 等16人、委員陳培瑜等18人分別擬具「中華民國刑法第一
+ 百八十五條之三條文修正草案」、委員張宏陸等21人擬具
+ 「中華民國刑法第一百八十五條之三及第一百八十五條
+ 之五條文修正草案」、委員李柏毅等16人、委員廖偉翔等
+ 16人、委員伍麗華Sai\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittin
+ gs/2026102811/details?meetingDate=115/10/30\n會議影片1：https://ivod.
+ ly.gov.tw/Demand/Meetvod?Meet=00412430347114210078\n會議影片2：https:
+ //ivod.ly.gov.tw/Demand/Meetvod?Meet=00922615355896342430\n11-6-5開會通
+ 知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102811/P
+ PGB60500_0703_21041_1151028_0001.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102811-2026-11-03@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261103T090000
+DTEND;TZID=Asia/Taipei:20261103T180000
+SUMMARY:院會 第5次會議
+LOCATION:議場
+DESCRIPTION:時間：115/11/03 09:00-18:00\n\n會議事由：\n一、本院
+ 司法及法制委員會報告併案審查行政院、司法院函請審
+ 議、委員翁曉玲等17人擬具「中華民國刑法第一百八十五
+ 條之三條文修正草案」、委員廖先翔等17人擬具「中華民
+ 國刑法第一百八十五條之三及第一百八十五條之四條文
+ 修正草案」、委員洪孟楷等18人擬具「中華民國刑法第一
+ 百八十五條之三條文修正草案」、委員徐欣瑩等18人、委
+ 員羅廷瑋等17人分別擬具「中華民國刑法第一百八十五條
+ 之三及第一百八十五條之四條文修正草案」、委員柯志
+ 恩等16人、委員林倩綺等21人、委員邱若華等19人分別擬
+ 具「中華民國刑法第一百八十五條之三條文修正草案」
+ 、委員萬美玲等19人擬具「中華民國刑法第一百八十五條
+ 之三及第一百八十五條之四條文修正草案」、委員陳亭
+ 妃等16人、委員黃秀芳等20人、委員賴瑞隆等16人、委員
+ 林思銘等21人分別擬具「中華民國刑法第一百八十五條之
+ 三條文修正草案」、委員傅崐萁等17人擬具「中華民國刑
+ 法第一百八十五條之三及第一百八十五條之五條文修正
+ 草案」、委員陳菁徽等22人、委員張智倫等16人、委員徐
+ 巧芯等17人分別擬具「中華民國刑法第一百八十五條之三
+ 條文修正草案」、委員邱鎮軍等20人擬具「中華民國刑法
+ 第一百八十五條之三、第一百八十五條之四及第一百八
+ 十五條之五條文修正草案」、台灣民眾黨黨團、委員洪
+ 孟楷等21人、委員葉元之等18人、委員王義川等17人、委
+ 員賴士葆等25人分別擬具「中華民國刑法第一百八十五條
+ 之三條文修正草案」、委員涂權吉等19人擬具「中華民國
+ 刑法第一百八十五條之三及第一百八十五條之五條文修
+ 正草案」、委員楊瓊瓔等31人、委員魯明哲等16人、委員
+ 張嘉郡等21人、委員王育敏等19人、委員黃健豪等17人、
+ 委員王美惠等17人、委員陳素月等17人、委員林淑芬等26
+ 人、委員李坤城等19人分別擬具「中華民國刑法第一百八
+ 十五條之三條文修正草案」、委員盧縣一等16人擬具「中
+ 華民國刑法第一百八十五條之三及第一百八十五條之五
+ 條文修正草案」、委員謝龍介等16人、委員羅智強等18人
+ 、委員翁曉玲等18人、委員李彥秀等18人、委員許宇甄等2
+ 3人、委員萬美玲等17人、委員林楚茵等17人、委員羅美玲
+ 等16人、委員陳培瑜等18人分別擬具「中華民國刑法第一
+ 百八十五條之三條文修正草案」、委員張宏陸等21人擬具
+ 「中華民國刑法第一百八十五條之三及第一百八十五條
+ 之五條文修正草案」、委員李柏毅等16人、委員廖偉翔等
+ 16人、委員伍麗華Sai\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittin
+ gs/2026102811/details?meetingDate=115/11/03\n會議影片1：https://ivod.
+ ly.gov.tw/Demand/Meetvod?Meet=00412430347114210078\n會議影片2：https:
+ //ivod.ly.gov.tw/Demand/Meetvod?Meet=00922615355896342430\n11-6-5開會通
+ 知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102811/P
+ PGB60500_0703_21041_1151028_0001.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110447-2026-11-06@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261106T090000
+DTEND;TZID=Asia/Taipei:20261106T180000
+SUMMARY:院會 第6次會議
+LOCATION:議場
+DESCRIPTION:時間：115/11/06 09:00-18:00\n\n會議事由：\n一、本院
+ 社會福利及衛生環境委員會報告併案審查行政院函請審
+ 議、民進黨黨團、委員蔡易餘等17人、委員吳思瑤等18人
+ 、委員王美惠等22人、委員陳亭妃等16人、委員楊瓊瓔等3
+ 6人、委員王美惠等17人、委員鄭天財Sra Kacaw等17人、委員
+ 張智倫等16人、委員廖偉翔等18人、委員張嘉郡等17人、
+ 委員羅廷瑋等18人、委員陳素月等18人、委員葉元之等18
+ 人、委員林月琴等23人、委員羅智強等16人、委員王育敏
+ 等17人、委員鍾佳濱等19人、委員王鴻薇等27人、委員王
+ 正旭等18人、委員黃捷等18人、國民黨黨團、委員徐巧芯
+ 等19人、委員洪孟楷等26人、委員李彥秀等16人、台灣民
+ 眾黨黨團、委員丁學忠等20人、委員伍麗華Saidhai Tahovecahe
+ 等17人、委員林宜瑾等22人、委員陳菁徽等18人、委員游
+ 顥等16人分別擬具「國民年金法部分條文修正草案」、委
+ 員王美惠等18人、委員劉建國等16人、委員馬文君等20人
+ 、委員徐巧芯等18人、台灣民眾黨黨團、委員陳俊宇等29
+ 人、委員黃秀芳等21人、委員羅廷瑋等16人、委員郭國文
+ 等17人、委員徐富癸等18人、委員林倩綺等18人、委員許
+ 宇甄等17人、委員蘇清泉等19人、委員林思銘等19人、委
+ 員邱鎮軍等19人、委員馬文君等18人、委員賴士葆等25人
+ 、委員涂權吉等18人分別擬具「國民年金法第五十四條之
+ 一條文修正草案」、委員何欣純等17人擬具「國民年金法
+ 第五十四條之一及第五十五條條文修正草案」、委員邱
+ 鎮軍等17人擬具「國民年金法第十五條及第五十四條之一
+ 條文修正草案」、委員邱鎮軍等21人、台灣民眾黨黨團、
+ 委員謝龍介等16人分別擬具「國民年金法第十五條及第五
+ 十條條文修正草案」、委員范雲等18人擬具「國民年金法
+ 第十五條、第五十條及第五十四條之一條文修正草案」
+ 、委員李坤城等20人、委員林思銘等17人分別擬具「國民
+ 年金法第十五條、第三十一條及第五十條條文修正草案
+ 」、委員邱鎮軍等19人擬具「國民年金法第三十一條條文
+ 修正草案」、委員賴士葆等28人擬具「國民年金法第五十
+ 條條文修正草案」、委員盧縣一等17人、委員高金素梅等
+ 18人分別擬具「國民年金法第三十一條、第五十三條及第
+ 五十四條之一條文修正草案」、委員賴惠員等23人擬具「
+ 國民年金法第十三條及第二十八條條文修正草案」、委
+ 員蘇巧慧等16人、委員賴士葆等28人分別擬具「國民年金
+ 法第十二條條文修正草案」、委員牛煦庭等21人、\n\n詳
+ 細頁：https://ppg.ly.gov.tw/ppg/sittings/2026110447/details?meetingDate
+ =115/11/06\n會議影片1：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=001
+ 22137223856804830\n會議影片2：https://ivod.ly.gov.tw/Demand/Meetvod?M
+ eet=00155037641461969255\n11-6-6開會通知單：https://ppg.ly.gov.tw/pp
+ g/SittingAttachment/download/2026110447/PPGB60500_0703_21041_1151104_0001.
+ pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
+ 公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110447-2026-11-10@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261110T090000
+DTEND;TZID=Asia/Taipei:20261110T180000
+SUMMARY:院會 第6次會議
+LOCATION:議場
+DESCRIPTION:時間：115/11/10 09:00-18:00\n\n會議事由：\n一、本院
+ 社會福利及衛生環境委員會報告併案審查行政院函請審
+ 議、民進黨黨團、委員蔡易餘等17人、委員吳思瑤等18人
+ 、委員王美惠等22人、委員陳亭妃等16人、委員楊瓊瓔等3
+ 6人、委員王美惠等17人、委員鄭天財Sra Kacaw等17人、委員
+ 張智倫等16人、委員廖偉翔等18人、委員張嘉郡等17人、
+ 委員羅廷瑋等18人、委員陳素月等18人、委員葉元之等18
+ 人、委員林月琴等23人、委員羅智強等16人、委員王育敏
+ 等17人、委員鍾佳濱等19人、委員王鴻薇等27人、委員王
+ 正旭等18人、委員黃捷等18人、國民黨黨團、委員徐巧芯
+ 等19人、委員洪孟楷等26人、委員李彥秀等16人、台灣民
+ 眾黨黨團、委員丁學忠等20人、委員伍麗華Saidhai Tahovecahe
+ 等17人、委員林宜瑾等22人、委員陳菁徽等18人、委員游
+ 顥等16人分別擬具「國民年金法部分條文修正草案」、委
+ 員王美惠等18人、委員劉建國等16人、委員馬文君等20人
+ 、委員徐巧芯等18人、台灣民眾黨黨團、委員陳俊宇等29
+ 人、委員黃秀芳等21人、委員羅廷瑋等16人、委員郭國文
+ 等17人、委員徐富癸等18人、委員林倩綺等18人、委員許
+ 宇甄等17人、委員蘇清泉等19人、委員林思銘等19人、委
+ 員邱鎮軍等19人、委員馬文君等18人、委員賴士葆等25人
+ 、委員涂權吉等18人分別擬具「國民年金法第五十四條之
+ 一條文修正草案」、委員何欣純等17人擬具「國民年金法
+ 第五十四條之一及第五十五條條文修正草案」、委員邱
+ 鎮軍等17人擬具「國民年金法第十五條及第五十四條之一
+ 條文修正草案」、委員邱鎮軍等21人、台灣民眾黨黨團、
+ 委員謝龍介等16人分別擬具「國民年金法第十五條及第五
+ 十條條文修正草案」、委員范雲等18人擬具「國民年金法
+ 第十五條、第五十條及第五十四條之一條文修正草案」
+ 、委員李坤城等20人、委員林思銘等17人分別擬具「國民
+ 年金法第十五條、第三十一條及第五十條條文修正草案
+ 」、委員邱鎮軍等19人擬具「國民年金法第三十一條條文
+ 修正草案」、委員賴士葆等28人擬具「國民年金法第五十
+ 條條文修正草案」、委員盧縣一等17人、委員高金素梅等
+ 18人分別擬具「國民年金法第三十一條、第五十三條及第
+ 五十四條之一條文修正草案」、委員賴惠員等23人擬具「
+ 國民年金法第十三條及第二十八條條文修正草案」、委
+ 員蘇巧慧等16人、委員賴士葆等28人分別擬具「國民年金
+ 法第十二條條文修正草案」、委員牛煦庭等21人、\n\n詳
+ 細頁：https://ppg.ly.gov.tw/ppg/sittings/2026110447/details?meetingDate
+ =115/11/10\n會議影片1：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=001
+ 22137223856804830\n會議影片2：https://ivod.ly.gov.tw/Demand/Meetvod?M
+ eet=00155037641461969255\n11-6-6開會通知單：https://ppg.ly.gov.tw/pp
+ g/SittingAttachment/download/2026110447/PPGB60500_0703_21041_1151104_0001.
+ pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
+ 公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111104-2026-11-13@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261113T090000
+DTEND;TZID=Asia/Taipei:20261113T180000
+SUMMARY:院會 第7次會議
+LOCATION:議場
+DESCRIPTION:時間：115/11/13 09:00-18:00\n\n會議事由：\n一、討論
+ 事項：本院社會福利及衛生環境委員會報告併案審查行
+ 政院函請審議「國民年金法部分條文修正草案」等案共4
+ 案。（11月13日）二、對行政院院長施政報告繼續質詢。
+ （11月17日）\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026111
+ 104/details?meetingDate=115/11/13\n會議影片1：https://ivod.ly.gov.tw/
+ Demand/Meetvod?Meet=00274648864760194791\n會議影片2：https://ivod.ly.
+ gov.tw/Demand/Meetvod?Meet=00932548528884736450\n討論事項簡表(院會
+ 議程草案)：https://ppg.ly.gov.tw/ppg/SittingConsultationConclusionDow
+ nload/download/resources/ppgb32100/B202611111331180.pdf\n11-6-7開會通
+ 知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111104/P
+ PGB60500_0703_21041_1151111_0001.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111104-2026-11-17@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261117T090000
+DTEND;TZID=Asia/Taipei:20261117T180000
+SUMMARY:院會 第7次會議
+LOCATION:議場
+DESCRIPTION:時間：115/11/17 09:00-18:00\n\n會議事由：\n一、討論
+ 事項：本院社會福利及衛生環境委員會報告併案審查行
+ 政院函請審議「國民年金法部分條文修正草案」等案共4
+ 案。（11月13日）二、對行政院院長施政報告繼續質詢。
+ （11月17日）\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026111
+ 104/details?meetingDate=115/11/17\n會議影片1：https://ivod.ly.gov.tw/
+ Demand/Meetvod?Meet=00274648864760194791\n會議影片2：https://ivod.ly.
+ gov.tw/Demand/Meetvod?Meet=00932548528884736450\n討論事項簡表(院會
+ 議程草案)：https://ppg.ly.gov.tw/ppg/SittingConsultationConclusionDow
+ nload/download/resources/ppgb32100/B202611111331180.pdf\n11-6-7開會通
+ 知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111104/P
+ PGB60500_0703_21041_1151111_0001.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111842-2026-11-20@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261120T090000
+DTEND;TZID=Asia/Taipei:20261120T180000
+SUMMARY:院會 第8次會議
+LOCATION:議場
+DESCRIPTION:時間：115/11/20 09:00-18:00\n\n會議事由：\n一、討論
+ 事項：本院國民黨黨團，建請院會作成決議：「執政的
+ 民進黨賴卓政府應向高雄、臺南民眾道歉，立即拆除已
+ 設置供應民生、灌溉用水水庫的光電板，未來所有涉及
+ 供應民生用水或民生備援水源的水庫，一律禁止設置光
+ 電設施，以確保人民飲用水安全，維護國人健康。」是
+ 否有當？請公決案等6案。（11月20日）二、對行政院院長
+ 施政報告繼續質詢。（12月1日）\n\n詳細頁：https://ppg.ly.g
+ ov.tw/ppg/sittings/2026111842/details?meetingDate=115/11/20\n會議影片1
+ ：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00320093123306737706\n會議
+ 影片2：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00545041384851421035\
+ n討論事項簡表(院會議程草案)：https://ppg.ly.gov.tw/ppg/Sittin
+ gConsultationConclusionDownload/download/resources/ppgb32100/B202611180937
+ 280.pdf\n11-6-8開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026111842/PPGB60500_0703_21041_1151118_0001.pdf\n\n資料來
+ 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111842-2026-12-01@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261201T090000
+DTEND;TZID=Asia/Taipei:20261201T180000
+SUMMARY:院會 第8次會議
+LOCATION:議場
+DESCRIPTION:時間：115/12/01 09:00-18:00\n\n會議事由：\n一、討論
+ 事項：本院國民黨黨團，建請院會作成決議：「執政的
+ 民進黨賴卓政府應向高雄、臺南民眾道歉，立即拆除已
+ 設置供應民生、灌溉用水水庫的光電板，未來所有涉及
+ 供應民生用水或民生備援水源的水庫，一律禁止設置光
+ 電設施，以確保人民飲用水安全，維護國人健康。」是
+ 否有當？請公決案等6案。（11月20日）二、對行政院院長
+ 施政報告繼續質詢。（12月1日）\n\n詳細頁：https://ppg.ly.g
+ ov.tw/ppg/sittings/2026111842/details?meetingDate=115/12/01\n會議影片1
+ ：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00320093123306737706\n會議
+ 影片2：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00545041384851421035\
+ n討論事項簡表(院會議程草案)：https://ppg.ly.gov.tw/ppg/Sittin
+ gConsultationConclusionDownload/download/resources/ppgb32100/B202611180937
+ 280.pdf\n11-6-8開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026111842/PPGB60500_0703_21041_1151118_0001.pdf\n\n資料來
+ 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120279-2026-12-04@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261204T090000
+DTEND;TZID=Asia/Taipei:20261204T180000
+SUMMARY:院會 第9次會議
+LOCATION:議場
+DESCRIPTION:時間：115/12/04 09:00-18:00\n\n會議事由：\n對行政院
+ 院長施政報告繼續質詢。\n\n詳細頁：https://ppg.ly.gov.tw/ppg
+ /sittings/2026120279/details?meetingDate=115/12/04\n會議影片1：https:
+ //ivod.ly.gov.tw/Demand/Meetvod?Meet=00817334514328485865\n會議影片2
+ ：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00705952617700539506\n11-6-9
+ 開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6120279/PPGB60500_0703_21041_1151202_0001.pdf\n\n資料來源：LYAPI（Op
+ enFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120279-2026-12-08@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261208T090000
+DTEND;TZID=Asia/Taipei:20261208T180000
+SUMMARY:院會 第9次會議
+LOCATION:議場
+DESCRIPTION:時間：115/12/08 09:00-18:00\n\n會議事由：\n對行政院
+ 院長施政報告繼續質詢。\n\n詳細頁：https://ppg.ly.gov.tw/ppg
+ /sittings/2026120279/details?meetingDate=115/12/08\n會議影片1：https:
+ //ivod.ly.gov.tw/Demand/Meetvod?Meet=00817334514328485865\n會議影片2
+ ：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00705952617700539506\n11-6-9
+ 開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6120279/PPGB60500_0703_21041_1151202_0001.pdf\n\n資料來源：LYAPI（Op
+ enFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+END:VCALENDAR

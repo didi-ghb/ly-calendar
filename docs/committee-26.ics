@@ -1,0 +1,696 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ly-calendar//zh-TW//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:立法院會議｜社會福利及衛生環境委員會
+X-WR-CALDESC:社會福利及衛生環境委員會
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026100769-2026-10-08@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261008T090000
+DTEND;TZID=Asia/Taipei:20261008T120000
+SUMMARY:社會福利及衛生環境委員會第1次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：(現場推舉)委員\n時間：115/10/08 09:00-12:0
+ 0\n\n會議事由：\n選舉第11屆第6會期本會召集委員\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026100769/details?meetingDate=11
+ 5/10/08\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026100893-2026-10-12@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261012T090000
+DTEND;TZID=Asia/Taipei:20261012T173000
+SUMMARY:社會福利及衛生環境委員會第2次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：陳菁徽委員\n時間：115/10/12 09:00-17:30\n\n
+ 會議事由：\n邀請衛生福利部部長、法務部、法務部調查
+ 局、教育部、財政部、海洋委員會、海洋委員會海巡署
+ 、內政部警政署就「減害計畫執行成效及毒癮治療量能
+ 與毒品邊境、校園及相關防制精進作為」進行專題報告
+ ，並備質詢。\n【10月12、14及15日，三天一次會】\n\n詳細
+ 頁：https://ppg.ly.gov.tw/ppg/sittings/2026100893/details?meetingDate=11
+ 5/10/12\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0068414
+ 0610707874628\n11-6-2開會通知單：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026100893/PPGB60500_4500_21081_1151008_0001.docx\n11510
+ 12_衛環_教育部防制校園藥物濫用專題報告：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026100893/40110001700101262002.pdf\n
+ 1151012衛環-警政署書面報告v6：https://ppg.ly.gov.tw/ppg/SittingA
+ ttachment/download/2026100893/28900281001046101002.pdf\n1151012財政部
+ 書面報告-減害計畫執行成效：https://ppg.ly.gov.tw/ppg/SittingA
+ ttachment/download/2026100893/01122651200006108003.pdf\n1151012海洋委
+ 員會暨海巡署專題報告：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026100893/10022063221007160002.pdf\n1151012法務部-減害
+ 計畫執行成效等：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
+ ad/2026100893/01025000116323280002.pdf\n1151012衛環-減害計畫執行
+ 成效及毒癮治療量能書面報告(衛福部)：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026100893/42006012121000930002.pdf\n\n資
+ 料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為
+ 準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101201-2026-10-14@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261014T090000
+DTEND;TZID=Asia/Taipei:20261014T173000
+SUMMARY:社會福利及衛生環境委員會第2次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：陳菁徽委員\n時間：115/10/14 09:00-17:30\n\n
+ 會議事由：\n繼續審查及審查「國民年金法部分條文修正
+ 草案」等74案。\n(一)繼續審查行政院函請審議「國民年
+ 金法部分條文修正草案」案。\n(二)繼續審查委員何欣純
+ 等17人擬具「國民年金法第五十四條之一及第五十五條條
+ 文修正草案」案。\n(三)繼續審查委員邱鎮軍等17人擬具
+ 「國民年金法第十五條及五十四條之一條文修正草案」
+ 案。\n(四)繼續審查委員王美惠等18人擬具「國民年金法
+ 第五十四條之一條文修正草案」案。\n(五)繼續審查委員
+ 劉建國等16人擬具「國民年金法第五十四條之一條文修正
+ 草案」案。\n(六)繼續審查委員馬文君等20人擬具「國民
+ 年金法第五十四條之一條文修正草案」案。\n(七)繼續審
+ 查委員徐巧芯等18人擬具「國民年金法第五十四條之一條
+ 文修正草案」案。\n(八)繼續審查台灣民眾黨黨團擬具「
+ 國民年金法第五十四條之一條文修正草案」案。\n(九)繼
+ 續審查委員邱鎮軍等21人擬具「國民年金法第十五條及第
+ 五十條條文修正草案」案。\n(十)繼續審查委員陳俊宇等2
+ 9人擬具「國民年金法第五十四條之一條文修正草案」案
+ 。\n(十一)繼續審查台灣民眾黨黨團擬具「國民年金法第
+ 十五條及第五十條條文修正草案」案。\n(十二)繼續審查
+ 委員黃秀芳等21人擬具「國民年金法第五十四條之一條文
+ 修正草案」案。\n(十三)繼續審查委員羅廷瑋等16人擬具
+ 「國民年金法第五十四條之一條文修正草案」案。\n(十
+ 四)繼續審查民進黨黨團擬具「國民年金法部分條文修正
+ 草案」案。\n(十五)繼續審查委員蔡易餘等17人擬具「國
+ 民年金法部分條文修正草案」案。\n(十六)繼續審查委員
+ 吳思瑤等18人擬具「國民年金法部分條文修正草案」案。
+ \n(十七)繼續審查委員郭國文等17人擬具「國民年金法第
+ 五十四條之一條文修正草案」案。\n(十八)繼續審查委員
+ 王美惠等22人擬具「國民年金法部分條文修正草案」案。
+ \n(十九)繼續審查委員徐富癸等18人擬具「國民年金法第
+ 五十四條之一條文修正草案」案。\n(二十)繼續審查委員
+ 陳亭妃等16人擬具「國民年金法部分條文修正草案」案。
+ \n(二十一)繼續審查委員楊瓊瓔等36人擬具「國民年金法
+ 部分條文修正草案」案。\n(二十二)繼續審查委員王美惠
+ 等17人擬具「國民年金法部分條文修正草案」案。\n(二十
+ 三)繼續審查委員鄭天財Sra Kacaw等17人擬具「國民年金法
+ 部分條文修正草案」案。\n(二十四)繼續審查委員范雲等1
+ 8人擬具「國民年\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2
+ 026101201/details?meetingDate=115/10/14\n會議影片：https://ivod.ly.go
+ v.tw/Demand/Meetvod?Meet=00120288757995183937\n11-6-2開會通知單：htt
+ ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101201/PPGB60500_450
+ 0_20688_1151012_0001.docx\n11-6會期審查「國民年金法部分條文
+ 修正草案」(原民會)：https://ppg.ly.gov.tw/ppg/SittingAttachment/d
+ ownload/2026101201/PPGB60500_4500_20688_1151014_0003.pdf\n1151014衛環-
+ 審查國保條文修正草案_書面報告(衛福部)：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026101201/6101812630500021002.pdf\n\n
+ 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101299-2026-10-15@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261015T090000
+DTEND;TZID=Asia/Taipei:20261015T173000
+SUMMARY:社會福利及衛生環境委員會第2次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：陳菁徽委員\n時間：115/10/15 09:00-17:30\n\n
+ 會議事由：\n繼續審查及審查「國民年金法部分條文修正
+ 草案」等74案。\n(一)繼續審查行政院函請審議「國民年
+ 金法部分條文修正草案」案。\n(二)繼續審查委員何欣純
+ 等17人擬具「國民年金法第五十四條之一及第五十五條條
+ 文修正草案」案。\n(三)繼續審查委員邱鎮軍等17人擬具
+ 「國民年金法第十五條及五十四條之一條文修正草案」
+ 案。\n(四)繼續審查委員王美惠等18人擬具「國民年金法
+ 第五十四條之一條文修正草案」案。\n(五)繼續審查委員
+ 劉建國等16人擬具「國民年金法第五十四條之一條文修正
+ 草案」案。\n(六)繼續審查委員馬文君等20人擬具「國民
+ 年金法第五十四條之一條文修正草案」案。\n(七)繼續審
+ 查委員徐巧芯等18人擬具「國民年金法第五十四條之一條
+ 文修正草案」案。\n(八)繼續審查台灣民眾黨黨團擬具「
+ 國民年金法第五十四條之一條文修正草案」案。\n(九)繼
+ 續審查委員邱鎮軍等21人擬具「國民年金法第十五條及第
+ 五十條條文修正草案」案。\n(十)繼續審查委員陳俊宇等2
+ 9人擬具「國民年金法第五十四條之一條文修正草案」案
+ 。\n(十一)繼續審查台灣民眾黨黨團擬具「國民年金法第
+ 十五條及第五十條條文修正草案」案。\n(十二)繼續審查
+ 委員黃秀芳等21人擬具「國民年金法第五十四條之一條文
+ 修正草案」案。\n(十三)繼續審查委員羅廷瑋等16人擬具
+ 「國民年金法第五十四條之一條文修正草案」案。\n(十
+ 四)繼續審查民進黨黨團擬具「國民年金法部分條文修正
+ 草案」案。\n(十五)繼續審查委員蔡易餘等17人擬具「國
+ 民年金法部分條文修正草案」案。\n(十六)繼續審查委員
+ 吳思瑤等18人擬具「國民年金法部分條文修正草案」案。
+ \n(十七)繼續審查委員郭國文等17人擬具「國民年金法第
+ 五十四條之一條文修正草案」案。\n(十八)繼續審查委員
+ 王美惠等22人擬具「國民年金法部分條文修正草案」案。
+ \n(十九)繼續審查委員徐富癸等18人擬具「國民年金法第
+ 五十四條之一條文修正草案」案。\n(二十)繼續審查委員
+ 陳亭妃等16人擬具「國民年金法部分條文修正草案」案。
+ \n(二十一)繼續審查委員楊瓊瓔等36人擬具「國民年金法
+ 部分條文修正草案」案。\n(二十二)繼續審查委員王美惠
+ 等17人擬具「國民年金法部分條文修正草案」案。\n(二十
+ 三)繼續審查委員鄭天財Sra Kacaw等17人擬具「國民年金法
+ 部分條文修正草案」案。\n(二十四)繼續審查委員范雲等1
+ 8人擬具「國民年\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2
+ 026101299/details?meetingDate=115/10/15\n會議影片：https://ivod.ly.go
+ v.tw/Demand/Meetvod?Meet=00474856410850315539\n11-6-2開會通知單：htt
+ ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101299/PPGB60500_450
+ 0_20688_1151012_0001.docx\n11-6會期審查「國民年金法部分條文
+ 修正草案」書面報告【原民會】：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026101299/18010521007053026002.pdf\n1151014衛環
+ -審查國保條文修正草案_書面報告(衛福部)：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026101299/13160288188200000003.pdf\n
+ \n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101648-2026-10-22@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261022T090000
+DTEND;TZID=Asia/Taipei:20261022T173000
+SUMMARY:社會福利及衛生環境委員會第3次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：王正旭委員\n時間：115/10/22 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查行政院函請審議「食品安全衛
+ 生管理法部分條文修正草案」案。\n二、繼續審查委員廖
+ 偉翔等18人擬具「食品安全衛生管理法第二十四條及第二
+ 十五條條文修正草案」案。\n三、繼續審查委員蘇清泉等
+ 23人擬具「食品安全衛生管理法第二十二條條文修正草案
+ 」案。\n四、繼續審查委員蘇清泉等20人擬具「食品安全
+ 衛生管理法第四條條文修正草案」案。\n五、繼續審查委
+ 員葛如鈞等22人擬具「食品安全衛生管理法第十五條條文
+ 修正草案」案。\n六、繼續審查委員翁曉玲等17人擬具「
+ 食品安全衛生管理法第二十二條條文修正草案」案。\n七
+ 、繼續審查委員黃健豪等19人擬具「食品安全衛生管理法
+ 第五十六條之一條文修正草案」案。\n八、繼續審查委員
+ 羅智強等29人擬具「食品安全衛生管理法部分條文修正草
+ 案」案。\n九、繼續審查委員黃健豪等16人擬具「食品安
+ 全衛生管理法部分條文修正草案」案。\n十、繼續審查委
+ 員羅廷瑋等17人擬具「食品安全衛生管理法第十五條條文
+ 修正草案」案。\n十一、繼續審查台灣民眾黨黨團擬具「
+ 食品安全衛生管理法第四十五條條文修正草案」案。\n十
+ 二、繼續審查委員魯明哲等16人擬具「食品安全衛生管理
+ 法第二十二條條文修正草案」案。\n十三、繼續審查委員
+ 王育敏等17人擬具「食品安全衛生管理法部分條文修正草
+ 案」案。\n十四、繼續審查委員林倩綺等19人擬具「食品
+ 安全衛生管理法第二十二條條文修正草案」案。\n十五、
+ 繼續審查委員陳超明等16人擬具「食品安全衛生管理法第
+ 五十六條之一條文修正草案」案。\n十六、繼續審查委員
+ 黃健豪等23人擬具「食品安全衛生管理法第二十二條、第
+ 二十八條及第三十一條之一條文修正草案」案。\n十七、
+ 繼續審查委員張嘉郡等28人擬具「食品安全衛生管理法第
+ 二十二條條文修正草案」案。\n十八、繼續審查委員王育
+ 敏等19人擬具「食品安全衛生管理法第二十八條條文修正
+ 草案」案。\n十九、繼續審查委員劉建國等19人擬具「食
+ 品安全衛生管理法第二十二條條文修正草案」案。\n二十
+ 、繼續審查委員許宇甄等16人擬具「食品安全衛生管理法
+ 第二十二條條文修正草案」案。\n二十一、繼續審查委員
+ 郭國文等18人擬具「食品安全衛生管理法第七條及第四十
+ 八條之一條文修正草案」案。\n二十二、繼續審查國民黨
+ 黨團擬具「食品安全衛生管理法部分條文修正草案」案
+ 。\n二十三、繼續審查委員黃健豪等16人擬具「食品安全
+ 衛生管理法部分條文修正草案」案\n\n詳細頁：https://ppg.l
+ y.gov.tw/ppg/sittings/2026101648/details?meetingDate=115/10/22\n會議影
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00523098042066471054\n11-
+ 6-3開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026101648/PPGB60500_4500_20999_1151021_0001.docx\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102281-2026-10-28@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261028T090000
+DTEND;TZID=Asia/Taipei:20261028T173000
+SUMMARY:社會福利及衛生環境委員會第4次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：陳菁徽委員\n時間：115/10/28 09:00-17:30\n\n
+ 會議事由：\n一、審查中華民國116年度中央政府總預算案
+ 關於衛生福利部主管預算。(公務及非營業特種基金預算
+ 案) \n二、審查中華民國116年度中央政府總預算案直轄市
+ 及縣市政府一般性補助款衛生福利部主管部分預算。\n【
+ 僅詢答】\n 【115年10月28日及10月29日二天一次會】\n\n詳
+ 細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102281/details?meetingDate
+ =115/10/28\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0071
+ 2091063593809185\n11-6-4開會通知單：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026102281/PPGB60500_4500_21081_1151027_0001.docx\n11
+ 51028衛環委員會-116年度預算案_書面報告(衛福部)：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102281/170212104201026500
+ 02.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102294-2026-10-29@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261029T090000
+DTEND;TZID=Asia/Taipei:20261029T173000
+SUMMARY:社會福利及衛生環境委員會第4次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：陳菁徽委員\n時間：115/10/29 09:00-17:30\n\n
+ 會議事由：\n一、審查中華民國116年度中央政府總預算案
+ 關於衛生福利部主管預算。(公務及非營業特種基金預算
+ 案) \n二、審查中華民國116年度中央政府總預算案直轄市
+ 及縣市政府一般性補助款衛生福利部主管部分預算。\n【
+ 僅詢答】\n 【115年10月28日及10月29日二天一次會】\n\n詳
+ 細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102294/details?meetingDate
+ =115/10/29\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0065
+ 3781800128046791\n11-6-4開會通知單：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026102294/PPGB60500_4500_21081_1151027_0001.docx\n11
+ 51028衛環委員會-116年度預算案_書面報告(衛福部)：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102294/056760020512401210
+ 02.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102917-2026-11-04@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261104T090000
+DTEND;TZID=Asia/Taipei:20261104T173000
+SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
+ 通、社會福利及衛生環境委員會第1次聯席會議【含秘密
+ 會議】
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：賴惠員委員\n時間：115/11/04 09:00-17:30\n\n
+ 會議事由：\n審查中華民國115年度中央政府總預算追加預
+ 算案。【（業經各黨團同意不提出復議），詢答】\n【預
+ 算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
+ 日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
+ 26102917/details?meetingDate=115/11/04\n會議影片：https://ivod.ly.gov
+ .tw/Demand/Meetvod?Meet=00001404159775404394\n11-6財七會聯席(115追
+ 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026102917/PPGB60500_2100_20977_1151029_0001.pdf\n
+ 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102917/02316110540263000002.pdf\n1104財
+ 政聯席-115年度追加預算案報告-農業部-完整：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026102917/00101210620061126002.pdf
+ \n11511041105內政部財政委員會與各委員會聯席書面報告：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/20006420225
+ 811100002.pdf\n115年追加預算報告：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026102917/08016902006001221002.pdf\n1151104_人事
+ 總處_115年度調整軍公教人員待遇準備報告：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026102917/00017253615392504002.pdf\n
+ 115年度追加預算書面報告-經濟部：https://ppg.ly.gov.tw/ppg/Si
+ ttingAttachment/download/2026102917/00701029610031021002.pdf\n115年度追
+ 加預算案-核安會書面報告：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026102917/16200100619030062003.pdf\n1151104財政-115年
+ 度追加預算書面報告書面報告(衛福部)：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026102917/03100001186207122002.pdf\n11511
+ 04交通部報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026102917/72060011300126231002.pdf\n115年度中央政府總預算追加
+ 預算案編列情形報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026102917/72070340162012310003.pdf\n\n資料來源：LYAPI（Ope
+ nFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110241-2026-11-04@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261104T090000
+DTEND;TZID=Asia/Taipei:20261104T173000
+SUMMARY:社會福利及衛生環境委員會第5次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：王正旭委員\n時間：115/11/04 09:00-17:30\n\n
+ 會議事由：\n一、邀請勞動部部長列席報告業務概況，並
+ 備質詢。\n二、審查中華民國116年度中央政府總預算案關
+ 於勞動部主管預算。(公務及非營業特種基金預算)\n三、
+ 審查勞動部函送財團法人職業災害預防及重建中心116年
+ 度預算書案。\n四、處理中華民國115年度中央政府總預算
+ 有關勞動部主管預算凍結報告案66案。\n【業務報告及討
+ 論事項綜合詢答】【所列預算案，僅詢答】\n【預算凍結
+ 報告案如經院會復議，或未經院會交付本會處理或審查
+ ，或未經各黨團簽署不復議同意書，則不予審查】\n【11
+ 月4日、11月5日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw
+ /ppg/sittings/2026110241/details?meetingDate=115/11/04\n會議影片：htt
+ ps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00744400621970878965\n11-6-5開會
+ 通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611024
+ 1/PPGB60500_4500_20999_1151102_0001.docx\n1151104勞動部業務報告：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/21023230016
+ 008112002.pdf\n01-勞動部主管116年度預算案編列情形書面報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/6052
+ 7645021410198002.pdf\n02-116年度勞工保險局作業基金附屬單位
+ 預算案：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611024
+ 1/2621059743510015003.pdf\n03-116度就業安定基金附屬單位預算
+ 案：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/0641
+ 0522199105501004.pdf\n04-116年度勞退新舊制基金預算案：https:/
+ /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/11502592254960301
+ 005.pdf\n05-116年積欠工資墊償基金預算案：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026110241/05029605145421512006.pdf\n06-1
+ 16年度中央政府總預算案勞動部主管收支預算部分：https:
+ //ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/6210155240136051
+ 9007.pdf\n07-116年度中央政府總預算案附屬單位預算：https:/
+ /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/11495156060223107
+ 008.pdf\n08-財團法人職業災害預防及重建中心116年度預算
+ 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 0241/7455210916270101009.pdf\n勞動部115年度預算凍結專案報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/4051311
+ 3160422565002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102918-2026-11-05@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261105T090000
+DTEND;TZID=Asia/Taipei:20261105T173000
+SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
+ 通、社會福利及衛生環境委員會第1次聯席會議【含秘密
+ 會議】
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：林德福委員\n時間：115/11/05 09:00-17:30\n\n
+ 會議事由：\n審查中華民國115年度中央政府總預算追加預
+ 算案。【（業經各黨團同意不提出復議），處理】\n【預
+ 算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
+ 日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
+ 26102918/details?meetingDate=115/11/05\n會議影片：https://ivod.ly.gov
+ .tw/Demand/Meetvod?Meet=00564856889143193879\n11-6財七會聯席(115追
+ 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026102918/PPGB60500_2100_20977_1151029_0001.pdf\n
+ 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102918/6013209016210020002.pdf\n1151104財
+ 政-115年度追加預算書面報告書面報告(衛福部)：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026102918/20201110100360522002.
+ pdf\n115年度中央政府總預算追加預算案口頭報告-原民會
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0696412
+ 011120030002.pdf\n海洋委員會主管115年度追加預算案書面報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0320
+ 6101004295106002.pdf\n1151104財委會115年度中央政府總預算追加
+ 預算案財源籌措情形報告：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026102918/80005006101211326002.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026103040-2026-11-05@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261105T090000
+DTEND;TZID=Asia/Taipei:20261105T173000
+SUMMARY:社會福利及衛生環境委員會第5次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：王正旭委員\n時間：115/11/05 09:00-17:30\n\n
+ 會議事由：\n一、邀請勞動部部長列席報告業務概況，並
+ 備質詢。\n二、審查中華民國116年度中央政府總預算案關
+ 於勞動部主管預算。(公務及非營業特種基金預算)\n三、
+ 審查勞動部函送財團法人職業災害預防及重建中心116年
+ 度預算書案。\n四、處理中華民國115年度中央政府總預算
+ 有關勞動部主管預算凍結報告案66案。\n【業務報告及討
+ 論事項綜合詢答】【所列預算案，僅詢答】\n【預算凍結
+ 報告案如經院會復議，或未經院會交付本會處理或審查
+ ，或未經各黨團簽署不復議同意書，則不予審查】\n【11
+ 月4日、11月5日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw
+ /ppg/sittings/2026103040/details?meetingDate=115/11/05\n會議影片：htt
+ ps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00492167036853117432\n11-6-5開會
+ 通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610304
+ 0/PPGB60500_4500_20999_1151102_0001.docx\n\n資料來源：LYAPI（OpenFun
+ ），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110553-2026-11-11@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261111T090000
+DTEND;TZID=Asia/Taipei:20261111T173000
+SUMMARY:社會福利及衛生環境委員會第6次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：陳菁徽委員\n時間：115/11/11 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查國民黨黨團擬具「失智症基本
+ 法草案」案。二、繼續審查台灣民眾黨黨團擬具「失智
+ 症基本法草案」案。三、繼續審查委員林月琴等19人擬具
+ 「失智症基本法草案」案。四、審查委員王育敏等16人擬
+ 具「失智症基本法草案」案。五、審查委員李彥秀等17人
+ 擬具「失智症基本法草案」案。六、審查委員陳菁徽等20
+ 人擬具「失智症基本法草案」案。七、審查委員林倩綺
+ 等27人擬具「失智症基本法草案」案。八、審查委員許宇
+ 甄等20人擬具「失智症基本法草案」案。九、審查委員廖
+ 偉翔等22人擬具「失智症基本法草案」案。十、審查委員
+ 羅智強等19人擬具「失智症基本法草案」案。十一、審查
+ 委員劉建國等18人擬具「失智症基本法草案」案。十二、
+ 審查委員羅廷瑋等17人擬具「失智症基本法草案」案。十
+ 三、審查委員徐巧芯等18人擬具「失智症基本法草案」案
+ 。十四、審查委員盧縣一等16人擬具「失智症基本法草案
+ 」案。十五、審查委員楊瓊瓔等38人擬具「失智症基本法
+ 草案」案。【逐條討論，不詢答】【11月11日及12日，二
+ 天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261105
+ 53/details?meetingDate=115/11/11\n會議影片：https://ivod.ly.gov.tw/De
+ mand/Meetvod?Meet=00437377873974704901\n開會通知單.docx：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026110553/PPGB60500_4500_21081_
+ 1151105_0001.docx\n議事日程.docx：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026110553/PPGB60500_4500_21081_1151105_0002.docx\n司
+ 法院書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026110553/00925111102516006002.pdf\n1151111-12衛環委員會-內政部
+ 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 0553/10015120021960191003.pdf\n失智症基本法數發部書面報告2026
+ 1110-2：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110553/0
+ 6051211270610009002.pdf\n1151111衛環11-6-6(國科會書面報告)：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110553/10013010027616
+ 821002.pdf\n1151111勞動部書面報告：https://ppg.ly.gov.tw/ppg/Sitti
+ ngAttachment/download/2026110553/07210440116210601003.pdf\n衛環-失智
+ 症基本法_書面報告(衛福部)：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026110553/12080216101182060002.pdf\n1151111審查委員
+ 擬具「失智症基本法草案」等15案 勞動部書面報告：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110553/210207110210803
+ 6003.pdf\n1151111失智症基本法草案-書面報告-定：https://ppg.l
+ y.gov.tw/ppg/SittingAttachment/download/2026110553/12160100082402134004.pd
+ f\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
+ 告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026110560-2026-11-12@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261112T090000
+DTEND;TZID=Asia/Taipei:20261112T173000
+SUMMARY:社會福利及衛生環境委員會第6次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：陳菁徽委員\n時間：115/11/12 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查國民黨黨團擬具「失智症基本
+ 法草案」案。二、繼續審查台灣民眾黨黨團擬具「失智
+ 症基本法草案」案。三、繼續審查委員林月琴等19人擬具
+ 「失智症基本法草案」案。四、審查委員王育敏等16人擬
+ 具「失智症基本法草案」案。五、審查委員李彥秀等17人
+ 擬具「失智症基本法草案」案。六、審查委員陳菁徽等20
+ 人擬具「失智症基本法草案」案。七、審查委員林倩綺
+ 等27人擬具「失智症基本法草案」案。八、審查委員許宇
+ 甄等20人擬具「失智症基本法草案」案。九、審查委員廖
+ 偉翔等22人擬具「失智症基本法草案」案。十、審查委員
+ 羅智強等19人擬具「失智症基本法草案」案。十一、審查
+ 委員劉建國等18人擬具「失智症基本法草案」案。十二、
+ 審查委員羅廷瑋等17人擬具「失智症基本法草案」案。十
+ 三、審查委員徐巧芯等18人擬具「失智症基本法草案」案
+ 。十四、審查委員盧縣一等16人擬具「失智症基本法草案
+ 」案。十五、審查委員楊瓊瓔等38人擬具「失智症基本法
+ 草案」案。【逐條討論，不詢答】【11月11日及12日，二
+ 天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261105
+ 60/details?meetingDate=115/11/12\n會議影片：https://ivod.ly.gov.tw/De
+ mand/Meetvod?Meet=00086292439424116365\n開會通知單.docx：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026110560/PPGB60500_4500_21081_
+ 1151105_0001.docx\n議事日程.docx：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026110560/PPGB60500_4500_21081_1151105_0002.docx\n\n資
+ 料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為
+ 準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111226-2026-11-18@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261118T090000
+DTEND;TZID=Asia/Taipei:20261118T173000
+SUMMARY:社會福利及衛生環境委員會第7次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：王正旭委員\n時間：115/11/18 09:00-17:30\n\n
+ 會議事由：\n一、處理115年度中央政府總預算決議有關環
+ 境部主管預算凍結報告案110案。(報告事項110案)\n二、審
+ 查中華民國116年度中央政府總預算案關於環境部主管預
+ 算案。(公務及非營業特種基金預算案)\n三、審查中華民
+ 國116年度中央政府總預算案直轄市及縣市政府一般性補
+ 助款環境部主管部分預算。\n四、審查環境部函送財團法
+ 人環境資源研究發展基金會等4家財團法人116年度預算書
+ 案。\n五、邀請環境部部長列席報告業務概況，並備質詢
+ 。\n【討論事項及業務報告綜合詢答】【預算案僅詢答，
+ 115年11月27日下午4時截止收案】\n【預算凍結報告案如經
+ 院會復議，則不予審查】\n【11月18日、11月19日二天一次
+ 會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026111226/detail
+ s?meetingDate=115/11/18\n會議影片：https://ivod.ly.gov.tw/Demand/Meet
+ vod?Meet=00687737717726359694\n11-6-7開會通知單：https://ppg.ly.gov.
+ tw/ppg/SittingAttachment/download/2026111226/PPGB60500_4500_20999_1151112_
+ 0001.docx\n立法院11-6會期書面業務報告_環境部：https://ppg.l
+ y.gov.tw/ppg/SittingAttachment/download/2026111226/10001910871600122002.pd
+ f\n116年總預算案-環境部主管(含一般性補助款)：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026111226/13212620772301010002.
+ pdf\n116年度預算案-部長赴立院-報告(1公務+基金+財團法人
+ )：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111226/122100
+ 10022567010003.pdf\n116年度預算案-部長赴立院-報告(2一般性
+ 補助款)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261112
+ 26/67220110710153120005.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4
+ .0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026111225-2026-11-19@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261119T090000
+DTEND;TZID=Asia/Taipei:20261119T173000
+SUMMARY:社會福利及衛生環境委員會第7次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：王正旭委員\n時間：115/11/19 09:00-17:30\n\n
+ 會議事由：\n處理115年度中央政府總預算決議有關衛生福
+ 利部主管預算凍結報告案51案。(含報告事項46案及討論事
+ 項5案)\n【預算凍結報告案如經院會復議，則不予審查】\
+ n【11月18日、11月19日二天一次會】\n\n詳細頁：https://ppg.l
+ y.gov.tw/ppg/sittings/2026111225/details?meetingDate=115/11/19\n會議影
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00876675931082584665\n11-
+ 6-7開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026111225/PPGB60500_4500_20999_1151112_0001.docx\n1151119衛環-主管115
+ 年度單位預算凍結案_(書面報告)：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026111225/20701106310012174002.pdf\n\n資料來
+ 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026112662-2026-12-02@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261202T090000
+DTEND;TZID=Asia/Taipei:20261202T173000
+SUMMARY:社會福利及衛生環境委員會第8次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：王正旭委員\n時間：115/12/02 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查中華民國116年度中央政府總預
+ 算案關於勞動部主管預算。(公務及非營業特種基金預算)
+ 。\n二、繼續審查勞動部函送財團法人職業災害預防及重
+ 建中心116年度預算書案。\n【12月2日、12月3日二天一次會
+ 】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026112662/details?m
+ eetingDate=115/12/02\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod
+ ?Meet=00721231747734750128\n11-6-8開會通知單：https://ppg.ly.gov.tw/
+ ppg/SittingAttachment/download/2026112662/PPGB60500_4500_20999_1151126_000
+ 1.docx\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026112661-2026-12-03@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261203T090000
+DTEND;TZID=Asia/Taipei:20261203T173000
+SUMMARY:社會福利及衛生環境委員會第8次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：王正旭委員\n時間：115/12/03 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查中華民國116年度中央政府總預
+ 算案關於勞動部主管預算。(公務及非營業特種基金預算)
+ 。\n二、繼續審查勞動部函送財團法人職業災害預防及重
+ 建中心116年度預算書案。\n【12月2日、12月3日二天一次會
+ 】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026112661/details?m
+ eetingDate=115/12/03\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod
+ ?Meet=00041490955339602598\n11-6-8開會通知單：https://ppg.ly.gov.tw/
+ ppg/SittingAttachment/download/2026112661/PPGB60500_4500_20999_1151126_000
+ 1.docx\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120396-2026-12-09@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261209T090000
+DTEND;TZID=Asia/Taipei:20261209T173000
+SUMMARY:社會福利及衛生環境委員會第9次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：陳菁徽委員\n時間：115/12/09 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查委員羅廷瑋等16人擬具「癌症
+ 防治法第十三條及第十六條條文修正草案」案。二、繼
+ 續審查委員陳菁徽等16人擬具「癌症防治法第十六條條文
+ 修正草案」案。三、繼續審查委員邱鎮軍等19人擬具「癌
+ 症防治法第五條及第十六條條文修正草案」案。四、繼
+ 續審查委員劉建國等17人擬具「癌症防治法第十六條條文
+ 修正草案」案。五、繼續審查委員王正旭等17人擬具「癌
+ 症防治法第十六條條文修正草案」案。六、繼續審查委
+ 員顏寬恒等21人擬具「癌症防治法第十三條條文修正草案
+ 」案。七、繼續審查委員林淑芬等20人擬具「癌症防治法
+ 第十六條條文修正草案」案。八、繼續審查委員盧縣一
+ 等17人擬具「癌症防治法第八條及第十六條條文修正草案
+ 」案。九、繼續審查委員顏寬恒等24人擬具「癌症防治法
+ 第十六條條文修正草案」案。十、繼續審查委員蘇巧慧
+ 等30人擬具「癌症防治法修正草案」案。十一、繼續審查
+ 委員林月琴等16人擬具「癌症防治法第十六條條文修正草
+ 案」案。十二、繼續審查委員邱議瑩等16人擬具「癌症防
+ 治法第十六條條文修正草案」案。十三、繼續審查委員
+ 羅智強等18人擬具「癌症防治法第十六條條文修正草案」
+ 案。十四、繼續審查台灣民眾黨黨團擬具「癌症防治法
+ 第一條、第十三條及第十六條條文修正草案」案。十五
+ 、繼續審查委員陳亭妃等17人擬具「癌症防治法第十六條
+ 條文修正草案」案。十六、繼續審查委員黃秀芳等21人擬
+ 具「癌症防治法第十六條條文修正草案」案。十七、繼
+ 續審查委員馬文君等16人擬具「癌症防治法第十六條條文
+ 修正草案」案。十八、審查委員葉元之等19人擬具「癌症
+ 防治法第十六條條文修正草案」案。十九、審查委員林
+ 倩綺等26人擬具「癌症防治法增訂第九條之一及第九條之
+ 二條文草案」案。二十、審查委員王育敏等26人擬具「癌
+ 症防治法第十六條條文修正草案」案。二十一、審查委
+ 員林倩綺等24人擬具「癌症防治法第十六條條文修正草案
+ 」案。二十二、審查委員翁曉玲等18人擬具「癌症防治法
+ 第十六條條文修正草案」案。二十三、審查委員徐巧芯
+ 等16人擬具「癌症防治法第十六條條文修正草案」案。二
+ 十四、審查委員羅明才等17人擬具「癌症防治法第十六條
+ 條文修正草案」案。二十五、審查委員廖偉翔等16人擬具
+ 「癌症防治法第十六條條文修正草案」案。二十六、審
+ 查委員葉元之等17人擬具「癌症防治法第十三條條文修正
+ 草案」案。二十七、審查委員涂權吉等19人擬具「癌症防
+ 治法第十六條條文修正草案」案。【逐條\n\n詳細頁：http
+ s://ppg.ly.gov.tw/ppg/sittings/2026120396/details?meetingDate=115/12/09\n
+ 會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0013877936261598
+ 8346\n開會通知單.docx：https://ppg.ly.gov.tw/ppg/SittingAttachment/d
+ ownload/2026120396/PPGB60500_4500_21081_1151204_0001.docx\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120395-2026-12-10@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261210T090000
+DTEND;TZID=Asia/Taipei:20261210T173000
+SUMMARY:社會福利及衛生環境委員會第9次全體委員會議
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：陳菁徽委員\n時間：115/12/10 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查委員羅廷瑋等16人擬具「癌症
+ 防治法第十三條及第十六條條文修正草案」案。二、繼
+ 續審查委員陳菁徽等16人擬具「癌症防治法第十六條條文
+ 修正草案」案。三、繼續審查委員邱鎮軍等19人擬具「癌
+ 症防治法第五條及第十六條條文修正草案」案。四、繼
+ 續審查委員劉建國等17人擬具「癌症防治法第十六條條文
+ 修正草案」案。五、繼續審查委員王正旭等17人擬具「癌
+ 症防治法第十六條條文修正草案」案。六、繼續審查委
+ 員顏寬恒等21人擬具「癌症防治法第十三條條文修正草案
+ 」案。七、繼續審查委員林淑芬等20人擬具「癌症防治法
+ 第十六條條文修正草案」案。八、繼續審查委員盧縣一
+ 等17人擬具「癌症防治法第八條及第十六條條文修正草案
+ 」案。九、繼續審查委員顏寬恒等24人擬具「癌症防治法
+ 第十六條條文修正草案」案。十、繼續審查委員蘇巧慧
+ 等30人擬具「癌症防治法修正草案」案。十一、繼續審查
+ 委員林月琴等16人擬具「癌症防治法第十六條條文修正草
+ 案」案。十二、繼續審查委員邱議瑩等16人擬具「癌症防
+ 治法第十六條條文修正草案」案。十三、繼續審查委員
+ 羅智強等18人擬具「癌症防治法第十六條條文修正草案」
+ 案。十四、繼續審查台灣民眾黨黨團擬具「癌症防治法
+ 第一條、第十三條及第十六條條文修正草案」案。十五
+ 、繼續審查委員陳亭妃等17人擬具「癌症防治法第十六條
+ 條文修正草案」案。十六、繼續審查委員黃秀芳等21人擬
+ 具「癌症防治法第十六條條文修正草案」案。十七、繼
+ 續審查委員馬文君等16人擬具「癌症防治法第十六條條文
+ 修正草案」案。十八、審查委員葉元之等19人擬具「癌症
+ 防治法第十六條條文修正草案」案。十九、審查委員林
+ 倩綺等26人擬具「癌症防治法增訂第九條之一及第九條之
+ 二條文草案」案。二十、審查委員王育敏等26人擬具「癌
+ 症防治法第十六條條文修正草案」案。二十一、審查委
+ 員林倩綺等24人擬具「癌症防治法第十六條條文修正草案
+ 」案。二十二、審查委員翁曉玲等18人擬具「癌症防治法
+ 第十六條條文修正草案」案。二十三、審查委員徐巧芯
+ 等16人擬具「癌症防治法第十六條條文修正草案」案。二
+ 十四、審查委員羅明才等17人擬具「癌症防治法第十六條
+ 條文修正草案」案。二十五、審查委員廖偉翔等16人擬具
+ 「癌症防治法第十六條條文修正草案」案。二十六、審
+ 查委員葉元之等17人擬具「癌症防治法第十三條條文修正
+ 草案」案。二十七、審查委員涂權吉等19人擬具「癌症防
+ 治法第十六條條文修正草案」案。【逐條\n\n詳細頁：http
+ s://ppg.ly.gov.tw/ppg/sittings/2026120395/details?meetingDate=115/12/10\n
+ 會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0026112172622766
+ 8737\n開會通知單.docx：https://ppg.ly.gov.tw/ppg/SittingAttachment/d
+ ownload/2026120395/PPGB60500_4500_21081_1151204_0001.docx\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+END:VCALENDAR

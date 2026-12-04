@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ly-calendar//zh-TW//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:立法院會議｜公聽會
+X-WR-CALDESC:公聽會
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261006090001202-2026-10-06@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261006T090000
+DTEND;TZID=Asia/Taipei:20261006T120000
+SUMMARY:納保法公聽會
+LOCATION:紅樓202會議室
+DESCRIPTION:時間：115/10/06 09:00-12:00\n\n\n資料來源：LYAPI（Open
+ Fun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026100563-2026-10-07@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261007T100000
+DTEND;TZID=Asia/Taipei:20261007T130000
+SUMMARY:第11屆修憲委員會公聽會（第4場）
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/10/07 10:00-13:00\n\n
+ 會議事由：\n討論提綱\n一、憲法固應維持其最高性與安
+ 定性，然亦須隨民主實踐與時代變遷展現調適機能。面
+ 對新興人權保障需求與現行中央政府體制之運作困境，
+ 在司法院憲法法庭憲法審查之外，現行憲法規範是否確
+ 有不足之處，致使我國有啟動局部或全面修憲之必要？\n
+ 二、依《中華民國憲法增修條文》第十二條，修憲須經
+ 立法院立法委員四分之一提議、四分之三出席，及出席
+ 委員四分之三決議提出，並經全體選舉人總額半數同意
+ 複決通過。自民國94年第七次修憲以來，朝野歷屆提出逾
+ 百件提案，僅民國111年「十八歲公民權」一案獲立院決
+ 議通過；且縱獲跨黨派共識與過半有效同意票（564萬餘
+ 票），仍因未達逾全體選舉人半數之門檻（965餘萬）而
+ 遭否決。此實證結果，是否證明現行雙重高門檻過於嚴
+ 苛，使無論人民如何行使公民複決，結果皆在算術上被
+ 預設為否決，實質剝奪其選擇權？\n三、綜觀歷屆立法委
+ 員就《中華民國憲法增修條文》第十二條所研擬之修正
+ 草案，多數均指向修憲門檻之適度放寬。在兼顧憲法安
+ 定性與國民主權原則之前提下，增修條文第十二條應如
+ 何建構相應之規範文字，以破除修憲僵局，賦予人民參
+ 與憲政形成之權力？\n四、查本屆委員所提修憲草案中，
+ 有主張創設「選舉人團」代表全體選舉人行使憲法複決
+ 權。此機制是否合致憲法「國民主權」之本旨，又應如
+ 何建構相應配套，完善其代表性，以貫徹人民之憲政自
+ 主意志？\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026100563/
+ details?meetingDate=115/10/07\n\n資料來源：LYAPI（OpenFun），CC-BY
+ -4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101420-2026-10-19@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261019T100000
+DTEND;TZID=Asia/Taipei:20261019T170000
+SUMMARY:經濟委員會
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/10/19 10:00-17:00\n\n
+ 會議事由：\n召開「中油、台電虧損之因應—《能源管理
+ 法》第五條及第五條之一之修訂」公聽會\n\n詳細頁：http
+ s://ppg.ly.gov.tw/ppg/sittings/2026101420/details?meetingDate=115/10/19\n\
+ n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101654-2026-10-21@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261021T090000
+DTEND;TZID=Asia/Taipei:20261021T130000
+SUMMARY:社會福利及衛生環境委員會舉行「《就業服務法》
+ 第五條薪資透明化制度」公聽會
+LOCATION:群賢樓801會議室
+DESCRIPTION:召集人：王正旭委員\n時間：115/10/21 09:00-13:00\n\n
+ 會議事由：\n立法院第11屆第6會期社會福利及衛生環境委
+ 員會舉行「《就業服務法》第五條薪資透明化制度」公
+ 聽會\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101654/detail
+ s?meetingDate=115/10/21\n會議影片：https://ivod.ly.gov.tw/Demand/Meet
+ vod?Meet=00379751775147051905\n公報紀錄：https://ppg.ly.gov.tw/ppg/Si
+ ttingCommitteesInfo/download/communique1/final/pdf/115/80/LCIDC01_1158001_
+ 00006.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique
+ 1\\work\\115\\80\\LCIDC01_1158001_00007.doc\n開會通知單：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026101654/PPGB60500_4500_21081_
+ 1151021_0004.docx\n1151015薪資透明公聽會書面報告v7-Final：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101654/10280562002122
+ 00002.pdf\n薪資透明公聽會書面報告-勞動部：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026101654/15010221602020690003.pdf\n1
+ 151021「《就業服務法》第五條薪資透明化制度」公聽會
+ 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101654/P
+ PGB60500_4500_20688_1151102_0005.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026101659-2026-10-21@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261021T143000
+DTEND;TZID=Asia/Taipei:20261021T170000
+SUMMARY:第11屆修憲委員會公聽會（第5場）
+LOCATION:群賢樓9樓大禮堂
+DESCRIPTION:召集人：王安祥委員\n時間：115/10/21 14:30-17:00\n\n
+ 會議事由：\n討論提綱\n一、現行修憲雙重高門檻實質凍
+ 結修憲可能性之因應措施與破除僵局之可行性。\n二、從
+ 比較法觀察，部分國家對於修憲之公民複決具有不同議
+ 題層級化之門檻規定，我國憲政體制是否適合此種修憲
+ 門檻之建置？\n三、廢除監察院後之監察職權移轉與轉銜
+ 機制：（一）審計權是否應設置獨立機關，抑或其獨立
+ 性應如何保全？（二）國家人權委員會是否應遵循巴黎
+ 原則保留其組織、預算、人事及運作之獨立性？（三）
+ 彈劾權、糾舉權、糾正權、調查權於廢除監察院後之歸
+ 屬，及相關權力行使後與懲戒法庭間之權力分立與救濟
+ 程序是否有應調整之處？（四）現職公務人員之移撥、
+ 權益保障與銜接條款之法制設計？\n\n詳細頁：https://ppg.l
+ y.gov.tw/ppg/sittings/2026101659/details?meetingDate=115/10/21\n\n資料
+ 來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準
+ 。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102286-2026-10-28@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261028T090000
+DTEND;TZID=Asia/Taipei:20261028T173000
+SUMMARY:內政委員會「都市危險及老舊建築物加速重建條例
+ 」及「都市更新條例」修法公聽會
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：廖先翔委員\n時間：115/10/28 09:00-17:30\n\n
+ 會議事由：\n立法院第11屆第6會期內政委員會「都市危險
+ 及老舊建築物加速重建條例」及「都市更新條例」修法
+ 公聽會\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102286/det
+ ails?meetingDate=115/10/28\n會議影片：https://ivod.ly.gov.tw/Demand/M
+ eetvod?Meet=00485916560181394908\n公報紀錄：https://ppg.ly.gov.tw/ppg
+ /SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_11582
+ 02_00002.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communi
+ que1\\work\\115\\82\\LCIDC01_1158202_00003.doc\n【定稿】1151028都更
+ 及危老公聽會書面報告V1：https://ppg.ly.gov.tw/ppg/SittingAttach
+ ment/download/2026102286/43271123012920465002.pdf\n【財政部】1151028
+ 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 2286/57029240371468122003.pdf\n1151028都更條例公聽會（國家住都
+ 中心出席意見)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download
+ /2026102286/00293062019726011002.pdf\n1151028法務部書面報告-內政
+ 委員會公聽會：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026102286/0222805602500117002.pdf\n\n資料來源：LYAPI（OpenFun），
+ CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102295-2026-10-28@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261028T090000
+DTEND;TZID=Asia/Taipei:20261028T173000
+SUMMARY:教育及文化委員會公聽會
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳培瑜委員\n時間：115/10/28 09:00-17:30\n\n
+ 會議事由：\n「國民體育法修法」公聽會\n\n詳細頁：https
+ ://ppg.ly.gov.tw/ppg/sittings/2026102295/details?meetingDate=115/10/28\n
+ 會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0060073923586859
+ 7108\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/downl
+ oad/communique1/final/pdf/115/81/LCIDC01_1158102_00001.pdf\n公報紀錄DO
+ C：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\81\\LCIDC01
+ _1158102_00002.doc\n開會通知單：https://ppg.ly.gov.tw/ppg/SittingAtt
+ achment/download/2026102295/PPGB60500_2300_21096_1151022_0001.pdf\n公聽
+ 會提綱：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610229
+ 5/PPGB60500_2300_21096_1151022_0002.pdf\n附件_國民體育法關係文
+ 書(公聽會)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026
+ 102295/PPGB60500_2300_21096_1151022_0003.pdf\n數位發展部書面資料-
+ 「國民體育法修法」公聽會：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026102295/32006210110927004002.pdf\n1151028個資會籌
+ 備處-「國民體育法修法」公聽會：https://ppg.ly.gov.tw/ppg/Si
+ ttingAttachment/download/2026102295/0128660120027701002.pdf\n「國民體
+ 育法修法」公聽會書面資料-原民會：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102295/15006177027280012002.pdf\n1151028
+ 國民體育法公聽會_教育部書面報告：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102295/02607071161082302002.pdf\n1151028
+ 財政部書面資料_國民體育法修正公聽會：https://ppg.ly.gov.
+ tw/ppg/SittingAttachment/download/2026102295/12900058167208002002.pdf\n「
+ 國民體育法修法」-文化部書面報告：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102295/73000501926610220003.pdf\n立法院
+ 第11屆第6會期教文會國民體育法修法公聽會-經濟部書面
+ 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102295/2
+ 1770001607009202004.pdf\n1151028 法務部書面報告-國民體育法修
+ 法公聽會：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 2295/22136400026170020002.pdf\n1151028-「國民體育法修法公聽會
+ 」-內政部書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/do
+ wnload/2026102295/37206168802035427002.pdf\n「國民體育法修法」公
+ 聽會報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 2295/PPGB60500_2300_21096_1151104_0013.pdf\n\n資料來源：LYAPI（OpenF
+ un），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102285-2026-10-29@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261029T090000
+DTEND;TZID=Asia/Taipei:20261029T173000
+SUMMARY:司法及法制委員會公聽會
+LOCATION:紅樓302會議室
+DESCRIPTION:召集人：張雅琳委員\n時間：115/10/29 09:00-17:30\n\n
+ 會議事由：\n「民法親屬編裁判離婚制度及離婚後權益保
+ 障」公聽會\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261022
+ 85/details?meetingDate=115/10/29\n會議影片：https://ivod.ly.gov.tw/De
+ mand/Meetvod?Meet=00268094974320995027\n公報紀錄：https://ppg.ly.gov.
+ tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01
+ _1158202_00003.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/c
+ ommunique1\\work\\115\\82\\LCIDC01_1158202_00004.doc\n「民法親屬編
+ 裁判離婚制度及離婚後權益保障」公聽會報告：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026102285/PPGB60500_4300_21040_
+ 1151106_0007.pdf\n銓敘部書面資料，民法親屬編裁判離婚制
+ 度及離婚後權益保障」公聽會：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026102285/87201060220110016002.pdf\n1151029公聽會
+ _司法院報告（民法親屬編）：https://ppg.ly.gov.tw/ppg/SittingA
+ ttachment/download/2026102285/02200001680182612003.pdf\n1151029司法及
+ 法制委員會公聽會書面報告(內政部)：https://ppg.ly.gov.tw/pp
+ g/SittingAttachment/download/2026102285/1202801268302020002.pdf\n1151029
+ 法務部書面報告-司法委員會公聽會：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026102285/69240010019202058002.pdf\n1151029
+ 司法-民法親屬編裁判離婚制度公聽會書面報告(衛福部)
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102285/2050218
+ 1406021012003.pdf\n1029司法及法制委員會_財政部書面報告：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102285/091006102226
+ 71800002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法
+ 院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102709-2026-10-29@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261029T100000
+DTEND;TZID=Asia/Taipei:20261029T120000
+SUMMARY:第11屆修憲委員會公聽會（第6場）
+LOCATION:紅樓201會議室
+DESCRIPTION:召集人：莊瑞雄委員\n時間：115/10/29 10:00-12:00\n\n
+ 會議事由：\n討論提綱\n一、先檢討修憲門檻，再討論憲
+ 政改革？論兩階段修憲之可行性？\n二、如何建構總統、
+ 行政、立法間互動與僵局之解決機制？\n三、人民連署提
+ 出憲法修正案之可行性？人民連署提議罷免總統、副總
+ 統之可行性？\n四、將考試、監察兩院職權併入行政院與
+ 立法院之可行性？應有何配套措施？\n五、憲法是否應納
+ 入新世代人權保障清單，以符合當代人權保障水準？國
+ 家人權委員會之未來歸屬？如何強化憲法人權保障機制
+ ？\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102709/details?m
+ eetingDate=115/10/29\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
+ 以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026102815-2026-11-02@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261102T140000
+DTEND;TZID=Asia/Taipei:20261102T173000
+SUMMARY:經濟委員會
+LOCATION:紅樓101會議室
+DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/02 14:00-17:30\n\n
+ 會議事由：\n召開「《貿易法》部分條文（§13-2／§27-3)
+ 修正草案—晶片法案」公聽會\n\n詳細頁：https://ppg.ly.gov.
+ tw/ppg/sittings/2026102815/details?meetingDate=115/11/02\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026120178-2026-12-03@ly-calendar
+DTSTAMP:20261204T050557Z
+DTSTART;TZID=Asia/Taipei:20261203T100000
+DTEND;TZID=Asia/Taipei:20261203T120000
+SUMMARY:第11屆修憲委員會公聽會（第7場）
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：莊瑞雄委員\n時間：115/12/03 10:00-12:00\n\n
+ 會議事由：\n討論提綱\n一、立法委員選制、席次與選區
+ 劃分應否調整？如何落實原住民族代表權保障？\n二、如
+ 何設計總統、行政與立法之憲法職權範圍與互動模式，
+ 以避免憲政僵局，並符合憲法權力分立原則？\n\n詳細頁
+ ：https://ppg.ly.gov.tw/ppg/sittings/2026120178/details?meetingDate=115/1
+ 2/03\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
+ 公告為準。
+END:VEVENT
+END:VCALENDAR
