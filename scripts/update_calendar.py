@@ -19,9 +19,25 @@ DELAY = 3.5          # LYAPI 要求請求間隔（實測約 3.4 秒以上）
 MAX_PAGES = 6        # 每頁 100 筆，依日期由新到舊；只需最近幾頁
 UA = "ly-calendar/0.1 (public meeting calendar; CC-BY-4.0 attribution)"
 
-ORG_RE = re.compile(r"文化部|國家通訊傳播|數位發展部|公共電視")
-KW_RE = re.compile(r"公視|公共電視|公廣|公共媒體|廣播電視|電視法|廣電|TaiwanPlus|Taiwan Plus")
+# 公廣集團（Taiwan Broadcasting System，公視基金會旗下各台）相關機關：文化部（主管機關）、國家通訊傳播委員會（廣電主管）、
+# 客家委員會（客家電視台）。不含數位發展部（無公廣關聯）、原住民族委員會（原民台 2014 年已離開集團）。
+ORG_RE = re.compile(r"文化部|國家通訊傳播|客家委員會|公共電視")
+KW_RE = re.compile(r"公視|公共電視|公共媒體|公廣|客家電視|客家公共傳播|華視|TaiwanPlus|Taiwan Plus")
 CULTURE_COMMITTEE = "教育及文化委員會"
+
+# 委員會英文名（立法院英文網站 Standing Committees；程序委員會取自委員任職紀錄）轉成檔名。
+# 以名稱對應而非代號（代號換屆後可能改變）；沒對到的新委員會退回 committee-<代號>.ics。
+COMMITTEE_SLUG = {
+    "內政委員會": "internal-administration",
+    "社會福利及衛生環境委員會": "social-welfare-environmental-hygiene",
+    "司法及法制委員會": "judiciary-organic-laws",
+    "交通委員會": "transportation",
+    "教育及文化委員會": "education-culture",
+    "財政委員會": "finance",
+    "經濟委員會": "economics",
+    "外交及國防委員會": "foreign-affairs-defense",
+    "程序委員會": "procedure",
+}
 
 
 def fetch_all(past_days):
@@ -213,9 +229,9 @@ def main():
         sys.exit("沒有取得任何事件，不覆寫既有檔案")
 
     cals = {"all.ics": ("立法院會議（全部）", "立法院全部公開會議", events),
-            "gongguang.ics": ("立法院會議｜公廣關注", "教文委員會全部＋機關或關鍵字相關（★）",
+            "tbs.ics": ("立法院會議｜公廣關注", "公廣集團（公視基金會旗下各台）：教文委員會全部，加上文化部、國家通訊傳播委員會、客家委員會或公視相關關鍵字的會議（★）",
                               [e for e in events if e["gg"]]),
-            "yuan.ics": ("立法院會議｜院會", "院會", [e for e in events if e["kind"] == "院會"]),
+            "plenary.ics": ("立法院會議｜院會", "院會", [e for e in events if e["kind"] == "院會"]),
             "caucus.ics": ("立法院會議｜黨團協商", "朝野黨團協商", [e for e in events if e["kind"] == "黨團協商"]),
             "hearing.ics": ("立法院會議｜公聽會", "公聽會", [e for e in events if e["kind"] == "公聽會"])}
     names = {}
@@ -224,8 +240,9 @@ def main():
             for c, n in zip(e["codes"], e["code_names"] or [None] * len(e["codes"])):
                 names.setdefault(c, n or f"委員會{c}")
     for c, n in sorted(names.items()):
-        cals[f"committee-{c}.ics"] = (f"立法院會議｜{n}", n,
-                                      [e for e in events if e["kind"] in ("委員會", "聯席會議") and c in e["codes"]])
+        slug = COMMITTEE_SLUG.get(n) or f"committee-{c}"
+        cals[f"{slug}.ics"] = (f"立法院會議｜{n}", n,
+                               [e for e in events if e["kind"] in ("委員會", "聯席會議") and c in e["codes"]])
 
     import os
     os.makedirs(a.out, exist_ok=True)
@@ -247,6 +264,11 @@ def main():
             '資料來源：LYAPI（CC-BY-4.0）；一律以立法院官方公告為準。</p>'
             f'<table border="1" cellpadding="6">{rows}</table></body></html>')
     open(os.path.join(a.out, "index.html"), "w", encoding="utf-8").write(page)
+    # 刪除不再產生的舊 ICS（改名、委員會消失等），避免舊檔留在 repo 卻不再更新
+    for fn in os.listdir(a.out):
+        if fn.endswith(".ics") and fn not in cals:
+            os.remove(os.path.join(a.out, fn))
+            changed.append(f"（刪除 {fn}）")
     idx = "\n".join(f"{fn}\t{nm}\t{len(evs)} 場" for fn, (nm, ds, evs) in cals.items()) + "\n"
     open(os.path.join(a.out, "index.txt"), "w", encoding="utf-8").write(idx)
     print(f"事件 {len(events)} 筆；更新檔案：{changed or '無變動'}")
