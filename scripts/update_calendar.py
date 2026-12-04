@@ -239,6 +239,14 @@ def main():
             with open(path, "w", encoding="utf-8", newline="") as f:
                 f.write(text)
             changed.append(fn)
+    import html
+    rows = "".join(f'<tr><td><a href="{html.escape(fn)}">{html.escape(fn)}</a></td><td>{html.escape(nm)}</td><td>{len(evs)} 場</td></tr>'
+                   for fn, (nm, ds, evs) in cals.items())
+    page = ('<!DOCTYPE html><html lang="zh-TW"><head><meta charset="utf-8"><title>立法院會議日曆</title></head><body>'
+            '<h1>立法院會議日曆</h1><p>在 Google 日曆以「透過網址新增」貼上下列檔案的完整網址即可訂閱。'
+            '資料來源：LYAPI（CC-BY-4.0）；一律以立法院官方公告為準。</p>'
+            f'<table border="1" cellpadding="6">{rows}</table></body></html>')
+    open(os.path.join(a.out, "index.html"), "w", encoding="utf-8").write(page)
     idx = "\n".join(f"{fn}\t{nm}\t{len(evs)} 場" for fn, (nm, ds, evs) in cals.items()) + "\n"
     open(os.path.join(a.out, "index.txt"), "w", encoding="utf-8").write(idx)
     print(f"事件 {len(events)} 筆；更新檔案：{changed or '無變動'}")
