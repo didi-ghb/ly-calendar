@@ -1,0 +1,28 @@
+# 範本：放到 repo 的 .github/workflows/update-calendar.yml
+# 尚未部署測試；cron 為 UTC（00:30 = 台灣 08:30，10:30 = 台灣 18:30）。
+name: update-calendar
+on:
+  schedule:
+    - cron: "30 0,10 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-calendar
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -I scripts/update_calendar.py --out docs
+      - name: Commit if changed
+        run: |
+          git config user.name "calendar-bot"
+          git config user.email "calendar-bot@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || (git commit -m "update calendar" && git push)
