@@ -16,65 +16,8 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026101201-2026-10-14@ly-calendar
-DTSTAMP:20261212T021007Z
-DTSTART;TZID=Asia/Taipei:20261014T090000
-DTEND;TZID=Asia/Taipei:20261014T173000
-SUMMARY:社會福利及衛生環境委員會第2次全體委員會議
-LOCATION:群賢樓801會議室
-DESCRIPTION:召集人：陳菁徽委員\n時間：115/10/14 09:00-17:30\n\n
- 會議事由：\n繼續審查及審查「國民年金法部分條文修正
- 草案」等74案。\n(一)繼續審查行政院函請審議「國民年
- 金法部分條文修正草案」案。\n(二)繼續審查委員何欣純
- 等17人擬具「國民年金法第五十四條之一及第五十五條條
- 文修正草案」案。\n(三)繼續審查委員邱鎮軍等17人擬具
- 「國民年金法第十五條及五十四條之一條文修正草案」
- 案。\n(四)繼續審查委員王美惠等18人擬具「國民年金法
- 第五十四條之一條文修正草案」案。\n(五)繼續審查委員
- 劉建國等16人擬具「國民年金法第五十四條之一條文修正
- 草案」案。\n(六)繼續審查委員馬文君等20人擬具「國民
- 年金法第五十四條之一條文修正草案」案。\n(七)繼續審
- 查委員徐巧芯等18人擬具「國民年金法第五十四條之一條
- 文修正草案」案。\n(八)繼續審查台灣民眾黨黨團擬具「
- 國民年金法第五十四條之一條文修正草案」案。\n(九)繼
- 續審查委員邱鎮軍等21人擬具「國民年金法第十五條及第
- 五十條條文修正草案」案。\n(十)繼續審查委員陳俊宇等2
- 9人擬具「國民年金法第五十四條之一條文修正草案」案
- 。\n(十一)繼續審查台灣民眾黨黨團擬具「國民年金法第
- 十五條及第五十條條文修正草案」案。\n(十二)繼續審查
- 委員黃秀芳等21人擬具「國民年金法第五十四條之一條文
- 修正草案」案。\n(十三)繼續審查委員羅廷瑋等16人擬具
- 「國民年金法第五十四條之一條文修正草案」案。\n(十
- 四)繼續審查民進黨黨團擬具「國民年金法部分條文修正
- 草案」案。\n(十五)繼續審查委員蔡易餘等17人擬具「國
- 民年金法部分條文修正草案」案。\n(十六)繼續審查委員
- 吳思瑤等18人擬具「國民年金法部分條文修正草案」案。
- \n(十七)繼續審查委員郭國文等17人擬具「國民年金法第
- 五十四條之一條文修正草案」案。\n(十八)繼續審查委員
- 王美惠等22人擬具「國民年金法部分條文修正草案」案。
- \n(十九)繼續審查委員徐富癸等18人擬具「國民年金法第
- 五十四條之一條文修正草案」案。\n(二十)繼續審查委員
- 陳亭妃等16人擬具「國民年金法部分條文修正草案」案。
- \n(二十一)繼續審查委員楊瓊瓔等36人擬具「國民年金法
- 部分條文修正草案」案。\n(二十二)繼續審查委員王美惠
- 等17人擬具「國民年金法部分條文修正草案」案。\n(二十
- 三)繼續審查委員鄭天財Sra Kacaw等17人擬具「國民年金法
- 部分條文修正草案」案。\n(二十四)繼續審查委員范雲等1
- 8人擬具「國民年\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2
- 026101201/details?meetingDate=115/10/14\n會議影片：https://ivod.ly.go
- v.tw/Demand/Meetvod?Meet=00120288757995183937\n11-6-2開會通知單：htt
- ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101201/PPGB60500_450
- 0_20688_1151012_0001.docx\n11-6會期審查「國民年金法部分條文
- 修正草案」(原民會)：https://ppg.ly.gov.tw/ppg/SittingAttachment/d
- ownload/2026101201/PPGB60500_4500_20688_1151014_0003.pdf\n1151014衛環-
- 審查國保條文修正草案_書面報告(衛福部)：https://ppg.ly.go
- v.tw/ppg/SittingAttachment/download/2026101201/6101812630500021002.pdf\n\n
- 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
- 為準。
-END:VEVENT
-BEGIN:VEVENT
 UID:2026101299-2026-10-15@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261015T090000
 DTEND;TZID=Asia/Taipei:20261015T173000
 SUMMARY:社會福利及衛生環境委員會第2次全體委員會議
@@ -131,7 +74,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/10/15 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101648-2026-10-22@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261022T090000
 DTEND;TZID=Asia/Taipei:20261022T173000
 SUMMARY:社會福利及衛生環境委員會第3次全體委員會議
@@ -184,7 +127,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/10/22 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102281-2026-10-28@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:社會福利及衛生環境委員會第4次全體委員會議
@@ -206,7 +149,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/10/28 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102294-2026-10-29@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:社會福利及衛生環境委員會第4次全體委員會議
@@ -228,7 +171,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/10/29 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102917-2026-11-04@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
@@ -268,7 +211,7 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/11/04 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110241-2026-11-04@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:社會福利及衛生環境委員會第5次全體委員會議
@@ -312,7 +255,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/11/04 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102918-2026-11-05@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
@@ -343,7 +286,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/05 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103040-2026-11-05@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:社會福利及衛生環境委員會第5次全體委員會議
@@ -367,7 +310,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/11/05 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110553-2026-11-11@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:社會福利及衛生環境委員會第6次全體委員會議
@@ -416,7 +359,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/11/11 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110560-2026-11-12@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:社會福利及衛生環境委員會第6次全體委員會議
@@ -450,7 +393,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/11/12 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111226-2026-11-18@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:社會福利及衛生環境委員會第7次全體委員會議
@@ -484,7 +427,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/11/18 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111225-2026-11-19@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261119T090000
 DTEND;TZID=Asia/Taipei:20261119T173000
 SUMMARY:社會福利及衛生環境委員會第7次全體委員會議
@@ -504,7 +447,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/11/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112662-2026-12-02@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261202T090000
 DTEND;TZID=Asia/Taipei:20261202T173000
 SUMMARY:社會福利及衛生環境委員會第8次全體委員會議
@@ -523,7 +466,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112661-2026-12-03@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261203T090000
 DTEND;TZID=Asia/Taipei:20261203T173000
 SUMMARY:社會福利及衛生環境委員會第8次全體委員會議
@@ -542,7 +485,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/03 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120396-2026-12-09@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:社會福利及衛生環境委員會第9次全體委員會議
@@ -605,7 +548,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/12/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120395-2026-12-10@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261210T090000
 DTEND;TZID=Asia/Taipei:20261210T173000
 SUMMARY:社會福利及衛生環境委員會第9次全體委員會議
@@ -665,7 +608,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/12/10 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120925-2026-12-16@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:社會福利及衛生環境委員會第10次全體委員會議
@@ -686,7 +629,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120924-2026-12-17@ly-calendar
-DTSTAMP:20261212T021007Z
+DTSTAMP:20261214T021850Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T173000
 SUMMARY:社會福利及衛生環境委員會第10次全體委員會議
