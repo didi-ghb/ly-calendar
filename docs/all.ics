@@ -16,113 +16,8 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026101417-2026-10-16@ly-calendar
-DTSTAMP:20261215T115955Z
-DTSTART;TZID=Asia/Taipei:20261016T090000
-DTEND;TZID=Asia/Taipei:20261016T180000
-SUMMARY:院會 第3次會議
-LOCATION:議場
-DESCRIPTION:時間：115/10/16 09:00-18:00\n\n會議事由：\n一、討論
- 事項：本院社會福利及衛生環境委員會報告併案審查委
- 員許宇甄等22人擬具「老人福利法增訂第二十二條之一條
- 文草案」、委員馬文君等16人擬具「老人福利法第二十五
- 條條文修正草案」、委員張嘉郡等20人、國民黨黨團、委
- 員黃健豪等17人、委員王育敏等19人分別擬具「老人福利
- 法第二十二條條文修正草案」及台灣民眾黨黨團擬具「
- 老人福利法第二十二條及第二十五條條文修正草案」案
- ；本院委員蘇清泉等27人擬具「老人福利法第二十二條條
- 文修正草案」，請審議案；本院委員翁曉玲等17人擬具「
- 老人福利法第二十五條條文修正草案」，請審議案；本
- 院委員邱若華等20人擬具「老人福利法第二十五條條文修
- 正草案」，請審議案；本院委員徐欣瑩等21人擬具「老人
- 福利法第二十五條條文修正草案」，請審議案；本院委
- 員顏寬恒等18人擬具「老人福利法第二十五條條文修正草
- 案」，請審議案；本院委員盧縣一等16人擬具「老人福利
- 法第二十五條條文修正草案」，請審議案；本院委員陳
- 雪生等31人擬具「老人福利法第二十五條條文修正草案」
- ，請審議案；本院委員陳超明等17人擬具「老人福利法第
- 二十二條條文修正草案」，請審議案等3案。二、對行政
- 院院長施政報告繼續質詢。三、10月16日上午9時至10時為
- 國是論壇時間。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
- 26101417/details?meetingDate=115/10/16\n會議影片1：https://ivod.ly.go
- v.tw/Demand/Meetvod?Meet=00934573338376930587\n會議影片2：https://ivo
- d.ly.gov.tw/Demand/Meetvod?Meet=00096448369076887715\n11-6-3開會通知
- 單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101417/PPGB
- 60500_0703_21041_1151014_0001.pdf\n\n資料來源：LYAPI（OpenFun），C
- C-BY-4.0；以立法院官方公告為準。
-END:VEVENT
-BEGIN:VEVENT
-UID:2026101644-2026-10-16@ly-calendar
-DTSTAMP:20261215T115955Z
-DTSTART;TZID=Asia/Taipei:20261016T110800
-DTEND;TZID=Asia/Taipei:20261016T120000
-SUMMARY:黨團協商：議案協商
-LOCATION:紅樓302會議室
-DESCRIPTION:召集人：韓院長國瑜\n時間：115/10/16 11:08-12:00\n\n
- 會議事由：\n議案協商\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sit
- tings/2026101644/details?meetingDate=115/10/16\n會議影片：https://ivo
- d.ly.gov.tw/Demand/Meetvod?Meet=00419219284139364168\n朝野黨團協商
- 會議紀錄1151016.pdf：https://ppg.ly.gov.tw/ppg/SittingAttachmentCapp/
- download/2026101644_1.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0
- ；以立法院官方公告為準。
-END:VEVENT
-BEGIN:VEVENT
-UID:2026101310-2026-10-16@ly-calendar
-DTSTAMP:20261215T115955Z
-DTSTART;TZID=Asia/Taipei:20261016T143000
-DTEND;TZID=Asia/Taipei:20261016T163000
-SUMMARY:朝野黨團協商：一、協商：（一）本院教育及文化
- 委員會報告併案審查委員林月琴等16人擬具「教保服務
-LOCATION:群賢樓101會議室
-DESCRIPTION:召集人：羅廷瑋委員\n時間：115/10/16 14:30-16:30\n\n
- 會議事由：\n一、協商：（一）本院教育及文化委員會報
- 告併案審查委員林月琴等16人擬具「教保服務人員條例第
- 三十三條條文修正草案」、委員李彥秀等16人擬具「教保
- 服務人員條例第十五條、第十六條及第十七條條文修正
- 草案」、委員王育敏等21人擬具「教保服務人員條例部分
- 條文修正草案」、委員林月琴等28人擬具「教保服務人員
- 條例第三十三條條文修正草案」、委員羅廷瑋等17人擬具
- 「教保服務人員條例部分條文修正草案」、委員陳冠廷
- 等16人擬具「教保服務人員條例增訂第二十三條之一條文
- 草案」及委員廖偉翔等19人擬具「教保服務人員條例部分
- 條文修正草案」案。（二）委員葉元之等19人擬具「教保
- 服務人員條例部分條文修正草案」案。\n二、協商：（一
- ）本院教育及文化委員會報告併案審查委員范雲等16人、
- 委員馬文君等17人、委員魯明哲等24人、委員王育敏等17
- 人、委員洪孟楷等20人、委員黃健豪等20人分別擬具「學
- 校供餐法草案」、委員楊瓊瓔等21人擬具「學校供餐條例
- 草案」、委員林倩綺等21人擬具「學校午餐及營養促進條
- 例草案」、委員鍾佳濱等17人擬具「學校午餐法草案」、
- 委員郭昱晴等16人、委員張雅琳等17人分別擬具「學校午
- 餐及飲食教育法草案」、委員柯志恩等21人、委員陳培瑜
- 等26人分別擬具「學校午餐及飲食教育條例草案」、台灣
- 民眾黨黨團擬具「高級中等以下學校及幼兒園午餐供餐
- 法草案」、委員王鴻薇等20人、委員葉元之等20人分別擬
- 具「學校飲食健康促進法草案」、委員陳秀寳等20人、委
- 員林宜瑾等33人分別擬具「學校飲食法草案」、委員劉建
- 國等17人擬具「學校飲食教育法草案」、委員徐巧芯等19
- 人擬具「學校營養飲食供餐法草案」、委員邱鎮軍等25人
- 擬具「高級中等以下學校供餐及飲食教育條例草案」、
- 委員羅廷瑋等20人擬具「高級中等以下學校午餐及飲食教
- 育條例草案」、委員萬美玲等19人擬具「學校營養午餐法
- 草案」、委員葛如鈞等17人擬具「學校供餐法草案」、委
- 員吳沛憶等20人擬具「學校午餐及飲食教育促進法草案」
- 、委員陳亭妃等16人、委員王美惠等19人分別擬具「學校
- 飲食法草案」、委員陳菁徽等22人、委員許宇甄等23人、
- 委員張嘉郡等19人分別擬具「學校營養午餐法草案」、委
- 員李彥秀等16人擬具「學校營養午餐及飲食教育條例草案
- 」、委員鄭天財Sra Kacaw等17人擬具「高級中等以下學校午
- 餐及飲食教育條例草案」、委員伍麗華Saidhai Tahovecahe等18
- 人\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101310/details?m
- eetingDate=115/10/16\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod
- ?Meet=00013597373267233501\n公報紀錄：https://ppg.ly.gov.tw/ppg/Sitti
- ngCappInfo/download/communique1\\final\\pdf\\115\\80\\LCIDC01_1158001_0001
- 0.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
- 方公告為準。
-END:VEVENT
-BEGIN:VEVENT
 UID:2026101536-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T083000
 DTEND;TZID=Asia/Taipei:20261019T180000
 SUMMARY:考察空軍台北通信資訊大隊
@@ -137,7 +32,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/10/19 08:30-18:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101419-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T090000
 DTEND;TZID=Asia/Taipei:20261019T173000
 SUMMARY:社會福利及衛生環境委員會考察
@@ -154,7 +49,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/10/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101527-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T090000
 DTEND;TZID=Asia/Taipei:20261019T173000
 SUMMARY:★1.袁被提名人秀慧-立法院交通、教育及文化委員
@@ -176,7 +71,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101528-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T090000
 DTEND;TZID=Asia/Taipei:20261019T173000
 SUMMARY:考察活動
@@ -197,7 +92,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/10/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101530-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T090000
 DTEND;TZID=Asia/Taipei:20261019T173000
 SUMMARY:財政委員會第3次全體委員會議
@@ -213,16 +108,25 @@ DESCRIPTION:召集人：林德福委員\n時間：115/10/19 09:00-17:30\n\n
  暨審查分配表草案。\n【10月19日及21日二天一次會】\n\n
  詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101530/details?meetingD
  ate=115/10/19\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
- 0614062621794691257\n11-6-3開會通知單及議事日程(增列)：https:
- //ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101530/PPGB60500_2100_2
- 0977_1151016_0001.pdf\n金管會_業務概況報告：https://ppg.ly.gov.t
- w/ppg/SittingAttachment/download/2026101530/02002017040311646002.pdf\n\n
- 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
- 為準。
+ 0614062621794691257\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommi
+ tteesInfo/download/communique1/final/pdf/115/81/LCIDC01_1158102_00003.pdf\
+ n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\1
+ 15\\81\\LCIDC01_1158102_00004.doc\n11-6-3開會通知單及議事日程(
+ 增列)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101530/
+ PPGB60500_2100_20977_1151016_0001.pdf\n金管會_業務概況報告：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101530/02002017040311
+ 646002.pdf\n函：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6101530/53926001200010173002.pdf\n金管會說明：https://ppg.ly.gov.tw/
+ ppg/SittingAttachment/download/2026101530/12726100710217003003.pdf\n立法
+ 院第11屆第6會期財政委員會劉書彬委員口頭質詢：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101530/561211000205082010
+ 02.pdf\n1150240786函：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
+ ad/2026101530/06701160302402101002.pdf\n\n資料來源：LYAPI（OpenFun
+ ），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101639-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T090000
 DTEND;TZID=Asia/Taipei:20261019T173000
 SUMMARY:考察「高雄地區建設」
@@ -237,7 +141,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/10/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101647-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T090000
 DTEND;TZID=Asia/Taipei:20261019T173000
 SUMMARY:教育及文化委員會
@@ -250,7 +154,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/10/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101653-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T090000
 DTEND;TZID=Asia/Taipei:20261019T173000
 SUMMARY:★2.蕭被提名人蘋-立法院交通、教育及文化委員會
@@ -272,7 +176,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101655-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T090000
 DTEND;TZID=Asia/Taipei:20261019T173000
 SUMMARY:★3.王被提名人怡惠-立法院交通、教育及文化委員
@@ -294,7 +198,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101420-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T100000
 DTEND;TZID=Asia/Taipei:20261019T170000
 SUMMARY:經濟委員會
@@ -308,7 +212,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/10/19 10:00-17:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101417-2026-10-20@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261020T090000
 DTEND;TZID=Asia/Taipei:20261020T180000
 SUMMARY:院會 第3次會議
@@ -344,7 +248,7 @@ DESCRIPTION:時間：115/10/20 09:00-18:00\n\n會議事由：\n一、討論
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101650-2026-10-20@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261020T120000
 DTEND;TZID=Asia/Taipei:20261020T140000
 SUMMARY:程序委員會第2次會議
@@ -358,7 +262,7 @@ DESCRIPTION:召集人：（由在場推舉）委員\n時間：115/10/20 12:
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101422-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:司法及法制委員會第3次全體委員會議
@@ -371,20 +275,28 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/10/21 09:00-17:30\n\n
  題報告，並備質詢。\n【10月21日及22日兩天一次會】\n\n
  詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101422/details?meetingD
  ate=115/10/21\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
- 0699445219692309258\n11-6-3開會通知單及議事日程：https://ppg.ly
- .gov.tw/ppg/SittingAttachment/download/2026101422/PPGB60500_4300_21074_115
- 1019_0001.pdf\n農業部書面報告1021司委會「賄選查賄量化認
- 定標準與對價關係」：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026101422/83207101912206000002.pdf\n1151021法務部書面報告
- (含附件)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101
- 422/18761402200200640002.pdf\n1151021司法及法制委員會書面報告(
- 警政署)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261014
- 22/03120206050172018002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4
- .0；以立法院官方公告為準。
+ 0699445219692309258\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommi
+ tteesInfo/download/communique1/final/pdf/115/82/LCIDC01_1158202_00006.pdf\
+ n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\1
+ 15\\82\\LCIDC01_1158202_00007.doc\n11-6-3開會通知單及議事日程：
+ https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101422/PPGB60500_
+ 4300_21074_1151019_0001.pdf\n農業部書面報告1021司委會「賄選
+ 查賄量化認定標準與對價關係」：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026101422/83207101912206000002.pdf\n1151021法務
+ 部書面報告(含附件)：https://ppg.ly.gov.tw/ppg/SittingAttachment/d
+ ownload/2026101422/18761402200200640002.pdf\n1151021司法及法制委員
+ 會書面報告(警政署)：https://ppg.ly.gov.tw/ppg/SittingAttachment/d
+ ownload/2026101422/03120206050172018002.pdf\n1151021-司法法制-11-6-3
+ 林沛祥委員-書面質詢-內政部-1：https://ppg.ly.gov.tw/ppg/Sitti
+ ngAttachment/download/2026101422/00106306222070191002.pdf\n1151021-司法
+ 法制-11-6-3林沛祥委員-書面質詢-內政部-2：https://ppg.ly.gov
+ .tw/ppg/SittingAttachment/download/2026101422/00941102182006021003.pdf\n\n
+ 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101526-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:★4.游被提名人家牧-立法院交通、教育及文化委員
@@ -406,7 +318,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/21 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101531-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:財政委員會第3次全體委員會議
@@ -419,18 +331,39 @@ DESCRIPTION:召集人：林德福委員\n時間：115/10/21 09:00-17:30\n\n
  簽署不復議同意書】\n【10月19日及21日二天一次會】\n\n
  詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101531/details?meetingD
  ate=115/10/21\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
- 0954294580196639590\n11-6-3開會通知單及議事日程：https://ppg.ly
- .gov.tw/ppg/SittingAttachment/download/2026101531/PPGB60500_2100_20977_115
- 1016_0001.pdf\n審計部監察院_1151021_立法院第11屆第6會期審
- 計部業務報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026101531/01220827015100600002.pdf\n立法院1106會期行政院主計總
- 處業務報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
- 6101531/70220020262180110003.pdf\n\n資料來源：LYAPI（OpenFun），CC
- -BY-4.0；以立法院官方公告為準。
+ 0954294580196639590\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommi
+ tteesInfo/download/communique1/final/pdf/115/81/LCIDC01_1158102_00004.pdf\
+ n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\1
+ 15\\81\\LCIDC01_1158102_00005.doc\n11-6-3開會通知單及議事日程：
+ https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101531/PPGB60500_
+ 2100_20977_1151016_0001.pdf\n審計部監察院_1151021_立法院第11屆
+ 第6會期審計部業務報告：https://ppg.ly.gov.tw/ppg/SittingAttachm
+ ent/download/2026101531/01220827015100600002.pdf\n立法院1106會期行
+ 政院主計總處業務報告：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026101531/70220020262180110003.pdf\n1151027主計總處函復
+ 林德福委員116年度新興計畫(全含附件)：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026101531/10210562920099020002.pdf\n函
+ 及答覆：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610153
+ 1/12060091944202006002.pdf\n主計總處_11-6-3財委會_顏寬恒委員-
+ 經濟預測是否上修CPI案：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026101531/01102906002220718002.pdf\n主計總處_11-6-3財委
+ 會_顏寬恒委員-檢討房租查價樣本：https://ppg.ly.gov.tw/ppg/S
+ ittingAttachment/download/2026101531/00062208191902250003.pdf\n審計部_1
+ 1-6-3財委會_臨時提案答復(函加附件)：https://ppg.ly.gov.tw/pp
+ g/SittingAttachment/download/2026101531/01075016010220056002.pdf\n1151106
+ 主預彙字第1150103571號函：https://ppg.ly.gov.tw/ppg/SittingAttachm
+ ent/download/2026101531/62110201104110060002.pdf\n1151106主預彙字第11
+ 50103571號函附件：https://ppg.ly.gov.tw/ppg/SittingAttachment/downloa
+ d/2026101531/15200211052016001003.pdf\n非營業特種基金資金運用
+ 效益書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026101531/02107128711061100002.pdf\n本總處1151028主基綜字第115020
+ 1949號函及附件：https://ppg.ly.gov.tw/ppg/SittingAttachment/download
+ /2026101531/0710617102210120003.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101534-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:教育及文化委員會第3次全體委員會議
@@ -441,24 +374,27 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/10/21 09:00-17:30\n\n
  體系之檢討」進行專題報告，並備質詢。\n\n詳細頁：http
  s://ppg.ly.gov.tw/ppg/sittings/2026101534/details?meetingDate=115/10/21\n
  會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0026066884306551
- 9622\n11-6-3開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026101534/PPGB60500_2300_21036_1151016_0001.pdf\n11-6-3議事日
- 程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101534/PPGB
- 60500_2300_21036_1151016_0002.pdf\n1151021教文-我國普特融合教育
- 政策推動與教育支持體系檢討書面報告：https://ppg.ly.gov.t
- w/ppg/SittingAttachment/download/2026101534/72020000012461643002.pdf\n1151
- 021教文會普特融合專報_教育部書面報告：https://ppg.ly.gov.
- tw/ppg/SittingAttachment/download/2026101534/02121060110780002002.pdf\n115
- 1021教文會普特融合專報_教育部口頭報告：https://ppg.ly.gov
- .tw/ppg/SittingAttachment/download/2026101534/2321028002101600003.pdf\n115
- 1021矯正署書面報告-教文-普特融合專案報告：https://ppg.ly
- .gov.tw/ppg/SittingAttachment/download/2026101534/90165001200220039002.pdf
- \n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
- 告為準。
+ 9622\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/downl
+ oad/communique1/final/pdf/115/80/LCIDC01_1158001_00005.pdf\n公報紀錄DO
+ C：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\80\\LCIDC01
+ _1158001_00006.doc\n11-6-3開會通知單：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026101534/PPGB60500_2300_21036_1151016_0001.pdf\n1
+ 1-6-3議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026101534/PPGB60500_2300_21036_1151016_0002.pdf\n1151021教文-我國普
+ 特融合教育政策推動與教育支持體系檢討書面報告：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101534/720200000124616
+ 43002.pdf\n1151021教文會普特融合專報_教育部書面報告：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101534/02121060110780
+ 002002.pdf\n1151021教文會普特融合專報_教育部口頭報告：htt
+ ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101534/2321028002101
+ 600003.pdf\n1151021矯正署書面報告-教文-普特融合專案報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101534/9016500
+ 1200220039002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101537-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T180000
 SUMMARY:考察僑務委員會議
@@ -472,7 +408,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/10/21 09:00-18:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101642-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:經濟委員會第3次全體委員會議
@@ -487,23 +423,31 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/10/21 09:00-17:30\n\n
  能否精準回應企業實際需求」進行報告，並備質詢。\n【
  10月21日及22日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/
  ppg/sittings/2026101642/details?meetingDate=115/10/21\n會議影片：http
- s://ivod.ly.gov.tw/Demand/Meetvod?Meet=00935724601334383206\n開會通知
- 單11-6-3_專報：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20
- 26101642/PPGB60500_4200_21066_1151016_0001.pdf\n【農業部】1151021書
- 面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610164
- 2/20800202010063121002.pdf\n【國科會】1151021書面報告：https://p
- pg.ly.gov.tw/ppg/SittingAttachment/download/2026101642/0311220572000610200
- 2.pdf\n【財政部】1151021書面報告：https://ppg.ly.gov.tw/ppg/Sitt
- ingAttachment/download/2026101642/10600109182700022002.pdf\n【經濟部
+ s://ivod.ly.gov.tw/Demand/Meetvod?Meet=00935724601334383206\n公報紀錄
+ ：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/fi
+ nal/pdf/115/82/LCIDC01_1158202_00004.pdf\n公報紀錄DOC：https://ppg.ly
+ .gov.tw/ppg/download/communique1\\work\\115\\82\\LCIDC01_1158202_00005.doc
+ \n開會通知單11-6-3_專報：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026101642/PPGB60500_4200_21066_1151016_0001.pdf\n【農業部
  】1151021書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/downl
- oad/2026101642/00260200052007912002.pdf\n【國家發展委員會】115102
- 1書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261
- 01642/122501620000002003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-
- 4.0；以立法院官方公告為準。
+ oad/2026101642/20800202010063121002.pdf\n【國科會】1151021書面報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101642/0311
+ 2205720006102002.pdf\n【財政部】1151021書面報告：https://ppg.ly.
+ gov.tw/ppg/SittingAttachment/download/2026101642/10600109182700022002.pdf\
+ n【經濟部】1151021書面報告：https://ppg.ly.gov.tw/ppg/SittingAtt
+ achment/download/2026101642/00260200052007912002.pdf\n【國家發展委
+ 員會】1151021書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment
+ /download/2026101642/122501620000002003.pdf\n函復提供微型店家直
+ 接補助或抵減綜所稅案：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026101642/12160931022103001002.pdf\n函復小規模營業人
+ 適用實質獎勵措施及公銀對微型企業信貸檢討報告案：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101642/010029270396
+ 01111003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法
+ 院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101654-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T130000
 SUMMARY:社會福利及衛生環境委員會舉行「《就業服務法》
@@ -530,7 +474,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/10/21 09:00-13:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101656-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:★5.張被提名人春炎-立法院交通、教育及文化委員
@@ -552,7 +496,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/21 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101660-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:★6.張被提名人克豪-立法院交通、教育及文化委員
@@ -574,7 +518,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/21 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101661-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:★7.陳被提名人春木-立法院交通、教育及文化委員
@@ -596,7 +540,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/21 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101966-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:內政委員會第3次全體委員會議
@@ -623,51 +567,58 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/10/21 09:00-17:30\n\n
  意書，則不予處理或審查】【10月21日及22日二天一次會
  】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101966/details?m
  eetingDate=115/10/21\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod
- ?Meet=00234327715524107549\n環境部書面報告：https://ppg.ly.gov.tw/
- ppg/SittingAttachment/download/2026101966/PPGB60500_4000_20959_1151021_001
- 6.pdf\n核安會書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment
- /download/2026101966/PPGB60500_4000_20959_1151021_0017.docx\n人事總處
- 書面報告_審查「災害防救法部分條文修正草案」：https:/
- /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/02121460117901600
- 002.pdf\n立法院第11屆第6會期內政委員會－內政部業務報
- 告(口頭報告)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
- 026101966/16020128010027139002.pdf\n立法院第11屆第6會期內政委
- 員會－內政部業務報告(書面報告)：https://ppg.ly.gov.tw/ppg/S
- ittingAttachment/download/2026101966/12904067814101002003.pdf\n1151021災
- 害防救法部分條文修正草案立法院書面報告（法務部）
- ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/2330221
- 6020000980002.pdf\n1151021經濟部立法院書面報告審查災害防救
- 法：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/8220
- 0160221010502002.pdf\n銓敘部書面報告-1151021：https://ppg.ly.gov.t
- w/ppg/SittingAttachment/download/2026101966/40021122016010067002.pdf\n1151
- 021-內政部主管115年度預算解凍案報告：https://ppg.ly.gov.tw/
- ppg/SittingAttachment/download/2026101966/02131022501065003002.pdf\n「災
- 害防救法部分條文希正草案」書面意見-原民會：https://pp
- g.ly.gov.tw/ppg/SittingAttachment/download/2026101966/14020115026090209003
- .pdf\n內政委員會書面報告-勞動部：https://ppg.ly.gov.tw/ppg/Si
- ttingAttachment/download/2026101966/00130002122216680002.pdf\n115102122內
- 政-災害防救法部分條文修正草案_書面報告(衛福部)：http
- s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/02003112216604
- 800003.pdf\n1151021工程會書面報告：https://ppg.ly.gov.tw/ppg/Sitti
- ngAttachment/download/2026101966/02021000120186005002.pdf\n農業部書面
- 報告1151021 內政審查災法法部分條文修訂-修V3a：https://ppg
- .ly.gov.tw/ppg/SittingAttachment/download/2026101966/58800202004011026003.
- pdf\n1151021交通部報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026101966/00610102642402800004.pdf\n1151020-災害防救法部
- 分條文修正草案書面報告：https://ppg.ly.gov.tw/ppg/SittingAttac
- hment/download/2026101966/24026000092128100002.pdf\n1151020 內政委員
- 會審查災害防救法修法-書面報告(內政部消防署）：https:
- //ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/0002012001270025
- 6003.pdf\n1151021-內政-11-6-3-高金素梅委員-書面質詢-內政部
- ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/6106010
- 0420031002002.pdf\n1151021-內政-11-6-3-丁學忠委員-書面質詢-內
- 政部：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/1
- 9126110004200023002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0
- ；以立法院官方公告為準。
+ ?Meet=00234327715524107549\n公報紀錄：https://ppg.ly.gov.tw/ppg/Sitti
+ ngCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_1158201_000
+ 01.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\
+ work\\115\\82\\LCIDC01_1158201_00002.doc\n環境部書面報告：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/PPGB60500_4000_209
+ 59_1151021_0016.pdf\n核安會書面報告：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026101966/PPGB60500_4000_20959_1151021_0017.docx\
+ n人事總處書面報告_審查「災害防救法部分條文修正草案
+ 」：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/0212
+ 1460117901600002.pdf\n立法院第11屆第6會期內政委員會－內政
+ 部業務報告(口頭報告)：https://ppg.ly.gov.tw/ppg/SittingAttachmen
+ t/download/2026101966/16020128010027139002.pdf\n立法院第11屆第6會
+ 期內政委員會－內政部業務報告(書面報告)：https://ppg.ly.
+ gov.tw/ppg/SittingAttachment/download/2026101966/12904067814101002003.pdf\
+ n1151021災害防救法部分條文修正草案立法院書面報告（法
+ 務部）：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610196
+ 6/23302216020000980002.pdf\n1151021經濟部立法院書面報告審查災
+ 害防救法：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 1966/82200160221010502002.pdf\n銓敘部書面報告-1151021：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026101966/40021122016010067002.
+ pdf\n1151021-內政部主管115年度預算解凍案報告：https://ppg.l
+ y.gov.tw/ppg/SittingAttachment/download/2026101966/02131022501065003002.pd
+ f\n「災害防救法部分條文希正草案」書面意見-原民會：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/14020115026
+ 090209003.pdf\n內政委員會書面報告-勞動部：https://ppg.ly.gov.
+ tw/ppg/SittingAttachment/download/2026101966/00130002122216680002.pdf\n115
+ 102122內政-災害防救法部分條文修正草案_書面報告(衛福
+ 部)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/020
+ 03112216604800003.pdf\n1151021工程會書面報告：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026101966/02021000120186005002.pdf\n農
+ 業部書面報告1151021 內政審查災法法部分條文修訂-修V3a
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/5880020
+ 2004011026003.pdf\n1151021交通部報告：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026101966/00610102642402800004.pdf\n1151020-災害
+ 防救法部分條文修正草案書面報告：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026101966/24026000092128100002.pdf\n1151020 
+ 內政委員會審查災害防救法修法-書面報告(內政部消防署
+ ）：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101966/0002
+ 0120012700256003.pdf\n1151021-內政-11-6-3-高金素梅委員-書面質
+ 詢-內政部：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261
+ 01966/61060100420031002002.pdf\n1151021-內政-11-6-3-丁學忠委員-書
+ 面質詢-內政部：https://ppg.ly.gov.tw/ppg/SittingAttachment/download
+ /2026101966/19126110004200023002.pdf\n1151021-內政-11-6-3伍麗華委員
+ -書面質詢-內政部-1：https://ppg.ly.gov.tw/ppg/SittingAttachment/do
+ wnload/2026101966/10190120133026003002.pdf\n1151021-內政-11-6-3伍麗華
+ 委員-書面質詢-內政部-2：https://ppg.ly.gov.tw/ppg/SittingAttachm
+ ent/download/2026101966/01202301180069091003.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101662-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T120000
 DTEND;TZID=Asia/Taipei:20261021T140000
 SUMMARY:議事暨公報資訊網
@@ -684,7 +635,7 @@ DESCRIPTION:召集人：林月琴委員\n時間：115/10/21 12:00-14:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101659-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T143000
 DTEND;TZID=Asia/Taipei:20261021T170000
 SUMMARY:第11屆修憲委員會公聽會（第5場）
@@ -708,7 +659,7 @@ DESCRIPTION:召集人：王安祥委員\n時間：115/10/21 14:30-17:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101418-2026-10-22@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261022T090000
 DTEND;TZID=Asia/Taipei:20261022T173000
 SUMMARY:考察
@@ -723,7 +674,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/10/22 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101423-2026-10-22@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261022T090000
 DTEND;TZID=Asia/Taipei:20261022T173000
 SUMMARY:司法及法制委員會第3次全體委員會議
@@ -734,21 +685,24 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/10/22 09:00-17:30\n\n
  中立法查辦情形」進行專題報告，並備質詢。\n【10月21
  日及22日兩天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sit
  tings/2026101423/details?meetingDate=115/10/22\n會議影片：https://ivo
- d.ly.gov.tw/Demand/Meetvod?Meet=00822647630365657769\n11-6-3開會通知
- 單及議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026101423/PPGB60500_4300_21074_1151019_0001.pdf\n1151022-銓敘部書面
- 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101423/0
- 7011122016002022002.pdf\n農業部書面報告1022司委會「公務人員
- 行政中立法查辦情形」：https://ppg.ly.gov.tw/ppg/SittingAttachme
- nt/download/2026101423/70013110062200219002.pdf\n1151022法務部書面報
- 告_選舉期間違反公務人員行政中立法查辦情形：https://pp
- g.ly.gov.tw/ppg/SittingAttachment/download/2026101423/51220764170216611002
- .pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
- 公告為準。
+ d.ly.gov.tw/Demand/Meetvod?Meet=00822647630365657769\n公報紀錄：https
+ ://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/
+ 115/82/LCIDC01_1158202_00007.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/
+ ppg/download/communique1\\work\\115\\82\\LCIDC01_1158202_00008.doc\n11-6-3
+ 開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026101423/PPGB60500_4300_21074_1151019_0001.pdf\n1151022-銓
+ 敘部書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026101423/07011122016002022002.pdf\n農業部書面報告1022司委會「
+ 公務人員行政中立法查辦情形」：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026101423/70013110062200219002.pdf\n1151022法務
+ 部書面報告_選舉期間違反公務人員行政中立法查辦情形
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101423/5122076
+ 4170216611002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101525-2026-10-22@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261022T090000
 DTEND;TZID=Asia/Taipei:20261022T173000
 SUMMARY:★交通、教育及文化委員會第1次聯席會議
@@ -769,7 +723,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/22 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101535-2026-10-22@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261022T090000
 DTEND;TZID=Asia/Taipei:20261022T173000
 SUMMARY:教育及文化委員會第4次全體委員會議
@@ -780,22 +734,25 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/10/22 09:00-17:30\n\n
  園現況及防制、科技查緝策略暨跨部會輔導戒治機制」
  進行專題報告，並備質詢\n\n詳細頁：https://ppg.ly.gov.tw/ppg
  /sittings/2026101535/details?meetingDate=115/10/22\n會議影片：https:/
- /ivod.ly.gov.tw/Demand/Meetvod?Meet=00388834359976489726\n11-6-4開會通
- 知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101535/P
- PGB60500_2300_21036_1151016_0001.pdf\n11-6-4議事日程：https://ppg.ly.
- gov.tw/ppg/SittingAttachment/download/2026101535/PPGB60500_2300_21036_1151
- 016_0002.pdf\n1151022法務部書面報告-校園反毒查緝：https://pp
- g.ly.gov.tw/ppg/SittingAttachment/download/2026101535/60010602221000611002
- .pdf\n1151022教文-毒品校園篩檢、毒品滲入校園現況及防制
- 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
- 1535/21760021011800822002.pdf\n1151022教育及文化委員會-警政署
- 專題報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
- 1535/12100912608214000002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY
- -4.0；以立法院官方公告為準。
+ /ivod.ly.gov.tw/Demand/Meetvod?Meet=00388834359976489726\n公報紀錄：h
+ ttps://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/
+ pdf/115/83/LCIDC01_1158301_00001.pdf\n公報紀錄DOC：https://ppg.ly.gov
+ .tw/ppg/download/communique1\\work\\115\\83\\LCIDC01_1158301_00002.doc\n11
+ -6-4開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download
+ /2026101535/PPGB60500_2300_21036_1151016_0001.pdf\n11-6-4議事日程：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101535/PPGB60500_23
+ 00_21036_1151016_0002.pdf\n1151022法務部書面報告-校園反毒查緝
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101535/6001060
+ 2221000611002.pdf\n1151022教文-毒品校園篩檢、毒品滲入校園
+ 現況及防制書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026101535/21760021011800822002.pdf\n1151022教育及文化委員
+ 會-警政署專題報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/do
+ wnload/2026101535/12100912608214000002.pdf\n\n資料來源：LYAPI（OpenF
+ un），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101538-2026-10-22@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261022T090000
 DTEND;TZID=Asia/Taipei:20261022T173000
 SUMMARY:外交及國防委員會第5次全體委員會議【含秘密會議
@@ -806,16 +763,19 @@ DESCRIPTION:召集人：王義川委員\n時間：115/10/22 09:00-17:30\n\n
  首長提出「國家情報工作暨國家安全局業務報告」，並
  備質詢。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101538/
  details?meetingDate=115/10/22\n會議影片：https://ivod.ly.gov.tw/Deman
- d/Meetvod?Meet=00282270258720026794\n1151022-11-6國安局業務報告內
- 容：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101538/4824
- 0116052259210002.pdf\n1151022-11-6國安局業務報告封面：https://pp
- g.ly.gov.tw/ppg/SittingAttachment/download/2026101538/72942301501206114003
- .pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
- 公告為準。
+ d/Meetvod?Meet=00282270258720026794\n公報紀錄：https://ppg.ly.gov.tw/
+ ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_11
+ 58201_00002.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/comm
+ unique1\\work\\115\\82\\LCIDC01_1158201_00003.doc\n1151022-11-6國安局
+ 業務報告內容：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026101538/48240116052259210002.pdf\n1151022-11-6國安局業務報告封
+ 面：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101538/7294
+ 2301501206114003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
+ 以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101641-2026-10-22@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261022T090000
 DTEND;TZID=Asia/Taipei:20261022T173000
 SUMMARY:經濟委員會第3次全體委員會議
@@ -828,21 +788,24 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/10/22 09:00-17:30\n\n
  並備質詢。\n【10月21日及22日二天一次會】\n\n詳細頁：ht
  tps://ppg.ly.gov.tw/ppg/sittings/2026101641/details?meetingDate=115/10/22\
  n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=007284415612336
- 82127\n開會通知單11-6-3_專報：https://ppg.ly.gov.tw/ppg/SittingAtt
- achment/download/2026101641/PPGB60500_4200_21066_1151016_0001.pdf\n【數
- 位發展部】1151022書面報告：https://ppg.ly.gov.tw/ppg/SittingAtta
- chment/download/2026101641/00012680251209201002.pdf\n【經濟部】115102
- 2書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261
- 01641/72502611333122601002.pdf\n【勞動部】1151022書面報告：https
- ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101641/132730251620216
- 27003.pdf\n【公平交易委員會】1151022書面報告：https://ppg.ly
- .gov.tw/ppg/SittingAttachment/download/2026101641/60119054165620221002.pdf
- \n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
- 告為準。
+ 82127\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/down
+ load/communique1/final/pdf/115/82/LCIDC01_1158202_00005.pdf\n公報紀錄D
+ OC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\82\\LCIDC0
+ 1_1158202_00006.doc\n開會通知單11-6-3_專報：https://ppg.ly.gov.tw/
+ ppg/SittingAttachment/download/2026101641/PPGB60500_4200_21066_1151016_000
+ 1.pdf\n【數位發展部】1151022書面報告：https://ppg.ly.gov.tw/pp
+ g/SittingAttachment/download/2026101641/00012680251209201002.pdf\n【經
+ 濟部】1151022書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment
+ /download/2026101641/72502611333122601002.pdf\n【勞動部】1151022書
+ 面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610164
+ 1/13273025162021627003.pdf\n【公平交易委員會】1151022書面報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101641/6011905
+ 4165620221002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101648-2026-10-22@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261022T090000
 DTEND;TZID=Asia/Taipei:20261022T173000
 SUMMARY:社會福利及衛生環境委員會第3次全體委員會議
@@ -888,14 +851,21 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/10/22 09:00-17:30\n\n
  。\n二十三、繼續審查委員黃健豪等16人擬具「食品安全
  衛生管理法部分條文修正草案」案\n\n詳細頁：https://ppg.l
  y.gov.tw/ppg/sittings/2026101648/details?meetingDate=115/10/22\n會議影
- 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00523098042066471054\n11-
- 6-3開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026101648/PPGB60500_4500_20999_1151021_0001.docx\n\n資料來源：LYAPI
- （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00523098042066471054\n公
+ 報紀錄1：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/comm
+ unique1/final/pdf/115/82/LCIDC01_1158202_00001.pdf\n公報紀錄2：https:
+ //ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/1
+ 15/82/LCIDC01_1158201_00003.pdf\n公報紀錄DOC1：https://ppg.ly.gov.tw/
+ ppg/download/communique1\\work\\115\\82\\LCIDC01_1158202_00002.doc\n公報
+ 紀錄DOC2：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\82
+ \\LCIDC01_1158201_00004.doc\n11-6-3開會通知單：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026101648/PPGB60500_4500_20999_1151021_00
+ 01.docx\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101965-2026-10-22@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261022T090000
 DTEND;TZID=Asia/Taipei:20261022T173000
 SUMMARY:內政委員會第3次全體委員會議
@@ -936,7 +906,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/10/22 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102170-2026-10-23@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261023T090000
 DTEND;TZID=Asia/Taipei:20261023T180000
 SUMMARY:院會 第4次會議
@@ -960,7 +930,7 @@ DESCRIPTION:時間：115/10/23 09:00-18:00\n\n會議事由：\n一、行政
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101416-2026-10-23@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261023T121000
 DTEND;TZID=Asia/Taipei:20261023T131000
 SUMMARY:紀律委員會第1次召集委員會議商議排定本會期各月
@@ -974,7 +944,7 @@ DESCRIPTION:召集人：由出席推選委員\n時間：115/10/23 12:10-13:
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102170-2026-10-27@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261027T090000
 DTEND;TZID=Asia/Taipei:20261027T180000
 SUMMARY:院會 第4次會議
@@ -998,7 +968,7 @@ DESCRIPTION:時間：115/10/27 09:00-18:00\n\n會議事由：\n一、行政
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102707-2026-10-27@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261027T120000
 DTEND;TZID=Asia/Taipei:20261027T140000
 SUMMARY:程序委員會第3次會議
@@ -1011,7 +981,7 @@ DESCRIPTION:召集人：沈發惠委員\n時間：115/10/27 12:00-14:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102173-2026-10-28@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:司法及法制委員會第4次全體委員會議
@@ -1028,21 +998,24 @@ DESCRIPTION:召集人：張雅琳委員\n時間：115/10/28 09:00-17:30\n\n
   【開會事由三、四僅進行詢答；預算提案於11月4日下午2
  時截止收件】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
  02173/details?meetingDate=115/10/28\n會議影片：https://ivod.ly.gov.tw
- /Demand/Meetvod?Meet=00997221226879220914\n11-6-4開會通知單及議事
- 日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102173/P
- PGB60500_4300_21074_1151022_0001.pdf\n行政院人事行政總處業務概
- 況及立法計畫與116年度預算案報告：https://ppg.ly.gov.tw/ppg/
- SittingAttachment/download/2026102173/81207012026007218002.pdf\n行政院
- 人事行政總處暨所屬機構115年度單位預算解凍案報告：ht
- tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102173/211001600002
- 27285003.pdf\n中央公教人員急難救助基金116年度業務計畫及
- 收支預算案口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026102173/20220070760362811004.pdf\n\n資料來源：LYAPI（Ope
- nFun），CC-BY-4.0；以立法院官方公告為準。
+ /Demand/Meetvod?Meet=00997221226879220914\n公報紀錄：https://ppg.ly.g
+ ov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/83/LCID
+ C01_1158302_00001.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/downloa
+ d/communique1\\work\\115\\83\\LCIDC01_1158302_00002.doc\n11-6-4開會通
+ 知單及議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
+ ad/2026102173/PPGB60500_4300_21074_1151022_0001.pdf\n行政院人事行政
+ 總處業務概況及立法計畫與116年度預算案報告：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026102173/81207012026007218002.
+ pdf\n行政院人事行政總處暨所屬機構115年度單位預算解凍
+ 案報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610217
+ 3/21100160000227285003.pdf\n中央公教人員急難救助基金116年度
+ 業務計畫及收支預算案口頭報告：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026102173/20220070760362811004.pdf\n\n資料來
+ 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102276-2026-10-28@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:財政委員會第4次全體委員會議
@@ -1070,7 +1043,7 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/10/28 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102281-2026-10-28@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:社會福利及衛生環境委員會第4次全體委員會議
@@ -1083,16 +1056,34 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/10/28 09:00-17:30\n\n
  僅詢答】\n 【115年10月28日及10月29日二天一次會】\n\n詳
  細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102281/details?meetingDate
  =115/10/28\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0071
- 2091063593809185\n11-6-4開會通知單：https://ppg.ly.gov.tw/ppg/Sittin
- gAttachment/download/2026102281/PPGB60500_4500_21081_1151027_0001.docx\n11
- 51028衛環委員會-116年度預算案_書面報告(衛福部)：https://
- ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102281/170212104201026500
- 02.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
- 方公告為準。
+ 2091063593809185\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitte
+ esInfo/download/communique1/final/pdf/115/83/LCIDC01_1158302_00002.pdf\n
+ 公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\11
+ 5\\83\\LCIDC01_1158302_00003.doc\n11-6-4開會通知單：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026102281/PPGB60500_4500_21081_11510
+ 27_0001.docx\n1151028衛環委員會-116年度預算案_書面報告(衛
+ 福部)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102281/
+ 17021210420102650002.pdf\n衛部護字第1151461369號：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026102281/00612011056125070002.pdf\n
+ 林委員月琴口頭質詢書面報告（衛部護字第1151461369號附
+ 件）：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102281/4
+ 6811001205021200003.pdf\n1150673115發文檔：https://ppg.ly.gov.tw/ppg/S
+ ittingAttachment/download/2026102281/11102026017138051002.pdf\n115年11月
+ 18日衛授保字第1150673115號(附件)：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026102281/61111182010677020003.pdf\n衛部照字11
+ 51561697號函：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026
+ 102281/90020110620020860002.pdf\n回復邱委員慧洳口頭質詢資料
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102281/1000286
+ 3002401920003.pdf\n衛部科字第1154060700號函：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026102281/06073010223221010002.pdf\n11511
+ 12_健康台灣深耕計畫_廖偉翔立委質詢重大議題回復：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102281/92620760001002
+ 114003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院
+ 官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102283-2026-10-28@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:經濟委員會第4次全體委員會議
@@ -1104,16 +1095,20 @@ DESCRIPTION:召集人：鄭正鈐委員\n時間：115/10/28 09:00-17:30\n\n
  析、政策執行成效與因應策略」進行報告，並備質詢。\n
  【10月28日及29日二天一次會】\n\n詳細頁：https://ppg.ly.gov.
  tw/ppg/sittings/2026102283/details?meetingDate=115/10/28\n會議影片：h
- ttps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00238033259062743506\n1) 11-6-04
-   開會通知單(經+農 二天一次會)_函：https://ppg.ly.gov.tw/ppg
- /SittingAttachment/download/2026102283/PPGB60500_4200_21077_1151022_0001.p
- df\n【經濟部】1151028書面報告：https://ppg.ly.gov.tw/ppg/Sitting
- Attachment/download/2026102283/01228260070606171002.pdf\n\n資料來源：
- LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ ttps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00238033259062743506\n公報紀
+ 錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1
+ /final/pdf/115/84/LCIDC01_1158402_00003.pdf\n公報紀錄DOC：https://ppg
+ .ly.gov.tw/ppg/download/communique1\\work\\115\\84\\LCIDC01_1158402_00004.
+ doc\n1) 11-6-04  開會通知單(經+農 二天一次會)_函：https://pp
+ g.ly.gov.tw/ppg/SittingAttachment/download/2026102283/PPGB60500_4200_21077
+ _1151022_0001.pdf\n【經濟部】1151028書面報告：https://ppg.ly.gov
+ .tw/ppg/SittingAttachment/download/2026102283/01228260070606171002.pdf\n\n
+ 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102286-2026-10-28@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:內政委員會「都市危險及老舊建築物加速重建條例
@@ -1140,7 +1135,7 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/10/28 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102295-2026-10-28@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:教育及文化委員會公聽會
@@ -1183,7 +1178,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/10/28 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102296-2026-10-28@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:交通委員會第3次全體委員會議
@@ -1203,23 +1198,30 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/10/28 09:00-17:30\n\n
  案截止收件時間：11月13日中午12時】\n\n詳細頁：https://pp
  g.ly.gov.tw/ppg/sittings/2026102296/details?meetingDate=115/10/28\n會議
  影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00914910953863417379\n
- 1151028警政署專題報告-因應酒(毒)駕沒...：https://ppg.ly.gov.
- tw/ppg/SittingAttachment/download/2026102296/PPGB60500_2400_21091_1151027_
- 0003.pdf\n運安會業務報告1151012(核定)V3：https://ppg.ly.gov.tw/p
- pg/SittingAttachment/download/2026102296/20017202703060021002.pdf\n國防
- 部專案報告-1151028：https://ppg.ly.gov.tw/ppg/SittingAttachment/down
- load/2026102296/25769021081434112002.pdf\n1151028交通部報告(松山機
- 場)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/011
- 38261276140712002.pdf\n1151028交通部報告(毒駕沒入車輛及微電
- 車)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/147
- 07131062119227003.pdf\n1151027法務部出席交通委員會專報：https
- ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/862108006720021
- 62002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院
- 官方公告為準。
+ 公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/co
+ mmunique1/final/pdf/115/83/LCIDC01_1158301_00006.pdf\n公報紀錄DOC：ht
+ tps://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\83\\LCIDC01_11583
+ 01_00007.doc\n1151028警政署專題報告-因應酒(毒)駕沒...：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/PPGB60500_2400_
+ 21091_1151027_0003.pdf\n運安會業務報告1151012(核定)V3：https://p
+ pg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/2001720270306002100
+ 2.pdf\n國防部專案報告-1151028：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026102296/25769021081434112002.pdf\n1151028交通部報
+ 告(松山機場)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026102296/01138261276140712002.pdf\n1151028交通部報告(毒駕沒入車
+ 輛及微電車)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20
+ 26102296/14707131062119227003.pdf\n1151027法務部出席交通委員會
+ 專報：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/8
+ 6210800672002162002.pdf\n1151028-交通-11-6-3-何委員欣純-書面質
+ 詢-內政部：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261
+ 02296/80620002012051241002.pdf\n1151028-交通-11-6-3-傅委員崐萁-書
+ 面質詢-內政部：https://ppg.ly.gov.tw/ppg/SittingAttachment/download
+ /2026102296/20122661005231005002.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102297-2026-10-28@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T120000
 SUMMARY:外交及國防委員會第6次全體委員會議
@@ -1228,14 +1230,21 @@ DESCRIPTION:召集人：徐巧芯委員\n時間：115/10/28 09:00-12:00\n\n
  會議事由：\n邀請外交部部長林佳龍報告業務概況，並備
  質詢。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102297/det
  ails?meetingDate=115/10/28\n會議影片：https://ivod.ly.gov.tw/Demand/M
- eetvod?Meet=00119880018305935985\n20261028_立法院第11屆第6會期外
- 交業務報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
- 6102297/12120262940067349002.pdf\n\n資料來源：LYAPI（OpenFun），CC
- -BY-4.0；以立法院官方公告為準。
+ eetvod?Meet=00119880018305935985\n公報紀錄1：https://ppg.ly.gov.tw/pp
+ g/SittingCommitteesInfo/download/communique1/final/pdf/115/83/LCIDC01_1158
+ 301_00003.pdf\n公報紀錄2：https://ppg.ly.gov.tw/ppg/SittingCommittees
+ Info/download/communique1/final/pdf/115/83/LCIDC01_1158301_00004.pdf\n公
+ 報紀錄DOC1：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\
+ \83\\LCIDC01_1158301_00004.doc\n公報紀錄DOC2：https://ppg.ly.gov.tw/p
+ pg/download/communique1\\work\\115\\83\\LCIDC01_1158301_00005.doc\n2026102
+ 8_立法院第11屆第6會期外交業務報告：https://ppg.ly.gov.tw/pp
+ g/SittingAttachment/download/2026102297/12120262940067349002.pdf\n\n資料
+ 來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準
+ 。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102287-2026-10-28@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261028T140000
 DTEND;TZID=Asia/Taipei:20261028T150000
 SUMMARY:朝野黨團協商：(一)本院司法及法制委員會報告併
@@ -1262,7 +1271,7 @@ DESCRIPTION:召集人：翁曉玲委員\n時間：115/10/28 14:00-15:00若
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102298-2026-10-28@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261028T143000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:外交及國防委員會第7次全體委員會議【含秘密會議
@@ -1273,13 +1282,20 @@ DESCRIPTION:召集人：徐巧芯委員\n時間：115/10/28 14:30-17:30\n\n
  管收支公開及機密部分。（僅詢答）\n\n詳細頁：https://pp
  g.ly.gov.tw/ppg/sittings/2026102298/details?meetingDate=115/10/28\n會議
  影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00640085438041744199\n
- 外交部_116年度公開預算案報告：https://ppg.ly.gov.tw/ppg/Sitti
- ngAttachment/download/2026102298/08027180202160721002.pdf\n\n資料來源
- ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ 公報紀錄1：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/c
+ ommunique1/final/pdf/115/83/LCIDC01_1158301_00003.pdf\n公報紀錄2：htt
+ ps://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pd
+ f/115/83/LCIDC01_1158301_00004.pdf\n公報紀錄DOC1：https://ppg.ly.gov.
+ tw/ppg/download/communique1\\work\\115\\83\\LCIDC01_1158301_00004.doc\n公
+ 報紀錄DOC2：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\
+ \83\\LCIDC01_1158301_00005.doc\n外交部_116年度公開預算案報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102298/0802718
+ 0202160721002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102172-2026-10-29@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:教育及文化委員會第5次全體委員會議
@@ -1288,20 +1304,24 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/10/29 09:00-17:30\n\n
  會議事由：\n邀請教育部部長鄭英耀列席報告業務概況，
  並備質詢。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261021
  72/details?meetingDate=115/10/29\n會議影片：https://ivod.ly.gov.tw/De
- mand/Meetvod?Meet=00665637079131256137\n(教育部)1151022口頭報告：h
- ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102172/26200190010
- 029021002.pdf\n1151022教文會校園反毒專題報告_教育部書面報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102172/0061
- 9020109217021003.pdf\n【書面報告】立法院第11屆第6會期教育
- 部業務概況報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
- ad/2026102172/01800215268040012002.pdf\n【口頭報告】立法院第11
+ mand/Meetvod?Meet=00665637079131256137\n公報紀錄：https://ppg.ly.gov.
+ tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/84/LCIDC01
+ _1158401_00003.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/c
+ ommunique1\\work\\115\\84\\LCIDC01_1158401_00004.doc\n(教育部)1151022
+ 口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 2172/26200190010029021002.pdf\n1151022教文會校園反毒專題報告_
+ 教育部書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
+ ad/2026102172/00619020109217021003.pdf\n【書面報告】立法院第11
  屆第6會期教育部業務概況報告：https://ppg.ly.gov.tw/ppg/Sitti
- ngAttachment/download/2026102172/0100218002621881003.pdf\n\n資料來源
- ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ ngAttachment/download/2026102172/01800215268040012002.pdf\n【口頭報告
+ 】立法院第11屆第6會期教育部業務概況報告：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026102172/0100218002621881003.pdf\
+ n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
+ 告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102201-2026-10-29@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T120000
 SUMMARY:外交及國防委員會第8次全體委員會議
@@ -1313,22 +1333,28 @@ DESCRIPTION:召集人：徐巧芯委員\n時間：115/10/29 09:00-12:00\n\n
  型案件之處置，包含調查情況、後續懲處或安置方案」
  ，並備質詢。\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261
  02201/details?meetingDate=115/10/29\n會議影片：https://ivod.ly.gov.tw
- /Demand/Meetvod?Meet=00510752101306571120\n退輔會一一三年迄今職
- 場霸凌不當管理及性平案件處置精進作為專案報告：https
- ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102201/807622340542019
- 18002.pdf\n1151029 外交部專案報告-職場霸凌及性騷擾：https:
- //ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102201/0200057209261010
- 2002.pdf\n1151029-國安局專案報告內容：https://ppg.ly.gov.tw/ppg/
- SittingAttachment/download/2026102201/10208021165000524002.pdf\n僑務委
- 員會1151029專報：https://ppg.ly.gov.tw/ppg/SittingAttachment/download
- /2026102201/00027085022163001002.pdf\n國防部專案報告-1151029：http
- s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102201/05108262021508
- 012002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院
- 官方公告為準。
+ /Demand/Meetvod?Meet=00510752101306571120\n公報紀錄1：https://ppg.ly.
+ gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/84/LCI
+ DC01_1158401_00001.pdf\n公報紀錄2：https://ppg.ly.gov.tw/ppg/SittingC
+ ommitteesInfo/download/communique1/final/pdf/115/84/LCIDC01_1158401_00002.
+ pdf\n公報紀錄DOC1：https://ppg.ly.gov.tw/ppg/download/communique1\\wo
+ rk\\115\\84\\LCIDC01_1158401_00002.doc\n公報紀錄DOC2：https://ppg.ly.
+ gov.tw/ppg/download/communique1\\work\\115\\84\\LCIDC01_1158401_00003.doc\
+ n退輔會一一三年迄今職場霸凌不當管理及性平案件處置
+ 精進作為專案報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026102201/80762234054201918002.pdf\n1151029 外交部專案報告-
+ 職場霸凌及性騷擾：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026102201/02000572092610102002.pdf\n1151029-國安局專案報告
+ 內容：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102201/1
+ 0208021165000524002.pdf\n僑務委員會1151029專報：https://ppg.ly.gov
+ .tw/ppg/SittingAttachment/download/2026102201/00027085022163001002.pdf\n
+ 國防部專案報告-1151029：https://ppg.ly.gov.tw/ppg/SittingAttachmen
+ t/download/2026102201/05108262021508012002.pdf\n\n資料來源：LYAPI（O
+ penFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102274-2026-10-29@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:考察屏東地區交通及觀光建設
@@ -1344,7 +1370,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/10/29 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102277-2026-10-29@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
@@ -1364,7 +1390,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/10/29 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102284-2026-10-29@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:經濟委員會第4次全體委員會議
@@ -1377,16 +1403,19 @@ DESCRIPTION:召集人：鄭正鈐委員\n時間：115/10/29 09:00-17:30\n\n
  質詢。\n【10月28日及29日二天一次會】\n\n詳細頁：https://
  ppg.ly.gov.tw/ppg/sittings/2026102284/details?meetingDate=115/10/29\n會
  議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0066955156778032456
- 5\n1) 11-6-04  開會通知單(經+農 二天一次會)_函：https://ppg.
- ly.gov.tw/ppg/SittingAttachment/download/2026102284/PPGB60500_4200_21077_1
- 151022_0001.pdf\n書面報告1151029經委會：https://ppg.ly.gov.tw/ppg/
- SittingAttachment/download/2026102284/09206128021780081002.pdf\n\n資料
- 來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準
- 。
+ 5\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download
+ /communique1/final/pdf/115/84/LCIDC01_1158402_00004.pdf\n公報紀錄DOC
+ ：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\84\\LCIDC01_
+ 1158402_00005.doc\n1) 11-6-04  開會通知單(經+農 二天一次會)_
+ 函：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102284/PPGB
+ 60500_4200_21077_1151022_0001.pdf\n書面報告1151029經委會：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102284/092061280217800810
+ 02.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102285-2026-10-29@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:司法及法制委員會公聽會
@@ -1419,7 +1448,7 @@ DESCRIPTION:召集人：張雅琳委員\n時間：115/10/29 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102290-2026-10-29@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:考察「臺中地區建設」
@@ -1433,7 +1462,7 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/10/29 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102294-2026-10-29@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:社會福利及衛生環境委員會第4次全體委員會議
@@ -1455,7 +1484,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/10/29 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102710-2026-10-29@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:考察
@@ -1471,7 +1500,7 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/10/29 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102709-2026-10-29@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261029T100000
 DTEND;TZID=Asia/Taipei:20261029T120000
 SUMMARY:第11屆修憲委員會公聽會（第6場）
@@ -1491,7 +1520,7 @@ DESCRIPTION:召集人：莊瑞雄委員\n時間：115/10/29 10:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102203-2026-10-29@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261029T143000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:外交及國防委員會第9次全體委員會議
@@ -1509,24 +1538,30 @@ DESCRIPTION:召集人：徐巧芯委員\n時間：115/10/29 14:30-17:30\n\n
  軍人及其家屬優待條例第十九條條文修正草案」案。\n\n
  詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102203/details?meetingD
  ate=115/10/29\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
- 0716093285872937279\n國防部書面報告：https://ppg.ly.gov.tw/ppg/Sit
- tingAttachment/download/2026102203/22003026725100601002.pdf\n1151029外交
- 國防委員會軍人優待條例修正草案輔導會書面報告：https
- ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102203/202600861010914
- 20002.pdf\n1151029外交及國防委員會第9次全體委員會議-考選
- 部書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
- 6102203/26001000218240802002.pdf\n軍人及其家屬優待條例修正草
- 案-內政部書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/do
- wnload/2026102203/00019280621220209003.pdf\n1151029法務部書面報告-
- 外交委員會審查軍人優待條例：https://ppg.ly.gov.tw/ppg/Sittin
- gAttachment/download/2026102203/01810205806220490002.pdf\n1151029交通部
- 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102203/1
- 396932926220900002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
- 以立法院官方公告為準。
+ 0716093285872937279\n公報紀錄1：https://ppg.ly.gov.tw/ppg/SittingComm
+ itteesInfo/download/communique1/final/pdf/115/84/LCIDC01_1158401_00001.pdf
+ \n公報紀錄2：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download
+ /communique1/final/pdf/115/84/LCIDC01_1158401_00002.pdf\n公報紀錄DOC1
+ ：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\84\\LCIDC01_
+ 1158401_00002.doc\n公報紀錄DOC2：https://ppg.ly.gov.tw/ppg/download/c
+ ommunique1\\work\\115\\84\\LCIDC01_1158401_00003.doc\n國防部書面報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102203/2200
+ 3026725100601002.pdf\n1151029外交國防委員會軍人優待條例修正
+ 草案輔導會書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026102203/20260086101091420002.pdf\n1151029外交及國防委員
+ 會第9次全體委員會議-考選部書面報告：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026102203/26001000218240802002.pdf\n軍
+ 人及其家屬優待條例修正草案-內政部書面報告：https://pp
+ g.ly.gov.tw/ppg/SittingAttachment/download/2026102203/00019280621220209003
+ .pdf\n1151029法務部書面報告-外交委員會審查軍人優待條例
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102203/0181020
+ 5806220490002.pdf\n1151029交通部報告：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026102203/1396932926220900002.pdf\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102811-2026-10-30@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261030T090000
 DTEND;TZID=Asia/Taipei:20261030T180000
 SUMMARY:院會 第5次會議
@@ -1580,7 +1615,7 @@ DESCRIPTION:時間：115/10/30 09:00-18:00\n\n會議事由：\n一、本院
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102708-2026-10-30@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261030T121000
 DTEND;TZID=Asia/Taipei:20261030T000000
 SUMMARY:紀律委員會第1次召集委員會議商議排定本會期各月
@@ -1595,7 +1630,7 @@ DESCRIPTION:召集人：由出席推選委員\n時間：115/10/30 12:10-00:
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102171-2026-11-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261102T090000
 DTEND;TZID=Asia/Taipei:20261102T173000
 SUMMARY:考察
@@ -1611,7 +1646,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102814-2026-11-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261102T090000
 DTEND;TZID=Asia/Taipei:20261102T173000
 SUMMARY:考察臺南地區交通建設
@@ -1626,7 +1661,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102921-2026-11-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261102T090000
 DTEND;TZID=Asia/Taipei:20261102T180000
 SUMMARY:社會福利及衛生環境委員會考察
@@ -1642,7 +1677,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/11/02 09:00-18:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102924-2026-11-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261102T090000
 DTEND;TZID=Asia/Taipei:20261102T120000
 SUMMARY:考察屏東地區農業建設概況
@@ -1657,7 +1692,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/02 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102925-2026-11-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261102T090000
 DTEND;TZID=Asia/Taipei:20261102T173000
 SUMMARY:考察活動
@@ -1674,7 +1709,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102926-2026-11-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261102T090000
 DTEND;TZID=Asia/Taipei:20261102T173000
 SUMMARY:考察「高雄市地方建設」
@@ -1689,7 +1724,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103027-2026-11-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261102T090000
 DTEND;TZID=Asia/Taipei:20261102T173000
 SUMMARY:教育及文化委員會第6次全體委員會議
@@ -1702,21 +1737,38 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/02 09:00-17:30\n\n
  物藝術發展基金附屬單位預算案。\n【僅進行詢答；預算
  提案請於11月23日中午12時前提出】\n\n詳細頁：https://ppg.l
  y.gov.tw/ppg/sittings/2026103027/details?meetingDate=115/11/02\n會議影
- 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00455472538775361230\n11-
- 6-6開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026103027/PPGB60500_2300_21036_1151030_0001.pdf\n11-6-6議事日程：htt
- ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103027/PPGB60500_230
- 0_21036_1151102_0006.pdf\n1-1故宮_第11-6會期業務報告：https://pp
- g.ly.gov.tw/ppg/SittingAttachment/download/2026103027/00152003431120860002
- .pdf\n1-2故宮_第11-6會期預算報告：https://ppg.ly.gov.tw/ppg/Sitt
- ingAttachment/download/2026103027/01120030068280722003.pdf\n2故宮_第11-
- 6會期業務報告暨預算報告_簡報：https://ppg.ly.gov.tw/ppg/Sitt
- ingAttachment/download/2026103027/08331610053622000004.pdf\n\n資料來源
- ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00455472538775361230\n公
+ 報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/commu
+ nique1/final/pdf/115/84/LCIDC01_1158402_00001.pdf\n公報紀錄DOC：https
+ ://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\84\\LCIDC01_1158402_
+ 00002.doc\n11-6-6開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttach
+ ment/download/2026103027/PPGB60500_2300_21036_1151030_0001.pdf\n11-6-6議
+ 事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610302
+ 7/PPGB60500_2300_21036_1151102_0006.pdf\n1-1故宮_第11-6會期業務報
+ 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103027/0015
+ 2003431120860002.pdf\n1-2故宮_第11-6會期預算報告：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026103027/01120030068280722003.pdf
+ \n2故宮_第11-6會期業務報告暨預算報告_簡報：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026103027/08331610053622000004.pdf
+ \n立委吳思瑤質詢有關故宮文物盤點預算與社發計畫：htt
+ ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103027/2350101100220
+ 0860002.pdf\n立委郭昱晴質詢有關故宮研究大樓屋瓦滑落之
+ 具體修復期程與目標：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026103027/03508260006001121003.pdf\n立委伍麗華書面質詢
+ 有關故宮原住民族相關業務：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026103027/00810041006231200004.pdf\n立委柯志恩書
+ 面質詢有關故宮北部院區正館整擴建等：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026103027/113060210000210005.pdf\n立委
+ 傅崐萁書面質詢有關故宮北院整擴建及防漏等：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026103027/21301161201030020006.
+ pdf\n立委葛如鈞書面質詢有關故宮文物盤點導入AI等：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103027/10011203150208
+ 060007.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院
+ 官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103035-2026-11-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261102T090000
 DTEND;TZID=Asia/Taipei:20261102T180000
 SUMMARY:考察北部地區
@@ -1730,7 +1782,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/11/02 09:00-18:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102815-2026-11-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261102T140000
 DTEND;TZID=Asia/Taipei:20261102T173000
 SUMMARY:經濟委員會
@@ -1743,7 +1795,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/02 14:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102811-2026-11-03@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261103T090000
 DTEND;TZID=Asia/Taipei:20261103T180000
 SUMMARY:院會 第5次會議
@@ -1797,7 +1849,7 @@ DESCRIPTION:時間：115/11/03 09:00-18:00\n\n會議事由：\n一、本院
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102920-2026-11-03@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261103T120000
 DTEND;TZID=Asia/Taipei:20261103T140000
 SUMMARY:程序委員會第4次會議
@@ -1810,7 +1862,7 @@ DESCRIPTION:召集人：葛如鈞委員\n時間：115/11/03 12:00-14:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102206-2026-11-04@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:內政委員會第4次全體委員會議
@@ -1830,18 +1882,21 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/04 09:00-17:30\n\n
  五)中午12時截止收件。】\n【11月4日、5日兩天一次會】\n
  \n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102206/details?meetin
  gDate=115/11/04\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet
- =00296595611034425523\n海洋委員會主管115年度預算解凍報告：
- https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102206/0125213304
- 6012010002.pdf\n20261030-海洋委員會11-6業務報告：https://ppg.ly.
- gov.tw/ppg/SittingAttachment/download/2026102206/15161502110200303003.pdf\
- n海洋委員會主管116年度單位預算案暨附屬單位預算案報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102206/0001
- 0122016035164004.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
- 以立法院官方公告為準。
+ =00296595611034425523\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCom
+ mitteesInfo/download/communique1/final/pdf/115/86/LCIDC01_1158604_00001.pd
+ f\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\
+ \115\\86\\LCIDC01_1158604_00002.doc\n海洋委員會主管115年度預算
+ 解凍報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 2206/01252133046012010002.pdf\n20261030-海洋委員會11-6業務報告：
+ https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102206/1516150211
+ 0200303003.pdf\n海洋委員會主管116年度單位預算案暨附屬單
+ 位預算案報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026102206/00010122016035164004.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102812-2026-11-04@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:司法及法制委員會第5次全體委員會議
@@ -1863,24 +1918,30 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/04 09:00-17:30\n\n
  止收件】\n【11月4日及5日兩天一次會】\n\n詳細頁：https:/
  /ppg.ly.gov.tw/ppg/sittings/2026102812/details?meetingDate=115/11/04\n會
  議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0082875646761554557
- 2\n11-6-5開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sittin
- gAttachment/download/2026102812/PPGB60500_4300_21074_1151102_0001.pdf\n116
- 年退撫基金及公教儲金口頭報告：https://ppg.ly.gov.tw/ppg/Sit
- tingAttachment/download/2026102812/1011036000121223002.pdf\n考試院業
- 務概況、立法計畫、115年度預算凍結案及116年度預算案
- 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102812/1
- 1006023206610612003.pdf\n1151104銓敘部暨基金管理局業務+115解
- 凍+116預算報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download
- /2026102812/03000192061211210004.pdf\n立法院第11屆第6會期考選部
- 業務概況報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026102812/81264201302641493002.pdf\n保訓會第11屆第6會期業務概
- 況報告(全)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026
- 102812/18301032418634922002.pdf\n\n資料來源：LYAPI（OpenFun），CC-
- BY-4.0；以立法院官方公告為準。
+ 2\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download
+ /communique1/final/pdf/115/87/LCIDC01_1158703_00003.pdf\n公報紀錄DOC
+ ：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\87\\LCIDC01_
+ 1158703_00004.doc\n11-6-5開會通知單及議事日程：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026102812/PPGB60500_4300_21074_11511
+ 02_0001.pdf\n116年退撫基金及公教儲金口頭報告：https://ppg.l
+ y.gov.tw/ppg/SittingAttachment/download/2026102812/1011036000121223002.pdf
+ \n考試院業務概況、立法計畫、115年度預算凍結案及116年
+ 度預算案報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026102812/11006023206610612003.pdf\n1151104銓敘部暨基金管理局業
+ 務+115解凍+116預算報告：https://ppg.ly.gov.tw/ppg/SittingAttachmen
+ t/download/2026102812/03000192061211210004.pdf\n立法院第11屆第6會
+ 期考選部業務概況報告：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026102812/81264201302641493002.pdf\n保訓會第11屆第6會
+ 期業務概況報告(全)：https://ppg.ly.gov.tw/ppg/SittingAttachment/d
+ ownload/2026102812/18301032418634922002.pdf\n考試院函復張雅琳委
+ 員有關申請育嬰及侍親留職停薪人員之分析研究書面質
+ 詢：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102812/1369
+ 0021280005201002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
+ 以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102917-2026-11-04@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
@@ -1893,34 +1954,52 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/11/04 09:00-17:30\n\n
  算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
  日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
  26102917/details?meetingDate=115/11/04\n會議影片：https://ivod.ly.gov
- .tw/Demand/Meetvod?Meet=00001404159775404394\n11-6財七會聯席(115追
- 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
- tingAttachment/download/2026102917/PPGB60500_2100_20977_1151029_0001.pdf\n
- 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
- /SittingAttachment/download/2026102917/02316110540263000002.pdf\n1104財
- 政聯席-115年度追加預算案報告-農業部-完整：https://ppg.ly
- .gov.tw/ppg/SittingAttachment/download/2026102917/00101210620061126002.pdf
- \n11511041105內政部財政委員會與各委員會聯席書面報告：h
- ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/20006420225
- 811100002.pdf\n115年追加預算報告：https://ppg.ly.gov.tw/ppg/Sittin
- gAttachment/download/2026102917/08016902006001221002.pdf\n1151104_人事
- 總處_115年度調整軍公教人員待遇準備報告：https://ppg.ly.g
- ov.tw/ppg/SittingAttachment/download/2026102917/00017253615392504002.pdf\n
- 115年度追加預算書面報告-經濟部：https://ppg.ly.gov.tw/ppg/Si
- ttingAttachment/download/2026102917/00701029610031021002.pdf\n115年度追
- 加預算案-核安會書面報告：https://ppg.ly.gov.tw/ppg/SittingAtta
- chment/download/2026102917/16200100619030062003.pdf\n1151104財政-115年
- 度追加預算書面報告書面報告(衛福部)：https://ppg.ly.gov.tw
- /ppg/SittingAttachment/download/2026102917/03100001186207122002.pdf\n11511
- 04交通部報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
- 026102917/72060011300126231002.pdf\n115年度中央政府總預算追加
- 預算案編列情形報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026102917/72070340162012310003.pdf\n\n資料來源：LYAPI（Ope
- nFun），CC-BY-4.0；以立法院官方公告為準。
+ .tw/Demand/Meetvod?Meet=00001404159775404394\n公報紀錄：https://ppg.l
+ y.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/87/L
+ CIDC01_1158703_00001.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/down
+ load/communique1\\work\\115\\87\\LCIDC01_1158703_00002.doc\n11-6財七會
+ 聯席(115追加)第01次開會通知單及議事日程：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026102917/PPGB60500_2100_20977_11510
+ 29_0001.pdf\n教育部_115年度追加預算案書面報告：https://ppg.
+ ly.gov.tw/ppg/SittingAttachment/download/2026102917/02316110540263000002.p
+ df\n1104財政聯席-115年度追加預算案報告-農業部-完整：htt
+ ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/0010121062006
+ 1126002.pdf\n11511041105內政部財政委員會與各委員會聯席書
+ 面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610291
+ 7/20006420225811100002.pdf\n115年追加預算報告：https://ppg.ly.gov.
+ tw/ppg/SittingAttachment/download/2026102917/08016902006001221002.pdf\n115
+ 1104_人事總處_115年度調整軍公教人員待遇準備報告：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/000172536153925
+ 04002.pdf\n115年度追加預算書面報告-經濟部：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026102917/00701029610031021002.pdf\n1
+ 15年度追加預算案-核安會書面報告：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026102917/16200100619030062003.pdf\n1151104財
+ 政-115年度追加預算書面報告書面報告(衛福部)：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026102917/03100001186207122002.
+ pdf\n1151104交通部報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026102917/72060011300126231002.pdf\n115年度中央政府總預
+ 算追加預算案編列情形報告：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026102917/72070340162012310003.pdf\n立法院財政委
+ 員會第1次聯席會議書面答復(抄件)：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026102917/00218603100011205002.pdf\n財政部1
+ 15年11月10日台財庫字第11503758570號函及其附件：https://ppg.
+ ly.gov.tw/ppg/SittingAttachment/download/2026102917/10100612012067164002.p
+ df\n財政部115年11月10日台財庫字第11503758710號函及其附件
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/6011002
+ 1210607001003.pdf\n財政部115年11月11日台財庫字第11503758630號
+ 函及其附件：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6102917/00036112106100072002.pdf\n1151104-財政等7委員會聯席會議-
+ 徐富癸委員-口頭質詢-內政部：https://ppg.ly.gov.tw/ppg/Sitting
+ Attachment/download/2026102917/12119280010601121002.pdf\n財政部115年11
+ 月18日台財庫字第11503763050號函：https://ppg.ly.gov.tw/ppg/Sitti
+ ngAttachment/download/2026102917/10016072041210702002.pdf\n財政部115年
+ 12月1日台財庫字第11503769560號函：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026102917/12960020230011202002.pdf\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102922-2026-11-04@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:經濟委員會第5次全體委員會議
@@ -1936,16 +2015,19 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/04 09:00-17:30\n\n
  下午5時截止收件。】\n【11月4日及5日二天一次會】\n\n詳
  細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102922/details?meetingDate
  =115/11/04\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0008
- 6022883246365027\n開會通知單11-6-5(二天一次會)：https://ppg.ly.
- gov.tw/ppg/SittingAttachment/download/2026102922/PPGB60500_4200_21066_1151
- 029_0001.pdf\n1104經委會農業部書面報告116年度預算併基金
- 版：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102922/0031
- 0118611020623002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
- 以立法院官方公告為準。
+ 6022883246365027\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitte
+ esInfo/download/communique1/final/pdf/115/87/LCIDC01_1158702_00001.pdf\n
+ 公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\11
+ 5\\87\\LCIDC01_1158702_00002.doc\n開會通知單11-6-5(二天一次會)
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102922/PPGB605
+ 00_4200_21066_1151029_0001.pdf\n1104經委會農業部書面報告116年
+ 度預算併基金版：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
+ ad/2026102922/00310118611020623002.pdf\n\n資料來源：LYAPI（OpenFun
+ ），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103032-2026-11-04@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:★交通委員會第4次全體委員會議
@@ -1985,34 +2067,37 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/04 09:00-17:30\n\n
  各案如經院會復議，則不予處理】\n【11月4日及5日二天
  一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026103032/
  details?meetingDate=115/11/04\n會議影片：https://ivod.ly.gov.tw/Deman
- d/Meetvod?Meet=00961150503891393697\n1151104通傳會-新增通過決議
- 第1項解凍報告(奉核版)：https://ppg.ly.gov.tw/ppg/SittingAttachme
- nt/download/2026103032/18274661210100723002.pdf\n1151104-1交通部業務
- 報告(口頭)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026
- 103032/25219152300128619002.pdf\n1151104-2交通部業務概況報告(書
- 面)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/202
- 61305111253116003.pdf\n1151104-3交通部116年度施政計畫及預算編
- 列口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
- 6103032/03221268211335015004.pdf\n1151104-4交通部氣象署116年預算
- 案口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
- 6103032/52173020546317211005.pdf\n1151104-5交通部觀光署116年預算
- 口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
- 3032/03502112551151462006.pdf\n1151104-6運研所116年度預算口頭報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/5261
- 5171308720214007.pdf\n1151104-7交通部公路局116年度預算口頭報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/5282
- 3154611420021008.pdf\n1151104-8航港局116年度預算口頭報告：http
- s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/10325502123511
- 365009.pdf\n1151104-9港務公司116年度營業預算口頭報告：https
- ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/351063210221550
- 61010.pdf\n1151104-10高速公路局116年度國道基金預算口頭報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/2302
- 6601151582512011.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
- 以立法院官方公告為準。
+ d/Meetvod?Meet=00961150503891393697\n公報紀錄：https://ppg.ly.gov.tw/
+ ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/86/LCIDC01_11
+ 58604_00002.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/comm
+ unique1\\work\\115\\86\\LCIDC01_1158604_00003.doc\n1151104通傳會-新增
+ 通過決議第1項解凍報告(奉核版)：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026103032/18274661210100723002.pdf\n1151104-1交
+ 通部業務報告(口頭)：https://ppg.ly.gov.tw/ppg/SittingAttachment/d
+ ownload/2026103032/25219152300128619002.pdf\n1151104-2交通部業務概
+ 況報告(書面)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026103032/20261305111253116003.pdf\n1151104-3交通部116年度施政計
+ 畫及預算編列口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026103032/03221268211335015004.pdf\n1151104-4交通部氣象
+ 署116年預算案口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026103032/52173020546317211005.pdf\n1151104-5交通部觀光
+ 署116年預算口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026103032/03502112551151462006.pdf\n1151104-6運研所116年度
+ 預算口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026103032/52615171308720214007.pdf\n1151104-7交通部公路局116年度
+ 預算口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026103032/52823154611420021008.pdf\n1151104-8航港局116年度預算口
+ 頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610303
+ 2/10325502123511365009.pdf\n1151104-9港務公司116年度營業預算口
+ 頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610303
+ 2/35106321022155061010.pdf\n1151104-10高速公路局116年度國道基金
+ 預算口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026103032/23026601151582512011.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103033-2026-11-04@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:★教育及文化委員會第7次全體委員會議
@@ -2031,33 +2116,36 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/04 09:00-17:30\n\n
  管預算解凍案13案。\n【僅進行詢答；第二至第六案預算
  提案請於11月25日中午12時前提出】\n\n詳細頁：https://ppg.l
  y.gov.tw/ppg/sittings/2026103033/details?meetingDate=115/11/04\n會議影
- 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00457076315598170893\n11-
- 6-7開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026103033/PPGB60500_2300_21036_1151030_0001.pdf\n11-6-7議事日程：htt
- ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103033/PPGB60500_230
- 0_21036_1151102_0002.pdf\n11-6-7開會通知(新增議程）：https://ppg
- .ly.gov.tw/ppg/SittingAttachment/download/2026103033/PPGB60500_2300_21036_
- 1151102_0003.pdf\n11-6-7議事日程(新增議程)：https://ppg.ly.gov.tw
- /ppg/SittingAttachment/download/2026103033/PPGB60500_2300_21036_1151102_00
- 04.pdf\n文化部預算解凍案：https://ppg.ly.gov.tw/ppg/SittingAttach
- ment/download/2026103033/PPGB60500_2300_21036_1151102_0005.pdf\n文化部
- 業務概況報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026103033/37106520013100320002.pdf\n115年度預算凍結項目動支報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103033/3510
- 051281006042003.pdf\n116 年度文化部監督之行政法人預算編列
- 情形報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
- 3033/00020336442250111004.pdf\n116年度中央政府總預算案文化部
- 及所屬單位預算報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026103033/01000702621401530005.pdf\n116年度文化發展基金
- 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
- 3033/02593100160217025006.pdf\n116年度國立文化機構作業基金書
- 面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610303
- 3/10026047312715005007.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.
- 0；以立法院官方公告為準。
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00457076315598170893\n公
+ 報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/commu
+ nique1/final/pdf/115/85/LCIDC01_1158504_00004.pdf\n公報紀錄DOC：https
+ ://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\85\\LCIDC01_1158504_
+ 00005.doc\n11-6-7開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttach
+ ment/download/2026103033/PPGB60500_2300_21036_1151030_0001.pdf\n11-6-7議
+ 事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610303
+ 3/PPGB60500_2300_21036_1151102_0002.pdf\n11-6-7開會通知(新增議程
+ ）：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103033/PPGB
+ 60500_2300_21036_1151102_0003.pdf\n11-6-7議事日程(新增議程)：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103033/PPGB60500_2300
+ _21036_1151102_0004.pdf\n文化部預算解凍案：https://ppg.ly.gov.tw/
+ ppg/SittingAttachment/download/2026103033/PPGB60500_2300_21036_1151102_000
+ 5.pdf\n文化部業務概況報告：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026103033/37106520013100320002.pdf\n115年度預算凍結
+ 項目動支報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026103033/3510051281006042003.pdf\n116 年度文化部監督之行政法
+ 人預算編列情形報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026103033/00020336442250111004.pdf\n116年度中央政府總預
+ 算案文化部及所屬單位預算報告：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026103033/01000702621401530005.pdf\n116年度文
+ 化發展基金書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026103033/02593100160217025006.pdf\n116年度國立文化機構
+ 作業基金書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026103033/10026047312715005007.pdf\n\n資料來源：LYAPI（OpenFu
+ n），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103039-2026-11-04@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:外交及國防委員會第10次全體委員會議【含秘密會
@@ -2075,18 +2163,21 @@ DESCRIPTION:召集人：王義川委員\n時間：115/11/04 09:00-17:30\n\n
  115年度中央政府總預算決議，國防部主管預算凍結案等16
  3案。【11月4日及5日二天一次會】\n\n詳細頁：https://ppg.ly
  .gov.tw/ppg/sittings/2026103039/details?meetingDate=115/11/04\n會議影
- 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00910499035111671135\n國
- 防部業報：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
- 3039/PPGB60500_4100_20553_1151104_0001.pdf\n116年度公務預算報告：
- https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103039/PPGB60500_
- 4100_20553_1151104_0002.pdf\n116年度附屬單位非營業基金預算報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103039/PPGB
- 60500_4100_20553_1151104_0003.pdf\n\n資料來源：LYAPI（OpenFun），C
- C-BY-4.0；以立法院官方公告為準。
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00910499035111671135\n公
+ 報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/commu
+ nique1/final/pdf/115/87/LCIDC01_1158701_00001.pdf\n公報紀錄DOC：https
+ ://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\87\\LCIDC01_1158701_
+ 00002.doc\n國防部業報：https://ppg.ly.gov.tw/ppg/SittingAttachment/d
+ ownload/2026103039/PPGB60500_4100_20553_1151104_0001.pdf\n116年度公務
+ 預算報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 3039/PPGB60500_4100_20553_1151104_0002.pdf\n116年度附屬單位非營業
+ 基金預算報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026103039/PPGB60500_4100_20553_1151104_0003.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110241-2026-11-04@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:社會福利及衛生環境委員會第5次全體委員會議
@@ -2103,34 +2194,40 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/11/04 09:00-17:30\n\n
  ，或未經各黨團簽署不復議同意書，則不予審查】\n【11
  月4日、11月5日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw
  /ppg/sittings/2026110241/details?meetingDate=115/11/04\n會議影片：htt
- ps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00744400621970878965\n11-6-5開會
- 通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611024
- 1/PPGB60500_4500_20999_1151102_0001.docx\n1151104勞動部業務報告：h
- ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/21023230016
- 008112002.pdf\n01-勞動部主管116年度預算案編列情形書面報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/6052
- 7645021410198002.pdf\n02-116年度勞工保險局作業基金附屬單位
- 預算案：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611024
- 1/2621059743510015003.pdf\n03-116度就業安定基金附屬單位預算
- 案：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/0641
- 0522199105501004.pdf\n04-116年度勞退新舊制基金預算案：https:/
- /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/11502592254960301
- 005.pdf\n05-116年積欠工資墊償基金預算案：https://ppg.ly.gov.t
- w/ppg/SittingAttachment/download/2026110241/05029605145421512006.pdf\n06-1
- 16年度中央政府總預算案勞動部主管收支預算部分：https:
- //ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/6210155240136051
- 9007.pdf\n07-116年度中央政府總預算案附屬單位預算：https:/
- /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/11495156060223107
- 008.pdf\n08-財團法人職業災害預防及重建中心116年度預算
- 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
- 0241/7455210916270101009.pdf\n勞動部115年度預算凍結專案報告
- ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/4051311
- 3160422565002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
- 立法院官方公告為準。
+ ps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00744400621970878965\n公報紀錄
+ ：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/fi
+ nal/pdf/115/86/LCIDC01_1158604_00003.pdf\n公報紀錄DOC：https://ppg.ly
+ .gov.tw/ppg/download/communique1\\work\\115\\86\\LCIDC01_1158604_00004.doc
+ \n11-6-5開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/down
+ load/2026110241/PPGB60500_4500_20999_1151102_0001.docx\n1151104勞動部
+ 業務報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 0241/21023230016008112002.pdf\n01-勞動部主管116年度預算案編列
+ 情形書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026110241/60527645021410198002.pdf\n02-116年度勞工保險局作業基
+ 金附屬單位預算案：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026110241/2621059743510015003.pdf\n03-116度就業安定基金附
+ 屬單位預算案：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026110241/06410522199105501004.pdf\n04-116年度勞退新舊制基金預
+ 算案：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/1
+ 1502592254960301005.pdf\n05-116年積欠工資墊償基金預算案：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110241/05029605145421
+ 512006.pdf\n06-116年度中央政府總預算案勞動部主管收支預
+ 算部分：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611024
+ 1/62101552401360519007.pdf\n07-116年度中央政府總預算案附屬單
+ 位預算：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611024
+ 1/11495156060223107008.pdf\n08-財團法人職業災害預防及重建中
+ 心116年度預算書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026110241/7455210916270101009.pdf\n勞動部115年度預算
+ 凍結專案報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026110241/40513113160422565002.pdf\n勞動部函復邱委員慧洳口頭
+ 質詢(115年11月4日衛環委員會第5次會議)：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026110241/72063921400210050002.pdf\n\n
+ 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102205-2026-11-05@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:內政委員會第4次全體委員會議
@@ -2155,7 +2252,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/05 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102813-2026-11-05@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:司法及法制委員會第5次全體委員會議
@@ -2169,30 +2266,35 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/05 09:00-17:30\n\n
  案如經院會復議，則不予處理】\n【11月4日及5日兩天一
  次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102813/det
  ails?meetingDate=115/11/05\n會議影片：https://ivod.ly.gov.tw/Demand/M
- eetvod?Meet=00911071059955049712\n11-6-5開會通知單及議事日程：h
- ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102813/PPGB60500_4
- 300_21074_1151102_0001.pdf\n1151105外交部_司法會立法院專題報
- 告_「跨境鎮壓對我國民主法制及人民基本權利之侵害與
- ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102813/PPGB605
- 00_4300_21040_1151105_0010.pdf\n1151105-國安局專題報告封面：http
- s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102813/14355210011006
- 002002.pdf\n1151105-國安局專題報告內容：https://ppg.ly.gov.tw/pp
- g/SittingAttachment/download/2026102813/24012111010006160003.pdf\n1151105-
- 法務部書面報告-司委會跨境鎮壓專報：https://ppg.ly.gov.tw/
- ppg/SittingAttachment/download/2026102813/7418610612220134002.pdf\n1151105
- -法務部書面報告-115年度預算凍結事項報告：https://ppg.ly.
- gov.tw/ppg/SittingAttachment/download/2026102813/41091141162203668003.pdf\
- n陸委會-1105書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026102813/41348211024601168004.pdf\n1151105立法院司法及法
- 制委員會專題報告 (內政部)：https://ppg.ly.gov.tw/ppg/SittingAt
- tachment/download/2026102813/02015175720100614002.pdf\n立法院115年11
- 月5日專題報告(跨境鎮壓)-司法院：https://ppg.ly.gov.tw/ppg/Si
- ttingAttachment/download/2026102813/0209206601001214002.pdf\n\n資料來
- 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ eetvod?Meet=00911071059955049712\n公報紀錄：https://ppg.ly.gov.tw/ppg
+ /SittingCommitteesInfo/download/communique1/final/pdf/115/87/LCIDC01_11587
+ 03_00004.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communi
+ que1\\work\\115\\87\\LCIDC01_1158703_00005.doc\n11-6-5開會通知單及
+ 議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
+ 2813/PPGB60500_4300_21074_1151102_0001.pdf\n1151105外交部_司法會立
+ 法院專題報告_「跨境鎮壓對我國民主法制及人民基本權
+ 利之侵害與：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6102813/PPGB60500_4300_21040_1151105_0010.pdf\n1151105-國安局專題報
+ 告封面：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610281
+ 3/14355210011006002002.pdf\n1151105-國安局專題報告內容：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102813/240121110100061600
+ 03.pdf\n1151105-法務部書面報告-司委會跨境鎮壓專報：https:
+ //ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102813/7418610612220134
+ 002.pdf\n1151105-法務部書面報告-115年度預算凍結事項報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102813/4109114
+ 1162203668003.pdf\n陸委會-1105書面報告：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026102813/41348211024601168004.pdf\n1151105立
+ 法院司法及法制委員會專題報告 (內政部)：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026102813/02015175720100614002.pdf\n
+ 立法院115年11月5日專題報告(跨境鎮壓)-司法院：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026102813/0209206601001214002.p
+ df\n陸委會-書面質詢回復：https://ppg.ly.gov.tw/ppg/SittingAttach
+ ment/download/2026102813/01701220920190061002.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102918-2026-11-05@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
@@ -2205,25 +2307,29 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/05 09:00-17:30\n\n
  算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
  日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
  26102918/details?meetingDate=115/11/05\n會議影片：https://ivod.ly.gov
- .tw/Demand/Meetvod?Meet=00564856889143193879\n11-6財七會聯席(115追
- 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
- tingAttachment/download/2026102918/PPGB60500_2100_20977_1151029_0001.pdf\n
- 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
- /SittingAttachment/download/2026102918/6013209016210020002.pdf\n1151104財
- 政-115年度追加預算書面報告書面報告(衛福部)：https://ppg
- .ly.gov.tw/ppg/SittingAttachment/download/2026102918/20201110100360522002.
- pdf\n115年度中央政府總預算追加預算案口頭報告-原民會
- ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0696412
- 011120030002.pdf\n海洋委員會主管115年度追加預算案書面報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0320
- 6101004295106002.pdf\n1151104財委會115年度中央政府總預算追加
- 預算案財源籌措情形報告：https://ppg.ly.gov.tw/ppg/SittingAttac
- hment/download/2026102918/80005006101211326002.pdf\n\n資料來源：LYAPI
- （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ .tw/Demand/Meetvod?Meet=00564856889143193879\n公報紀錄：https://ppg.l
+ y.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/87/L
+ CIDC01_1158703_00002.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/down
+ load/communique1\\work\\115\\87\\LCIDC01_1158703_00003.doc\n11-6財七會
+ 聯席(115追加)第01次開會通知單及議事日程：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026102918/PPGB60500_2100_20977_11510
+ 29_0001.pdf\n教育部_115年度追加預算案書面報告：https://ppg.
+ ly.gov.tw/ppg/SittingAttachment/download/2026102918/6013209016210020002.pd
+ f\n1151104財政-115年度追加預算書面報告書面報告(衛福部)
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/2020111
+ 0100360522002.pdf\n115年度中央政府總預算追加預算案口頭報
+ 告-原民會：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261
+ 02918/0696412011120030002.pdf\n海洋委員會主管115年度追加預算
+ 案書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6102918/03206101004295106002.pdf\n1151104財委會115年度中央政府總
+ 預算追加預算案財源籌措情形報告：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026102918/80005006101211326002.pdf\n\n資料
+ 來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準
+ 。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102923-2026-11-05@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:經濟委員會第5次全體委員會議
@@ -2239,14 +2345,17 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/05 09:00-17:30\n\n
  下午5時截止收件。】\n【11月4日及5日二天一次會】\n\n詳
  細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102923/details?meetingDate
  =115/11/05\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0070
- 2703810000795527\n開會通知單11-6-5(二天一次會)：https://ppg.ly.
- gov.tw/ppg/SittingAttachment/download/2026102923/PPGB60500_4200_21066_1151
- 029_0001.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法
- 院官方公告為準。
+ 2703810000795527\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitte
+ esInfo/download/communique1/final/pdf/115/87/LCIDC01_1158702_00002.pdf\n
+ 公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\11
+ 5\\87\\LCIDC01_1158702_00003.doc\n開會通知單11-6-5(二天一次會)
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102923/PPGB605
+ 00_4200_21066_1151029_0001.pdf\n\n資料來源：LYAPI（OpenFun），CC-B
+ Y-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103028-2026-11-05@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:教育及文化委員會第8次全體委員會議
@@ -2263,27 +2372,75 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/05 09:00-17:30\n\n
  空中心預算案。\n【僅進行詢答；預算提案請於11月26日
  中午12時前提出】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/
  2026103028/details?meetingDate=115/11/05\n會議影片：https://ivod.ly.g
- ov.tw/Demand/Meetvod?Meet=00460323833736038134\n11-6-8開會通知單：ht
- tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/PPGB60500_23
- 00_21036_1151030_0001.pdf\n11-6-8議事日程：https://ppg.ly.gov.tw/ppg/
- SittingAttachment/download/2026103028/PPGB60500_2300_21036_1151030_0002.pd
- f\n11-6國科會業務報告(書面)：https://ppg.ly.gov.tw/ppg/SittingAt
- tachment/download/2026103028/62120910001016040002.pdf\n116年度國科會
- 主管預算書面報告(含附錄)：https://ppg.ly.gov.tw/ppg/SittingAtt
- achment/download/2026103028/01604141004021062003.pdf\n116年度科發基
- 金書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
- 6103028/14006200222067181004.pdf\n116年度園區作業基金預算案書
- 面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610302
- 8/0130248510621006005.pdf\n116年度災防科技中心預算報告：https
- ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/042021106310321
- 06006.pdf\n116年度太空中心預算編列情形報告：https://ppg.ly.
- gov.tw/ppg/SittingAttachment/download/2026103028/13030066612002614007.pdf\
- n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
- 告為準。
+ ov.tw/Demand/Meetvod?Meet=00460323833736038134\n公報紀錄：https://ppg
+ .ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/87
+ /LCIDC01_1158701_00002.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/do
+ wnload/communique1\\work\\115\\87\\LCIDC01_1158701_00003.doc\n11-6-8開會
+ 通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610302
+ 8/PPGB60500_2300_21036_1151030_0001.pdf\n11-6-8議事日程：https://ppg.
+ ly.gov.tw/ppg/SittingAttachment/download/2026103028/PPGB60500_2300_21036_1
+ 151030_0002.pdf\n11-6國科會業務報告(書面)：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026103028/62120910001016040002.pdf\n116
+ 年度國科會主管預算書面報告(含附錄)：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026103028/01604141004021062003.pdf\n116
+ 年度科發基金書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026103028/14006200222067181004.pdf\n116年度園區作業基
+ 金預算案書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026103028/0130248510621006005.pdf\n116年度災防科技中心預
+ 算報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610302
+ 8/04202110631032106006.pdf\n116年度太空中心預算編列情形報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/1303006
+ 6612002614007.pdf\n3、郭昱晴委員口頭質詢_116年海洋科技與
+ 產業發展具體規劃：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026103028/25015312010201610002.pdf\n4、郭昱晴委員口頭質詢
+ _產學合作規劃作法：https://ppg.ly.gov.tw/ppg/SittingAttachment/do
+ wnload/2026103028/11030121001206622003.pdf\n5、羅智強委員口頭質
+ 詢_產學研鏈結價值躍升計畫執行情形與檢討報告：https:/
+ /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/01071046320210612
+ 004.pdf\n6、吳沛憶委員口頭質詢_與經濟部合作盤點太空產
+ 業人才需求：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6103028/21012230812610300005.pdf\n7、柯志恩委員口頭質詢_高科
+ 實中校舍工程具體規劃與時程：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026103028/02080921600013121006.pdf\n8、柯志恩委
+ 員口頭質詢_國研院科政中心辦公室裝修決策過程：https:/
+ /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/32832601020200110
+ 07.pdf\n9、楊瓊瓔委員口頭質詢_如何協助傳產與中小企業
+ 面臨AI衝擊與國際競爭：https://ppg.ly.gov.tw/ppg/SittingAttachmen
+ t/download/2026103028/31226000012201122008.pdf\n11、傅崐萁委員書面
+ 質詢_補正新增3項跨年期計畫資料：https://ppg.ly.gov.tw/ppg/S
+ ittingAttachment/download/2026103028/22000022026915131009.pdf\n12、傅崐
+ 萁委員書面質詢_調整園區債務結構及財務避險之永續規
+ 劃方案：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610302
+ 8/30015139026122020010.pdf\n13、傅崐萁委員書面質詢_新購水下
+ 無人載具防延宕機制與海損風控具體作法：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026103028/00113124053062220011.pdf\n1
+ 4、傅崐萁委員書面質詢_高階科研人才延攬留任改善方案
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/1101662
+ 0000231022012.pdf\n15、傅崐萁委員書面質詢_檢討並研議產學
+ 媒合與技轉機制：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
+ ad/2026103028/03001126962122060013.pdf\n10、傅崐萁委員書面質詢_
+ 預算精準配置與提升國家AI治理量能之因應對策：https://p
+ pg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/9030612210201028101
+ 4.pdf\n16、徐欣瑩委員書面質詢_竹科園區最近5年交通調查
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/1073602
+ 012000312015.pdf\n17、徐欣瑩委員書面質詢_寶山二期擴建水
+ 資源、汙水、土石方具體方案：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026103028/10002001233166721016.pdf\n20、徐欣瑩
+ 委員書面質詢_落實以人為本改善竹科交通、居住：https:/
+ /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/21032107163030200
+ 017.pdf\n22、葛如鈞委員書面質詢_補助國際人才之留臺率
+ 及從事國家關鍵科技情形：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026103028/48232150160321000018.pdf\n23、葛如鈞委員
+ 書面質詢_科技發展布局、特定計畫管考機制：https://ppg.l
+ y.gov.tw/ppg/SittingAttachment/download/2026103028/00630362031020121019.pd
+ f\n21、葛如鈞委員書面質詢_歲出預算增加可創造之量化
+ 成果：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103028/3
+ 2027101230012620020.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0
+ ；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103031-2026-11-05@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:★交通委員會第4次全體委員會議
@@ -2352,7 +2509,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/05 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103038-2026-11-05@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:外交及國防委員會第10次全體委員會議【含秘密會
@@ -2380,7 +2537,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/11/05 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103040-2026-11-05@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:社會福利及衛生環境委員會第5次全體委員會議
@@ -2404,7 +2561,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/11/05 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110243-2026-11-05@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261105T140000
 DTEND;TZID=Asia/Taipei:20261105T150000
 SUMMARY:朝野黨團協商：一、（一）本院台灣民眾黨黨團擬
@@ -2428,7 +2585,7 @@ DESCRIPTION:召集人：洪毓祥委員\n時間：115/11/05 14:00-15:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110447-2026-11-06@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261106T090000
 DTEND;TZID=Asia/Taipei:20261106T180000
 SUMMARY:院會 第6次會議
@@ -2481,7 +2638,7 @@ DESCRIPTION:時間：115/11/06 09:00-18:00\n\n會議事由：\n一、本院
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110345-2026-11-06@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261106T123000
 DTEND;TZID=Asia/Taipei:20261106T133000
 SUMMARY:朝野黨團協商：(一)本院台灣民眾黨黨團擬具「產
@@ -2500,7 +2657,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/06 12:30-13:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110448-2026-11-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261109T090000
 DTEND;TZID=Asia/Taipei:20261109T173000
 SUMMARY:考察
@@ -2516,7 +2673,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110555-2026-11-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261109T090000
 DTEND;TZID=Asia/Taipei:20261109T173000
 SUMMARY:考察高雄地方建設
@@ -2530,7 +2687,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110556-2026-11-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261109T090000
 DTEND;TZID=Asia/Taipei:20261109T173000
 SUMMARY:★交通委員會第5次全體委員會議
@@ -2553,7 +2710,24 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/11/09 09:00-17:30\n\n
  及資通安全署預算提案截止收件時間：12月4日(五)中午12
  時】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026110556/detail
  s?meetingDate=115/11/09\n會議影片：https://ivod.ly.gov.tw/Demand/Meet
- vod?Meet=00628187842299961235\n11-6立法院業務概況報告_通傳會
+ vod?Meet=00628187842299961235\n公報紀錄：https://ppg.ly.gov.tw/ppg/Si
+ ttingCommitteesInfo/download/communique1/final/pdf/115/88/LCIDC01_1158801_
+ 00002.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique
+ 1\\work\\115\\88\\LCIDC01_1158801_00003.doc\n待委員會議組成後審
+ 議案件清冊V4：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026110556/PPGB60500_2400_99999_1151116_0007.pdf\n游顥委員口頭或書
+ 面質詢附件v2：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026110556/64130720221126141002.pdf\nNCC-許委員智傑口頭質詢回復
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110556/8220000
+ 1655210314002.pdf\n口頭質詢答覆資料-通傳會_許委員智傑：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110556/002206520013
+ 51130003.pdf\n通傳會回復傅委員崐萁1151109書面質詢_函：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110556/00101203620522
+ 610002.pdf\n通傳會回復傅委員崐萁1151109書面質詢_答覆資料
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110556/0206000
+ 1861522310003.pdf\n通傳會11551051310函復蔡委員春綢書面質詢
+ 答覆資料：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 0556/60200111045210420002.pdf\n11-6立法院業務概況報告_通傳會
  ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110556/5010212
  0631521646002.pdf\n1151106_數發部主管115年度單位預算案解凍
  報告(12案)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261
@@ -2566,7 +2740,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/11/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110558-2026-11-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261109T090000
 DTEND;TZID=Asia/Taipei:20261109T173000
 SUMMARY:外交及國防委員會第11次全體委員會議【含秘密會
@@ -2583,19 +2757,23 @@ DESCRIPTION:召集人：徐巧芯委員\n時間：115/11/09 09:00-17:30\n\n
  府總預算決議，僑務委員會主管預算凍結案等10案。\n\n
  詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026110558/details?meetingD
  ate=115/11/09\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
- 0538150522370522012\n11-6僑務業務報告：https://ppg.ly.gov.tw/ppg/Si
- ttingAttachment/download/2026110558/10026011156080112002.pdf\n僑務委員
- 會116年基金口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026110558/52201211610600036003.pdf\n僑務委員會116年度預
- 算案口頭報告-公開：https://ppg.ly.gov.tw/ppg/SittingAttachment/do
- wnload/2026110558/11100412600605625004.pdf\n115年度僑務委員會主管
- 預算凍結案報告_第1-10案：https://ppg.ly.gov.tw/ppg/SittingAttach
- ment/download/2026110558/05006106210711235005.pdf\n\n資料來源：LYAPI
- （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ 0538150522370522012\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommi
+ tteesInfo/download/communique1/final/pdf/115/88/LCIDC01_1158801_00001.pdf\
+ n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\1
+ 15\\88\\LCIDC01_1158801_00002.doc\n11-6僑務業務報告：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026110558/10026011156080112002.pdf
+ \n僑務委員會116年基金口頭報告：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026110558/52201211610600036003.pdf\n僑務委員
+ 會116年度預算案口頭報告-公開：https://ppg.ly.gov.tw/ppg/Sitti
+ ngAttachment/download/2026110558/11100412600605625004.pdf\n115年度僑務
+ 委員會主管預算凍結案報告_第1-10案：https://ppg.ly.gov.tw/pp
+ g/SittingAttachment/download/2026110558/05006106210711235005.pdf\n\n資料
+ 來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準
+ 。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110564-2026-11-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261109T090000
 DTEND;TZID=Asia/Taipei:20261109T173000
 SUMMARY:教育及文化委員會
@@ -2608,7 +2786,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/11/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110568-2026-11-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261109T090000
 DTEND;TZID=Asia/Taipei:20261109T173000
 SUMMARY:考察宜蘭地區經濟建設概況
@@ -2623,7 +2801,7 @@ DESCRIPTION:召集人：鄭正鈐委員\n時間：115/11/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110685-2026-11-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261109T090000
 DTEND;TZID=Asia/Taipei:20261109T180000
 SUMMARY:社會福利及衛生環境委員會考察
@@ -2640,7 +2818,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/11/09 09:00-18:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110686-2026-11-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261109T090000
 DTEND;TZID=Asia/Taipei:20261109T113000
 SUMMARY:朝野黨團協商：一、本院教育及文化委員會報告併
@@ -2694,7 +2872,7 @@ DESCRIPTION:召集人：羅廷瑋委員\n時間：115/11/09 09:00-11:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110449-2026-11-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261109T133000
 DTEND;TZID=Asia/Taipei:20261109T173000
 SUMMARY:考察活動
@@ -2710,7 +2888,7 @@ DESCRIPTION:召集人：張雅琳委員\n時間：115/11/09 13:30-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110447-2026-11-10@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261110T090000
 DTEND;TZID=Asia/Taipei:20261110T180000
 SUMMARY:院會 第6次會議
@@ -2763,7 +2941,7 @@ DESCRIPTION:時間：115/11/10 09:00-18:00\n\n會議事由：\n一、本院
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110554-2026-11-10@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261110T120000
 DTEND;TZID=Asia/Taipei:20261110T140000
 SUMMARY:程序委員會第5次會議
@@ -2776,7 +2954,7 @@ DESCRIPTION:召集人：沈發惠委員\n時間：115/11/10 12:00-14:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110991-2026-11-10@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261110T140000
 DTEND;TZID=Asia/Taipei:20261110T150000
 SUMMARY:朝野黨團協商：一、本院台灣民眾黨黨團擬具「空
@@ -2798,7 +2976,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/10 14:00-15:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110450-2026-11-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:司法及法制委員會第6次全體委員會議
@@ -2811,14 +2989,17 @@ DESCRIPTION:召集人：張雅琳委員\n時間：115/11/11 09:00-17:30\n\n
  金」收支部分。\n【11月11日及12日兩天一次會】\n\n詳細
  頁：https://ppg.ly.gov.tw/ppg/sittings/2026110450/details?meetingDate=11
  5/11/11\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0052190
- 4985749301549\n11-6-6開會通知單及議事日程：https://ppg.ly.gov.t
- w/ppg/SittingAttachment/download/2026110450/PPGB60500_4300_21074_1151106_0
- 001.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
- 方公告為準。
+ 4985749301549\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesI
+ nfo/download/communique1/final/pdf/115/89/LCIDC01_1158903_00001.pdf\n公
+ 報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\
+ 89\\LCIDC01_1158903_00002.doc\n11-6-6開會通知單及議事日程：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110450/PPGB60500_4300
+ _21074_1151106_0001.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0
+ ；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110553-2026-11-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:社會福利及衛生環境委員會第6次全體委員會議
@@ -2843,31 +3024,34 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/11/11 09:00-17:30\n\n
  草案」案。【逐條討論，不詢答】【11月11日及12日，二
  天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261105
  53/details?meetingDate=115/11/11\n會議影片：https://ivod.ly.gov.tw/De
- mand/Meetvod?Meet=00437377873974704901\n開會通知單.docx：https://ppg
- .ly.gov.tw/ppg/SittingAttachment/download/2026110553/PPGB60500_4500_21081_
- 1151105_0001.docx\n議事日程.docx：https://ppg.ly.gov.tw/ppg/SittingAt
- tachment/download/2026110553/PPGB60500_4500_21081_1151105_0002.docx\n司
- 法院書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026110553/00925111102516006002.pdf\n1151111-12衛環委員會-內政部
- 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
- 0553/10015120021960191003.pdf\n失智症基本法數發部書面報告2026
- 1110-2：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110553/0
- 6051211270610009002.pdf\n1151111衛環11-6-6(國科會書面報告)：http
- s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110553/10013010027616
- 821002.pdf\n1151111勞動部書面報告：https://ppg.ly.gov.tw/ppg/Sitti
- ngAttachment/download/2026110553/07210440116210601003.pdf\n衛環-失智
- 症基本法_書面報告(衛福部)：https://ppg.ly.gov.tw/ppg/SittingAt
- tachment/download/2026110553/12080216101182060002.pdf\n1151111審查委員
- 擬具「失智症基本法草案」等15案 勞動部書面報告：https
- ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110553/210207110210803
- 6003.pdf\n1151111失智症基本法草案-書面報告-定：https://ppg.l
- y.gov.tw/ppg/SittingAttachment/download/2026110553/12160100082402134004.pd
- f\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
- 告為準。
+ mand/Meetvod?Meet=00437377873974704901\n公報紀錄：https://ppg.ly.gov.
+ tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/89/LCIDC01
+ _1158903_00003.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/c
+ ommunique1\\work\\115\\89\\LCIDC01_1158903_00004.doc\n開會通知單.docx
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110553/PPGB605
+ 00_4500_21081_1151105_0001.docx\n議事日程.docx：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026110553/PPGB60500_4500_21081_1151105_00
+ 02.docx\n司法院書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026110553/00925111102516006002.pdf\n1151111-12衛環委員會
+ -內政部書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/downl
+ oad/2026110553/10015120021960191003.pdf\n失智症基本法數發部書面
+ 報告20261110-2：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20
+ 26110553/06051211270610009002.pdf\n1151111衛環11-6-6(國科會書面報
+ 告)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110553/100
+ 13010027616821002.pdf\n1151111勞動部書面報告：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026110553/07210440116210601003.pdf\n衛
+ 環-失智症基本法_書面報告(衛福部)：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026110553/12080216101182060002.pdf\n1151111
+ 審查委員擬具「失智症基本法草案」等15案 勞動部書面
+ 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110553/2
+ 102071102108036003.pdf\n1151111失智症基本法草案-書面報告-定
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110553/1216010
+ 0082402134004.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110562-2026-11-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:教育及文化委員會第9次全體委員會議
@@ -2912,20 +3096,23 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/11/11 09:00-17:30\n\n
  (二十三)委員翁曉玲等16人擬具「偏遠地區學校教育發展
  條例第七條條文修正\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sitti
  ngs/2026110562/details?meetingDate=115/11/11\n會議影片：https://ivod.
- ly.gov.tw/Demand/Meetvod?Meet=00594286809867973281\n11-6-9開會通知單
- ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110562/PPGB605
- 00_2300_21036_1151106_0001.pdf\n11-6-9議事日程：https://ppg.ly.gov.tw
- /ppg/SittingAttachment/download/2026110562/PPGB60500_2300_21036_1151106_00
- 02.pdf\n附件_偏遠地區學校教育發展條例關係文書：https://
- ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110562/PPGB60500_2300_210
- 36_1151106_0003.pdf\n1151111逐條審查_偏遠條例法立委提案條文
- 對照表：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611056
- 2/02138126010102016002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.
- 0；以立法院官方公告為準。
+ ly.gov.tw/Demand/Meetvod?Meet=00594286809867973281\n公報紀錄：https:/
+ /ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/11
+ 5/89/LCIDC01_1158901_00005.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/pp
+ g/download/communique1\\work\\115\\89\\LCIDC01_1158901_00006.doc\n11-6-9
+ 開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6110562/PPGB60500_2300_21036_1151106_0001.pdf\n11-6-9議事日程：https:
+ //ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110562/PPGB60500_2300_2
+ 1036_1151106_0002.pdf\n附件_偏遠地區學校教育發展條例關係
+ 文書：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110562/P
+ PGB60500_2300_21036_1151106_0003.pdf\n1151111逐條審查_偏遠條例法
+ 立委提案條文對照表：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026110562/02138126010102016002.pdf\n\n資料來源：LYAPI（Ope
+ nFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110569-2026-11-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:經濟委員會第6次全體委員會議
@@ -2957,7 +3144,7 @@ DESCRIPTION:召集人：鄭正鈐委員\n時間：115/11/11 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110671-2026-11-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:財政委員會第5次全體委員會議
@@ -2991,13 +3178,21 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/11/11 09:00-17:30\n\n
  日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110671/P
  PGB60500_2100_20977_1151111_0003.pdf\n116年度關務署及所屬國有財
  產署及所屬歲出預算等預算編列報告：https://ppg.ly.gov.tw/p
- pg/SittingAttachment/download/2026110671/71122170618610000002.pdf\n\n資
- 料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為
- 準。
+ pg/SittingAttachment/download/2026110671/71122170618610000002.pdf\n財政
+ 部115年11月19日台財庫字第11503764840號函及其附件：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110671/020014161322001240
+ 02.pdf\n財政部115年11月18日台財庫字第11503763740號函及其附
+ 件：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110671/1024
+ 2551320621000003.pdf\n財政部115年11月17日台財庫字第11503762960
+ 號函：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110671/2
+ 0010201911205446002.pdf\n財政部115年11月20日台財庫字第115037655
+ 30號函及其附件：https://ppg.ly.gov.tw/ppg/SittingAttachment/downloa
+ d/2026110671/00646176021202011002.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110675-2026-11-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:外交及國防委員會第12次全體委員會議
@@ -3010,25 +3205,28 @@ DESCRIPTION:召集人：徐巧芯委員\n時間：115/11/11 09:00-17:30\n\n
  員馬文君等22人分別擬具「陸海空軍軍官士官服役條例第
  三十九條條文修正草案」案。\n\n詳細頁：https://ppg.ly.gov.
  tw/ppg/sittings/2026110675/details?meetingDate=115/11/11\n會議影片：h
- ttps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00786929354338147927\n1151111人
- 事總處書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
- ad/2026110675/12021107292100680002.pdf\n1151111銓敘部列席書面資料
- _服役條例第39條修正草案：https://ppg.ly.gov.tw/ppg/SittingAttac
- hment/download/2026110675/26100190105006112002.pdf\n1151111列席立法院
- 外交及國防委員會-輔導會書面報告：https://ppg.ly.gov.tw/ppg
- /SittingAttachment/download/2026110675/22001180717310600002.pdf\n國防部
- 書面報告-服役條例第39條(修)：https://ppg.ly.gov.tw/ppg/Sitting
- Attachment/download/2026110675/81113020010002516002.pdf\n1151111軍官士
- 官服役條例第三十九條條文修正草案財政部書面報告：ht
- tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110675/415695211510
- 10425002.pdf\n陸海空軍軍官士官服役條例第三十九條條文修
- 正草案書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
- ad/2026110675/10100112767026110002.pdf\n\n資料來源：LYAPI（OpenFun
- ），CC-BY-4.0；以立法院官方公告為準。
+ ttps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00786929354338147927\n公報紀
+ 錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1
+ /final/pdf/115/89/LCIDC01_1158901_00001.pdf\n公報紀錄DOC：https://ppg
+ .ly.gov.tw/ppg/download/communique1\\work\\115\\89\\LCIDC01_1158901_00002.
+ doc\n1151111人事總處書面報告：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026110675/12021107292100680002.pdf\n1151111銓敘部列
+ 席書面資料_服役條例第39條修正草案：https://ppg.ly.gov.tw/p
+ pg/SittingAttachment/download/2026110675/26100190105006112002.pdf\n1151111
+ 列席立法院外交及國防委員會-輔導會書面報告：https://pp
+ g.ly.gov.tw/ppg/SittingAttachment/download/2026110675/22001180717310600002
+ .pdf\n國防部書面報告-服役條例第39條(修)：https://ppg.ly.gov
+ .tw/ppg/SittingAttachment/download/2026110675/81113020010002516002.pdf\n11
+ 51111軍官士官服役條例第三十九條條文修正草案財政部書
+ 面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611067
+ 5/41569521151010425002.pdf\n陸海空軍軍官士官服役條例第三十
+ 九條條文修正草案書面報告：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026110675/10100112767026110002.pdf\n\n資料來源：LY
+ API（OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110678-2026-11-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:內政委員會第5次全體委員會議
@@ -3052,14 +3250,19 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/11/11 09:00-17:30\n\n
  時前截止收件。】【11月11日及12日二天一次會】\n\n詳細
  頁：https://ppg.ly.gov.tw/ppg/sittings/2026110678/details?meetingDate=11
  5/11/11\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0087576
- 3624900890569\n1151111-內政部主管116年度預算案報告(警政署
- 等5機關)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110
- 678/22070001116022011002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-
- 4.0；以立法院官方公告為準。
+ 3624900890569\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesI
+ nfo/download/communique1/final/pdf/115/89/LCIDC01_1158901_00003.pdf\n公
+ 報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\
+ 89\\LCIDC01_1158901_00004.doc\n1151111-內政部主管116年度預算案
+ 報告(警政署等5機關)：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026110678/22070001116022011002.pdf\n1151111-內政-11-6-5王鴻
+ 薇委員-口頭質詢-內政部：https://ppg.ly.gov.tw/ppg/SittingAttach
+ ment/download/2026110678/64001425010031212002.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110682-2026-11-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:交通委員會第6次全體委員會議
@@ -3098,7 +3301,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/11/11 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110996-2026-11-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261111T123000
 DTEND;TZID=Asia/Taipei:20261111T133000
 SUMMARY:朝野黨團協商：一、本院社會福利及衛生環境委員
@@ -3152,7 +3355,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/11/11 12:30-13:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110995-2026-11-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261111T140000
 DTEND;TZID=Asia/Taipei:20261111T160000
 SUMMARY:朝野黨團協商：一、本院社會福利及衛生環境委員
@@ -3176,7 +3379,7 @@ DESCRIPTION:召集人：林月琴委員\n時間：115/11/11 14:00-16:00接
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110451-2026-11-12@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:司法及法制委員會第6次全體委員會議
@@ -3199,15 +3402,19 @@ DESCRIPTION:召集人：張雅琳委員\n時間：115/11/12 09:00-17:30\n\n
  條文修正草案」案。\n【11月11日及12日兩天一次會】\n\n
  詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026110451/details?meetingD
  ate=115/11/12\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
- 0592642579286393596\n11-6-6開會通知單及議事日程：https://ppg.ly
- .gov.tw/ppg/SittingAttachment/download/2026110451/PPGB60500_4300_21074_115
- 1106_0001.pdf\n1151112_考選部書面報告：https://ppg.ly.gov.tw/ppg/S
- ittingAttachment/download/2026110451/10162152027101012002.pdf\n\n資料來
- 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ 0592642579286393596\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommi
+ tteesInfo/download/communique1/final/pdf/115/89/LCIDC01_1158903_00002.pdf\
+ n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\1
+ 15\\89\\LCIDC01_1158903_00003.doc\n11-6-6開會通知單及議事日程：
+ https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110451/PPGB60500_
+ 4300_21074_1151106_0001.pdf\n1151112_考選部書面報告：https://ppg.l
+ y.gov.tw/ppg/SittingAttachment/download/2026110451/10162152027101012002.pd
+ f\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
+ 告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110552-2026-11-12@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:考察
@@ -3223,7 +3430,7 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/11/12 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110560-2026-11-12@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:社會福利及衛生環境委員會第6次全體委員會議
@@ -3248,16 +3455,19 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/11/12 09:00-17:30\n\n
  草案」案。【逐條討論，不詢答】【11月11日及12日，二
  天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261105
  60/details?meetingDate=115/11/12\n會議影片：https://ivod.ly.gov.tw/De
- mand/Meetvod?Meet=00086292439424116365\n開會通知單.docx：https://ppg
- .ly.gov.tw/ppg/SittingAttachment/download/2026110560/PPGB60500_4500_21081_
- 1151105_0001.docx\n議事日程.docx：https://ppg.ly.gov.tw/ppg/SittingAt
- tachment/download/2026110560/PPGB60500_4500_21081_1151105_0002.docx\n\n資
- 料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為
- 準。
+ mand/Meetvod?Meet=00086292439424116365\n公報紀錄：https://ppg.ly.gov.
+ tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/89/LCIDC01
+ _1158903_00004.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/c
+ ommunique1\\work\\115\\89\\LCIDC01_1158903_00005.doc\n開會通知單.docx
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110560/PPGB605
+ 00_4500_21081_1151105_0001.docx\n議事日程.docx：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026110560/PPGB60500_4500_21081_1151105_00
+ 02.docx\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110563-2026-11-12@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:教育及文化委員會第9次全體委員會議
@@ -3278,24 +3488,28 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/11/12 09:00-17:30\n\n
  ，則不予審查】\n【11月11日及11月12日二天一次會】\n\n詳
  細頁：https://ppg.ly.gov.tw/ppg/sittings/2026110563/details?meetingDate
  =115/11/12\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0023
- 3180915087451115\n11-6-9開會通知單：https://ppg.ly.gov.tw/ppg/Sittin
- gAttachment/download/2026110563/PPGB60500_2300_21036_1151106_0001.pdf\n11-
- 6-9議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
- 6110563/PPGB60500_2300_21036_1151106_0002.pdf\n附件_教育部主管預
- 算解凍案關係文書：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
- nload/2026110563/PPGB60500_2300_21036_1151106_0003.pdf\n口頭報告：htt
- ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110563/0001219101627
- 8016002.pdf\n116年度業務計畫及收支預算案報告：https://ppg.l
- y.gov.tw/ppg/SittingAttachment/download/2026110563/18110001412210016003.pd
- f\n116年度施政計畫及歲入歲出預算案報告：https://ppg.ly.go
- v.tw/ppg/SittingAttachment/download/2026110563/16268021031110011004.pdf\n1
- 15年度教育部主管預算解凍報告：https://ppg.ly.gov.tw/ppg/Sitt
- ingAttachment/download/2026110563/12131020600181148005.pdf\n\n資料來源
- ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ 3180915087451115\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitte
+ esInfo/download/communique1/final/pdf/115/89/LCIDC01_1158902_00001.pdf\n
+ 公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\11
+ 5\\89\\LCIDC01_1158902_00002.doc\n11-6-9開會通知單：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026110563/PPGB60500_2300_21036_11511
+ 06_0001.pdf\n11-6-9議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachm
+ ent/download/2026110563/PPGB60500_2300_21036_1151106_0002.pdf\n附件_教
+ 育部主管預算解凍案關係文書：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026110563/PPGB60500_2300_21036_1151106_0003.pdf\n口
+ 頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611056
+ 3/00012191016278016002.pdf\n116年度業務計畫及收支預算案報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110563/1811000
+ 1412210016003.pdf\n116年度施政計畫及歲入歲出預算案報告：h
+ ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110563/16268021031
+ 110011004.pdf\n115年度教育部主管預算解凍報告：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026110563/12131020600181148005.pdf
+ \n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
+ 告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110570-2026-11-12@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:經濟委員會第6次全體委員會議
@@ -3318,7 +3532,7 @@ DESCRIPTION:召集人：鄭正鈐委員\n時間：115/11/12 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110677-2026-11-12@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:內政委員會第5次全體委員會議
@@ -3355,7 +3569,7 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/11/12 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110681-2026-11-12@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:交通委員會第6次全體委員會議
@@ -3395,7 +3609,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/11/12 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110998-2026-11-12@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:外交及國防委員會第13次全體委員會議
@@ -3405,14 +3619,17 @@ DESCRIPTION:召集人：徐巧芯委員\n時間：115/11/12 09:00-17:30\n\n
  國際組織近況與工作重點」，並備質詢。\n\n詳細頁：http
  s://ppg.ly.gov.tw/ppg/sittings/2026110998/details?meetingDate=115/11/12\n
  會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0003860608159389
- 6285\n1151112_外交部書面報告_我國推動國際組織參與近況
- 與工作重點：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
- 6110998/12811310000611221002.pdf\n\n資料來源：LYAPI（OpenFun），CC
- -BY-4.0；以立法院官方公告為準。
+ 6285\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/downl
+ oad/communique1/final/pdf/115/89/LCIDC01_1158901_00002.pdf\n公報紀錄DO
+ C：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\89\\LCIDC01
+ _1158901_00003.doc\n1151112_外交部書面報告_我國推動國際組織
+ 參與近況與工作重點：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026110998/12811310000611221002.pdf\n\n資料來源：LYAPI（Ope
+ nFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111104-2026-11-13@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261113T090000
 DTEND;TZID=Asia/Taipei:20261113T180000
 SUMMARY:院會 第7次會議
@@ -3433,7 +3650,7 @@ DESCRIPTION:時間：115/11/13 09:00-18:00\n\n會議事由：\n一、討論
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111216-2026-11-13@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261113T090000
 DTEND;TZID=Asia/Taipei:20261113T090000
 SUMMARY:黨團協商：一、研商「國民年金法部分條文修正草
@@ -3455,7 +3672,7 @@ DESCRIPTION:召集人：韓院長國瑜\n時間：115/11/13 09:00\n\n會議
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110566-2026-11-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261116T090000
 DTEND;TZID=Asia/Taipei:20261116T173000
 SUMMARY:內政委員會第6次全體委員會議
@@ -3474,21 +3691,34 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/11/16 09:00-17:30\n\n
  4日(星期五)中午12時前截止收件。】\n\n詳細頁：https://ppg
  .ly.gov.tw/ppg/sittings/2026110566/details?meetingDate=115/11/16\n會議
  影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00180656497129790400\n
- 116年預算報告-原民會：https://ppg.ly.gov.tw/ppg/SittingAttachment
- /download/2026110566/60327206111201060002.pdf\n116年預算報告-原文
- 會：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110566/0118
- 1414260622911002.pdf\n116年預算報告-原語會：https://ppg.ly.gov.tw
- /ppg/SittingAttachment/download/2026110566/52116651120801112003.pdf\n行
- 政院116年度施政計畫及收支預算案報告：https://ppg.ly.gov.t
- w/ppg/SittingAttachment/download/2026110566/29661120837911016002.pdf\n附
- 件1至3(行政院116年度施政計畫及收支預算案報告)：https:/
- /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110566/02100156166223160
- 03.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/co
+ mmunique1/final/pdf/115/90/LCIDC01_1159001_00001.pdf\n公報紀錄DOC：ht
+ tps://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\90\\LCIDC01_11590
+ 01_00002.doc\n116年預算報告-原民會：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026110566/60327206111201060002.pdf\n116年預算
+ 報告-原文會：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20
+ 26110566/01181414260622911002.pdf\n116年預算報告-原語會：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110566/521166511208011120
+ 03.pdf\n行政院116年度施政計畫及收支預算案報告：https://p
+ pg.ly.gov.tw/ppg/SittingAttachment/download/2026110566/2966112083791101600
+ 2.pdf\n附件1至3(行政院116年度施政計畫及收支預算案報告)
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110566/0210015
+ 616622316003.pdf\n行政院就吳琪銘委員質詢是否同步檢討相
+ 關獎勵制度說明資料：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026110566/1111026000204261002.pdf\n行政院就黃捷委員質
+ 詢說明資料：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6110566/00152100725126600002.pdf\n1151116立委質詢事項辦理情形(
+ 中央資源分配)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download
+ /2026110566/02130602208228001002.pdf\n1151116立委質詢事項辦理情
+ 形(中央資源分配)(附件)：https://ppg.ly.gov.tw/ppg/SittingAttachm
+ ent/download/2026110566/20212400000026801003.pdf\n說明資料：https://p
+ pg.ly.gov.tw/ppg/SittingAttachment/download/2026110566/2006113012420320700
+ 2.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
  方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110999-2026-11-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261116T090000
 DTEND;TZID=Asia/Taipei:20261116T173000
 SUMMARY:經濟委員會第7次全體委員會議
@@ -3502,36 +3732,41 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/16 09:00-17:30\n\n
  收件】\n【11/16、11/18及11/19三天一次會】\n\n詳細頁：https
  ://ppg.ly.gov.tw/ppg/sittings/2026110999/details?meetingDate=115/11/16\n
  會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0033679961789193
- 8108\n開會通知單_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment
- /download/2026110999/PPGB60500_4200_21066_1151110_0001.pdf\n開會通知
- 單(變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
- nload/2026110999/PPGB60500_4200_21066_1151110_0002.pdf\n開會通知單(
- 再變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment/down
- load/2026110999/PPGB60500_4200_21066_1151116_0008.pdf\n開會通知單(第
- 3次變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
- nload/2026110999/PPGB60500_4200_21066_1151117_0009.pdf\n【經濟部】115
- 預算解凍口頭報告(含附表)：https://ppg.ly.gov.tw/ppg/SittingAtt
- achment/download/2026110999/20122221006010512002.pdf\n台糖公司116年
- 度經營概況及營業預算報告：https://ppg.ly.gov.tw/ppg/SittingAt
- tachment/download/2026110999/10127260000201913002.pdf\n【經濟部】116
- 年度營業預算報告(台電、台糖)：https://ppg.ly.gov.tw/ppg/Sitt
- ingAttachment/download/2026110999/51010360609002211002.pdf\n116年度台
- 電公司經營概況及營業預算報告：https://ppg.ly.gov.tw/ppg/Sit
- tingAttachment/download/2026110999/6200130021141011003.pdf\n116年度台
- 糖公司經營概況及營業預算報告：https://ppg.ly.gov.tw/ppg/Sit
- tingAttachment/download/2026110999/11000122230600611004.pdf\n賴惠員委
- 員-台糖答復-糖會歲字第1150016920號：https://ppg.ly.gov.tw/ppg/
- SittingAttachment/download/2026110999/01212210602202004002.pdf\n賴瑞隆
- 委員-台糖答復-糖會歲字第1150016921號：https://ppg.ly.gov.tw/p
- pg/SittingAttachment/download/2026110999/52620430060110210003.pdf\n邱議
- 瑩委員-台糖答覆-糖會歲字第1150016963號：https://ppg.ly.gov.t
- w/ppg/SittingAttachment/download/2026110999/43128016305120020002.pdf\n\n
- 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
- 為準。
+ 8108\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/downl
+ oad/communique1/final/pdf/115/90/LCIDC01_1159003_00002.pdf\n公報紀錄DO
+ C：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\90\\LCIDC01
+ _1159003_00003.doc\n開會通知單_11-6-7：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026110999/PPGB60500_4200_21066_1151110_0001.pdf\n
+ 開會通知單(變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026110999/PPGB60500_4200_21066_1151110_0002.pdf\n開會
+ 通知單(再變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026110999/PPGB60500_4200_21066_1151116_0008.pdf\n開會通
+ 知單(第3次變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026110999/PPGB60500_4200_21066_1151117_0009.pdf\n【經
+ 濟部】115預算解凍口頭報告(含附表)：https://ppg.ly.gov.tw/pp
+ g/SittingAttachment/download/2026110999/20122221006010512002.pdf\n台糖
+ 公司116年度經營概況及營業預算報告：https://ppg.ly.gov.tw/p
+ pg/SittingAttachment/download/2026110999/10127260000201913002.pdf\n【經
+ 濟部】116年度營業預算報告(台電、台糖)：https://ppg.ly.gov
+ .tw/ppg/SittingAttachment/download/2026110999/51010360609002211002.pdf\n11
+ 6年度台電公司經營概況及營業預算報告：https://ppg.ly.gov.
+ tw/ppg/SittingAttachment/download/2026110999/6200130021141011003.pdf\n116
+ 年度台糖公司經營概況及營業預算報告：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026110999/11000122230600611004.pdf\n賴
+ 惠員委員-台糖答復-糖會歲字第1150016920號：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026110999/01212210602202004002.pdf\n
+ 賴瑞隆委員-台糖答復-糖會歲字第1150016921號：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026110999/52620430060110210003.pdf
+ \n邱議瑩委員-台糖答覆-糖會歲字第1150016963號：https://ppg.
+ ly.gov.tw/ppg/SittingAttachment/download/2026110999/43128016305120020002.p
+ df\n傅崐萁委員-台糖答復-糖會歲字第1150017185號：https://pp
+ g.ly.gov.tw/ppg/SittingAttachment/download/2026110999/10032601018408240002
+ .pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
+ 公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111208-2026-11-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261116T090000
 DTEND;TZID=Asia/Taipei:20261116T173000
 SUMMARY:考察高雄地區交通建設
@@ -3547,7 +3782,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111209-2026-11-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261116T090000
 DTEND;TZID=Asia/Taipei:20261116T173000
 SUMMARY:財政委員會第6次全體委員會議
@@ -3561,27 +3796,30 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/16 09:00-17:30\n\n
  （一）下午2時】\n【11月16日、18日及19日三天一次會】\n\
  n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026111209/details?meeting
  Date=115/11/16\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=
- 00253710201119924453\n11-6-6開會通知單及議事日程：https://ppg.l
- y.gov.tw/ppg/SittingAttachment/download/2026111209/PPGB60500_2100_20977_11
- 51113_0001.pdf\n1151116中央銀行書面報告：https://ppg.ly.gov.tw/pp
- g/SittingAttachment/download/2026111209/0016101911123205002.pdf\n賴士葆
- 委員質詢應補充書面說明資料：https://ppg.ly.gov.tw/ppg/Sittin
- gAttachment/download/2026111209/12062005410591270002.pdf\n林岱樺委員
- 質詢應補充書面說明資料：https://ppg.ly.gov.tw/ppg/SittingAttac
- hment/download/2026111209/08106702207014712003.pdf\n劉書彬委員質詢
- 應補充書面說明資料：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026111209/26013022017411102004.pdf\n李彥秀委員質詢應補
- 充書面說明資料：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
- ad/2026111209/02002424001761113005.pdf\n羅明才委員質詢應補充書
- 面說明資料：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
- 6111209/21041112062107404006.pdf\n陳玉珍委員質詢應補充書面說
- 明資料：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611120
- 9/26220144008011500002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.
- 0；以立法院官方公告為準。
+ 00253710201119924453\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingComm
+ itteesInfo/download/communique1/final/pdf/115/91/LCIDC01_1159101_00011.pdf
+ \n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\
+ 115\\91\\LCIDC01_1159101_00011.doc\n11-6-6開會通知單及議事日程
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111209/PPGB605
+ 00_2100_20977_1151113_0001.pdf\n1151116中央銀行書面報告：https://
+ ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111209/001610191112320500
+ 2.pdf\n賴士葆委員質詢應補充書面說明資料：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026111209/12062005410591270002.pdf\n
+ 林岱樺委員質詢應補充書面說明資料：https://ppg.ly.gov.tw/p
+ pg/SittingAttachment/download/2026111209/08106702207014712003.pdf\n劉書
+ 彬委員質詢應補充書面說明資料：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026111209/26013022017411102004.pdf\n李彥秀委
+ 員質詢應補充書面說明資料：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026111209/02002424001761113005.pdf\n羅明才委員質
+ 詢應補充書面說明資料：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026111209/21041112062107404006.pdf\n陳玉珍委員質詢應
+ 補充書面說明資料：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026111209/26220144008011500002.pdf\n\n資料來源：LYAPI（OpenFu
+ n），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111212-2026-11-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261116T090000
 DTEND;TZID=Asia/Taipei:20261116T173000
 SUMMARY:考察活動
@@ -3596,7 +3834,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111220-2026-11-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261116T090000
 DTEND;TZID=Asia/Taipei:20261116T173000
 SUMMARY:教育及文化委員會第10次全體委員會議
@@ -3615,29 +3853,33 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/16 09:00-17:30\n\n
  如未經各黨團簽署不復議同意書，則不予審查】\n【11月1
  6日及11月18日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/p
  pg/sittings/2026111220/details?meetingDate=115/11/16\n會議影片：https
- ://ivod.ly.gov.tw/Demand/Meetvod?Meet=00476737220415580098\n11-6-10開會
- 通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611122
- 0/PPGB60500_2300_21036_1151113_0001.pdf\n11-6-10議事日程：https://ppg
- .ly.gov.tw/ppg/SittingAttachment/download/2026111220/PPGB60500_2300_21036_
- 1151113_0002.pdf\n運動部主管預算解凍案：https://ppg.ly.gov.tw/p
- pg/SittingAttachment/download/2026111220/PPGB60500_2300_21036_1151113_0003
- .pdf\n運發中心116年度業務計畫及收支預算案報告-1151113：
- https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111220/PPGB60500_
- 2300_21036_1151118_0004.pdf\n運動發展基金116年度業務計畫及收
- 支預算案報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026111220/PPGB60500_2300_21036_1151118_0005.pdf\n運科中心116年度業
- 務計畫及收支預算案報告-1151113：https://ppg.ly.gov.tw/ppg/Sitt
- ingAttachment/download/2026111220/PPGB60500_2300_21036_1151118_0006.pdf\n
- 國訓中心116年度業務計畫及收支預算案報告-1151113：https:
+ ://ivod.ly.gov.tw/Demand/Meetvod?Meet=00476737220415580098\n公報紀錄
+ ：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/fi
+ nal/pdf/115/90/LCIDC01_1159001_00002.pdf\n公報紀錄DOC：https://ppg.ly
+ .gov.tw/ppg/download/communique1\\work\\115\\90\\LCIDC01_1159001_00003.doc
+ \n11-6-10開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026111220/PPGB60500_2300_21036_1151113_0001.pdf\n11-6-10議事日
+ 程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111220/PPGB
+ 60500_2300_21036_1151113_0002.pdf\n運動部主管預算解凍案：https:
  //ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111220/PPGB60500_2300_2
- 1036_1151118_0007.pdf\n116年度施政計畫及歲入歲出預算案書面
- 報告-運動部主管：https://ppg.ly.gov.tw/ppg/SittingAttachment/downl
- oad/2026111220/PPGB60500_2300_21036_1151118_0008.pdf\n\n資料來源：LYA
- PI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ 1036_1151113_0003.pdf\n運發中心116年度業務計畫及收支預算案
+ 報告-1151113：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026
+ 111220/PPGB60500_2300_21036_1151118_0004.pdf\n運動發展基金116年度
+ 業務計畫及收支預算案報告：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026111220/PPGB60500_2300_21036_1151118_0005.pdf\n運科
+ 中心116年度業務計畫及收支預算案報告-1151113：https://ppg.
+ ly.gov.tw/ppg/SittingAttachment/download/2026111220/PPGB60500_2300_21036_1
+ 151118_0006.pdf\n國訓中心116年度業務計畫及收支預算案報告
+ -1151113：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111220
+ /PPGB60500_2300_21036_1151118_0007.pdf\n116年度施政計畫及歲入歲
+ 出預算案書面報告-運動部主管：https://ppg.ly.gov.tw/ppg/Sitti
+ ngAttachment/download/2026111220/PPGB60500_2300_21036_1151118_0008.pdf\n\n
+ 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111223-2026-11-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261116T090000
 DTEND;TZID=Asia/Taipei:20261116T180000
 SUMMARY:社會福利及衛生環境委員會考察
@@ -3653,7 +3895,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/11/16 09:00-18:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111327-2026-11-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261116T090000
 DTEND;TZID=Asia/Taipei:20261116T180000
 SUMMARY:考察退輔會北部地區
@@ -3668,7 +3910,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/11/16 09:00-18:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111104-2026-11-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261117T090000
 DTEND;TZID=Asia/Taipei:20261117T180000
 SUMMARY:院會 第7次會議
@@ -3689,7 +3931,7 @@ DESCRIPTION:時間：115/11/17 09:00-18:00\n\n會議事由：\n一、討論
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111213-2026-11-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261117T120000
 DTEND;TZID=Asia/Taipei:20261117T140000
 SUMMARY:程序委員會第6次會議
@@ -3702,7 +3944,7 @@ DESCRIPTION:召集人：葛如鈞委員\n時間：115/11/17 12:00-14:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111630-2026-11-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261117T120000
 DTEND;TZID=Asia/Taipei:20261117T130000
 SUMMARY:朝野黨團協商：國民黨黨團擬具「全民共享經濟成
@@ -3721,7 +3963,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/17 12:00-13:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110690-2026-11-18@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:內政委員會第7次全體委員會議
@@ -3751,23 +3993,39 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/18 09:00-17:30\n\n
  所列預算凍結案，如經院會復議則不予處理。】【11月18
  日及19日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sit
  tings/2026110690/details?meetingDate=115/11/18\n會議影片：https://ivo
- d.ly.gov.tw/Demand/Meetvod?Meet=00779586357450127268\n1151118-內政部主
- 管115年度預算解凍案報告：https://ppg.ly.gov.tw/ppg/SittingAttac
- hment/download/2026110690/71027242003106121002.pdf\n1151118-內政部主
- 管116年度預算案報告(內政部等4機關)：https://ppg.ly.gov.tw/p
- pg/SittingAttachment/download/2026110690/00617216016010629002.pdf\n1151118
- -內政-11-6-7-王美惠委員-書面質詢-內政部：https://ppg.ly.gov
- .tw/ppg/SittingAttachment/download/2026110690/12360211421202600002.pdf\n
- 國土管理署立法院第11-6-7-王美惠委員-質詢答復(函)：http
- s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110690/24610210310000
- 251002.pdf\n社會住宅包租代管業評鑑案書面回復資料(稿附
- 件)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110690/380
- 01102672040101003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
- 以立法院官方公告為準。
+ d.ly.gov.tw/Demand/Meetvod?Meet=00779586357450127268\n公報紀錄：https
+ ://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/
+ 115/90/LCIDC01_1159002_00001.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/
+ ppg/download/communique1\\work\\115\\90\\LCIDC01_1159002_00002.doc\n115111
+ 8-內政部主管115年度預算解凍案報告：https://ppg.ly.gov.tw/pp
+ g/SittingAttachment/download/2026110690/71027242003106121002.pdf\n1151118-
+ 內政部主管116年度預算案報告(內政部等4機關)：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026110690/00617216016010629002.
+ pdf\n1151118-內政-11-6-7-王美惠委員-書面質詢-內政部：https:
+ //ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110690/1236021142120260
+ 0002.pdf\n國土管理署立法院第11-6-7-王美惠委員-質詢答復(
+ 函)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110690/246
+ 10210310000251002.pdf\n社會住宅包租代管業評鑑案書面回復資
+ 料(稿附件)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026
+ 110690/38001102672040101003.pdf\n邱志偉委員書面質詢資料：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110690/103206100098230
+ 18002.pdf\n1151118-內政-11-6-7-蘇巧慧委員-書面質詢-內政部：
+ https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110690/0011022210
+ 4604006002.pdf\n1151118-內政-11-6-7-高金素梅委員-書面質詢-內
+ 政部：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110690/0
+ 2716001027084012003.pdf\n115年11月18日-張智倫委員-口頭質詢-替
+ 管中心：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611069
+ 0/37241200610002705002.pdf\n1151204_本部研處意見：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026110690/1426104062920010002.pdf\n
+ 台內國字第1150815686號：https://ppg.ly.gov.tw/ppg/SittingAttachment
+ /download/2026110690/41006005202111261003.pdf\n內政委員會-第11屆第
+ 6會期-高金素梅-書面質詢：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026110690/21895000061011212002.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110902-2026-11-18@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:經濟委員會第7次全體委員會議
@@ -3781,26 +4039,29 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/18 09:00-17:30\n\n
  不予審查】\n【11/16、11/18及11/19三天一次會】\n\n詳細頁
  ：https://ppg.ly.gov.tw/ppg/sittings/2026110902/details?meetingDate=115/1
  1/18\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0008991218
- 9211868596\n開會通知單_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAtta
- chment/download/2026110902/PPGB60500_4200_21066_1151110_0001.pdf\n開會
- 通知單(變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachme
- nt/download/2026110902/PPGB60500_4200_21066_1151110_0002.pdf\n開會通知
- 單(再變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026110902/PPGB60500_4200_21066_1151116_0003.pdf\n開會通知單
- (第3次變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/SittingAttachment
- /download/2026110902/PPGB60500_4200_21066_1151117_0004.pdf\n【經濟部
- 】書面報告1151118_專利法部分條文修正草案：https://ppg.ly.
- gov.tw/ppg/SittingAttachment/download/2026110902/PPGB60500_4200_21066_1151
- 117_0007.pdf\n【農業部】書面報告1151118_115年度預算凍結案
- 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110902/1
- 6030212120805170002.pdf\n【法務部】書面報告1151118_專利法部
- 分條文修正草案：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
- ad/2026110902/73302121601161251002.pdf\n\n資料來源：LYAPI（OpenFun
- ），CC-BY-4.0；以立法院官方公告為準。
+ 9211868596\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo
+ /download/communique1/final/pdf/115/90/LCIDC01_1159003_00003.pdf\n公報
+ 紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\90\
+ \LCIDC01_1159003_00004.doc\n開會通知單_11-6-7：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026110902/PPGB60500_4200_21066_1151110_00
+ 01.pdf\n開會通知單(變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/S
+ ittingAttachment/download/2026110902/PPGB60500_4200_21066_1151110_0002.pdf
+ \n開會通知單(再變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026110902/PPGB60500_4200_21066_1151116_0003.pdf\n
+ 開會通知單(第3次變更議程)_11-6-7：https://ppg.ly.gov.tw/ppg/Si
+ ttingAttachment/download/2026110902/PPGB60500_4200_21066_1151117_0004.pdf\
+ n【經濟部】書面報告1151118_專利法部分條文修正草案：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110902/PPGB60500_42
+ 00_21066_1151117_0007.pdf\n【農業部】書面報告1151118_115年度預
+ 算凍結案報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026110902/16030212120805170002.pdf\n【法務部】書面報告1151118_
+ 專利法部分條文修正草案：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026110902/73302121601161251002.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111105-2026-11-18@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:司法及法制委員會第7次全體委員會議
@@ -3815,29 +4076,32 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/18 09:00-17:30\n\n
  」進行專題報告，並備質詢。\n【11月18日及19日兩天一次
  會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026111105/detail
  s?meetingDate=115/11/18\n會議影片：https://ivod.ly.gov.tw/Demand/Meet
- vod?Meet=00947817169151002415\n11-6-7開會通知單及議事日程：http
- s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111105/PPGB60500_4300
- _21074_1151113_0001.pdf\n保訓會司法人員輪班制度與健康權保
- 障之檢討專題報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
- nload/2026111105/11700997012266210002.pdf\n1151118司法院書面報告-
- 司法人員輪班制度與健康權保障之檢討：https://ppg.ly.gov.t
- w/ppg/SittingAttachment/download/2026111105/15301202162874071002.pdf\n司
- 法人員輪班制度與健康權保障之檢討專題報告-銓敘部：h
- ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111105/64815502571
- 720511002.pdf\n1151118司法及法制委員會書面報告(警政署)：ht
- tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111105/125961245701
- 00001002.pdf\n行政院人事行政總處_司法人員輪班制度與健
- 康權保障之檢討：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
- ad/2026111105/03705110021052164003.pdf\n1151118立法院司委會法務部
- 專題報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
- 1105/21133111373277086002.pdf\n1151117司法院專題報告：https://ppg.
- ly.gov.tw/ppg/SittingAttachment/download/2026111105/20912711083001060002.p
- df\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
- 公告為準。
+ vod?Meet=00947817169151002415\n公報紀錄：https://ppg.ly.gov.tw/ppg/Si
+ ttingCommitteesInfo/download/communique1/final/pdf/115/92/LCIDC01_1159201_
+ 00001.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique
+ 1\\work\\115\\92\\LCIDC01_1159201_00002.doc\n11-6-7開會通知單及議
+ 事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611110
+ 5/PPGB60500_4300_21074_1151113_0001.pdf\n保訓會司法人員輪班制度
+ 與健康權保障之檢討專題報告：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026111105/11700997012266210002.pdf\n1151118司法院
+ 書面報告-司法人員輪班制度與健康權保障之檢討：https:/
+ /ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111105/15301202162874071
+ 002.pdf\n司法人員輪班制度與健康權保障之檢討專題報告-
+ 銓敘部：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611110
+ 5/64815502571720511002.pdf\n1151118司法及法制委員會書面報告(
+ 警政署)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261111
+ 05/12596124570100001002.pdf\n行政院人事行政總處_司法人員輪
+ 班制度與健康權保障之檢討：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026111105/03705110021052164003.pdf\n1151118立法院司
+ 委會法務部專題報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026111105/21133111373277086002.pdf\n1151117司法院專題報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111105/2091271
+ 1083001060002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111210-2026-11-18@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:財政委員會第6次全體委員會議
@@ -3854,21 +4118,37 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/18 09:00-17:30\n\n
  （三）下午2時】\n【11月16日、18日及19日三天一次會】\n\
  n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026111210/details?meeting
  Date=115/11/18\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=
- 00848917169394787188\n11-6-6開會通知單及議事日程：https://ppg.l
- y.gov.tw/ppg/SittingAttachment/download/2026111210/PPGB60500_2100_20977_11
- 51113_0001.pdf\n11-6-6開會通知單及議事日程(增列)：https://ppg
- .ly.gov.tw/ppg/SittingAttachment/download/2026111210/PPGB60500_2100_20977_
- 1151116_0002.pdf\n1151118財委會「台企銀創投投資效益及管理
- 爭議與適法性」專題報告：https://ppg.ly.gov.tw/ppg/SittingAttac
- hment/download/2026111210/70610732101010027002.pdf\n財政部115年11月20
- 日台財庫字第11503764820號函及其附件：https://ppg.ly.gov.tw/pp
- g/SittingAttachment/download/2026111210/01130021666201210002.pdf\n\n資料
+ 00848917169394787188\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingComm
+ itteesInfo/download/communique1/final/pdf/115/91/LCIDC01_1159101_00012.pdf
+ \n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\
+ 115\\91\\LCIDC01_1159101_00012.doc\n11-6-6開會通知單及議事日程
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111210/PPGB605
+ 00_2100_20977_1151113_0001.pdf\n11-6-6開會通知單及議事日程(增
+ 列)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111210/PPG
+ B60500_2100_20977_1151116_0002.pdf\n1151118財委會「台企銀創投投
+ 資效益及管理爭議與適法性」專題報告：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026111210/70610732101010027002.pdf\n財
+ 政部115年11月20日台財庫字第11503764820號函及其附件：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111210/011300216662012
+ 10002.pdf\n115年11月27日北區國稅局函復委員公文：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026111210/122162100200002002.pd
+ f\n財政部115年11月25日台財庫字第11503768050號函及其附件
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111210/2130218
+ 1001320606002.pdf\n財政部115年11月25日台財庫字第11503768260號
+ 函及其附件：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6111210/20121711600100072002.pdf\n財政部115年11月25日台財庫字第
+ 11503768390號函及其附件：https://ppg.ly.gov.tw/ppg/SittingAttachmen
+ t/download/2026111210/01180216002522700003.pdf\n財政部115年11月26日
+ 台財庫字第11503768540號函及其附件：https://ppg.ly.gov.tw/ppg/S
+ ittingAttachment/download/2026111210/12101718102262000004.pdf\n財政部11
+ 5年11月27日台財庫字第11503769130號函：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026111210/00216013170200221005.pdf\n\n資料
  來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準
  。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111219-2026-11-18@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:★交通委員會第7次全體委員會議
@@ -3888,18 +4168,26 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/18 09:00-17:30\n\n
  業署預算提案截止收件時間：12月21日下午5時】\n【11月18
  日及19日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sit
  tings/2026111219/details?meetingDate=115/11/18\n會議影片：https://ivo
- d.ly.gov.tw/Demand/Meetvod?Meet=00172781583789566776\n116年度施政計
- 畫及收支預算報告(書面報告)-送印版：https://ppg.ly.gov.tw/p
- pg/SittingAttachment/download/2026111219/70810201467141020002.pdf\n工程
- 會-1151118業務報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/down
- load/2026111219/11626041712382428002.pdf\n工程會-116年預算案報告
- ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111219/0218711
- 4146968292003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
- 立法院官方公告為準。
+ d.ly.gov.tw/Demand/Meetvod?Meet=00172781583789566776\n公報紀錄：https
+ ://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/
+ 115/91/LCIDC01_1159101_00009.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/
+ ppg/download/communique1\\work\\115\\91\\LCIDC01_1159101_00009.doc\n116年
+ 度施政計畫及收支預算報告(書面報告)-送印版：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026111219/70810201467141020002.
+ pdf\n工程會-1151118業務報告：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026111219/11626041712382428002.pdf\n工程會-116年預
+ 算案報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 1219/02187114146968292003.pdf\n王安祥委員口頭質詢：https://ppg.l
+ y.gov.tw/ppg/SittingAttachment/download/2026111219/11026860090220012002.pd
+ f\n發文抄本：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6111219/20269106220010560003.pdf\n1150500554工程會函復傅委員崐萁
+ 書面質詢：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 1219/60107291002235122002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY
+ -4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111222-2026-11-18@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:教育及文化委員會第10次全體委員會議
@@ -3929,7 +4217,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/18 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111226-2026-11-18@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:社會福利及衛生環境委員會第7次全體委員會議
@@ -3948,22 +4236,25 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/11/18 09:00-17:30\n\n
  院會復議，則不予審查】\n【11月18日、11月19日二天一次
  會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026111226/detail
  s?meetingDate=115/11/18\n會議影片：https://ivod.ly.gov.tw/Demand/Meet
- vod?Meet=00687737717726359694\n11-6-7開會通知單：https://ppg.ly.gov.
- tw/ppg/SittingAttachment/download/2026111226/PPGB60500_4500_20999_1151112_
- 0001.docx\n立法院11-6會期書面業務報告_環境部：https://ppg.l
- y.gov.tw/ppg/SittingAttachment/download/2026111226/10001910871600122002.pd
- f\n116年總預算案-環境部主管(含一般性補助款)：https://ppg
- .ly.gov.tw/ppg/SittingAttachment/download/2026111226/13212620772301010002.
- pdf\n116年度預算案-部長赴立院-報告(1公務+基金+財團法人
- )：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111226/122100
- 10022567010003.pdf\n116年度預算案-部長赴立院-報告(2一般性
- 補助款)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261112
- 26/67220110710153120005.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4
- .0；以立法院官方公告為準。
+ vod?Meet=00687737717726359694\n公報紀錄：https://ppg.ly.gov.tw/ppg/Si
+ ttingCommitteesInfo/download/communique1/final/pdf/115/92/LCIDC01_1159201_
+ 00003.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique
+ 1\\work\\115\\92\\LCIDC01_1159201_00004.doc\n11-6-7開會通知單：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111226/PPGB60500_4500_
+ 20999_1151112_0001.docx\n立法院11-6會期書面業務報告_環境部
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111226/1000191
+ 0871600122002.pdf\n116年總預算案-環境部主管(含一般性補助
+ 款)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111226/132
+ 12620772301010002.pdf\n116年度預算案-部長赴立院-報告(1公務+
+ 基金+財團法人)：https://ppg.ly.gov.tw/ppg/SittingAttachment/downloa
+ d/2026111226/12210010022567010003.pdf\n116年度預算案-部長赴立院-
+ 報告(2一般性補助款)：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026111226/67220110710153120005.pdf\n\n資料來源：LYAPI（Ope
+ nFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111738-2026-11-18@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:外交及國防委員會第14次全體委員會議
@@ -3997,7 +4288,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/11/18 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110689-2026-11-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261119T090000
 DTEND;TZID=Asia/Taipei:20261119T173000
 SUMMARY:內政委員會第7次全體委員會議
@@ -4032,7 +4323,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110903-2026-11-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261119T090000
 DTEND;TZID=Asia/Taipei:20261119T173000
 SUMMARY:經濟委員會第7次全體委員會議
@@ -4058,7 +4349,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111106-2026-11-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261119T090000
 DTEND;TZID=Asia/Taipei:20261119T173000
 SUMMARY:司法及法制委員會第7次全體委員會議
@@ -4070,17 +4361,20 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/19 09:00-17:30\n\n
  管收支部分。【預算提案於11月17日中午12時截止收件】\n
  【11月18日及19日兩天一次會】\n\n詳細頁：https://ppg.ly.gov.
  tw/ppg/sittings/2026111106/details?meetingDate=115/11/19\n會議影片：h
- ttps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00652648990659445158\n11-6-7開
- 會通知單及議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026111106/PPGB60500_4300_21074_1151113_0001.pdf\n立法院主管
- 116年度預算案口頭報告(全)：https://ppg.ly.gov.tw/ppg/SittingAtt
- achment/download/2026111106/PPGB60500_4300_20929_1151118_0002.pdf\n\n資
- 料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為
- 準。
+ ttps://ivod.ly.gov.tw/Demand/Meetvod?Meet=00652648990659445158\n公報紀
+ 錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1
+ /final/pdf/115/92/LCIDC01_1159201_00002.pdf\n公報紀錄DOC：https://ppg
+ .ly.gov.tw/ppg/download/communique1\\work\\115\\92\\LCIDC01_1159201_00003.
+ doc\n11-6-7開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026111106/PPGB60500_4300_21074_1151113_0001.pdf\n
+ 立法院主管116年度預算案口頭報告(全)：https://ppg.ly.gov.tw
+ /ppg/SittingAttachment/download/2026111106/PPGB60500_4300_20929_1151118_00
+ 02.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111211-2026-11-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261119T090000
 DTEND;TZID=Asia/Taipei:20261119T173000
 SUMMARY:財政委員會第6次全體委員會議
@@ -4108,7 +4402,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111218-2026-11-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261119T090000
 DTEND;TZID=Asia/Taipei:20261119T173000
 SUMMARY:★交通委員會第7次全體委員會議
@@ -4142,7 +4436,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111225-2026-11-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261119T090000
 DTEND;TZID=Asia/Taipei:20261119T173000
 SUMMARY:社會福利及衛生環境委員會第7次全體委員會議
@@ -4153,16 +4447,20 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/11/19 09:00-17:30\n\n
  項5案)\n【預算凍結報告案如經院會復議，則不予審查】\
  n【11月18日、11月19日二天一次會】\n\n詳細頁：https://ppg.l
  y.gov.tw/ppg/sittings/2026111225/details?meetingDate=115/11/19\n會議影
- 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00876675931082584665\n11-
- 6-7開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026111225/PPGB60500_4500_20999_1151112_0001.docx\n1151119衛環-主管115
- 年度單位預算凍結案_(書面報告)：https://ppg.ly.gov.tw/ppg/Sit
- tingAttachment/download/2026111225/20701106310012174002.pdf\n\n資料來
- 源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00876675931082584665\n公
+ 報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/commu
+ nique1/final/pdf/115/92/LCIDC01_1159201_00004.pdf\n公報紀錄DOC：https
+ ://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\92\\LCIDC01_1159201_
+ 00005.doc\n11-6-7開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttach
+ ment/download/2026111225/PPGB60500_4500_20999_1151112_0001.docx\n1151119
+ 衛環-主管115年度單位預算凍結案_(書面報告)：https://ppg.l
+ y.gov.tw/ppg/SittingAttachment/download/2026111225/20701106310012174002.pd
+ f\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
+ 告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111737-2026-11-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261119T090000
 DTEND;TZID=Asia/Taipei:20261119T173000
 SUMMARY:外交及國防委員會第14次全體委員會議
@@ -4193,7 +4491,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/11/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111739-2026-11-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261119T090000
 DTEND;TZID=Asia/Taipei:20261119T173000
 SUMMARY:教育及文化委員會
@@ -4206,7 +4504,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111740-2026-11-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261119T143000
 DTEND;TZID=Asia/Taipei:20261119T143000
 SUMMARY:黨團協商：研商 「115年度中央政府總預算追加預算
@@ -4224,7 +4522,7 @@ DESCRIPTION:召集人：韓院長國瑜\n時間：115/11/19 14:30\n\n會議
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111842-2026-11-20@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261120T090000
 DTEND;TZID=Asia/Taipei:20261120T180000
 SUMMARY:院會 第8次會議
@@ -4248,7 +4546,7 @@ DESCRIPTION:時間：115/11/20 09:00-18:00\n\n會議事由：\n一、討論
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111843-2026-11-20@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261120T090000
 DTEND;TZID=Asia/Taipei:20261120T090000
 SUMMARY:黨團協商：一、研商「學校供餐法草案」等案。
@@ -4267,7 +4565,7 @@ DESCRIPTION:召集人：韓院長國瑜\n時間：115/11/20 09:00\n\n會議
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112050-2026-11-26@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261126T090000
 DTEND;TZID=Asia/Taipei:20261126T173000
 SUMMARY:考察萬里溪堰塞湖防範災害工程及應變措施
@@ -4280,7 +4578,7 @@ DESCRIPTION:召集人：鄭正鈐委員\n時間：115/11/26 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112666-2026-11-30@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261130T070000
 DTEND;TZID=Asia/Taipei:20261130T180000
 SUMMARY:考察「北部地區」（機密）
@@ -4294,7 +4592,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/11/30 07:00-18:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111949-2026-11-30@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261130T090000
 DTEND;TZID=Asia/Taipei:20261130T173000
 SUMMARY:★內政委員會第8次全體委員會議
@@ -4347,7 +4645,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/30 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112451-2026-11-30@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261130T090000
 DTEND;TZID=Asia/Taipei:20261130T180000
 SUMMARY:社會福利及衛生環境委員會考察
@@ -4363,7 +4661,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/11/30 09:00-18:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112552-2026-11-30@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261130T090000
 DTEND;TZID=Asia/Taipei:20261130T173000
 SUMMARY:經濟委員會第8次全體委員會議
@@ -4379,12 +4677,15 @@ DESCRIPTION:召集人：鄭正鈐委員\n時間：115/11/30 09:00-17:30\n\n
  ent/download/2026112552/PPGB60500_4200_21066_1151125_0001.pdf\n116年度
  公平會單位預算及反托拉斯基金附屬單位預算口頭報告
  ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026112552/6011612
- 2070102602002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
- 立法院官方公告為準。
+ 2070102602002.pdf\n楊瓊瓔委員函及附件：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026112552/12100104210320267002.pdf\n楊瓊瓔
+ 委員函：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611255
+ 2/00117020916102132002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.
+ 0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112553-2026-11-30@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261130T090000
 DTEND;TZID=Asia/Taipei:20261130T173000
 SUMMARY:財政委員會第7次全體委員會議
@@ -4402,12 +4703,16 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/30 09:00-17:30\n\n
  午2時】\n【11月30日、12月2日及3日三天一次會】\n\n詳細
  頁：https://ppg.ly.gov.tw/ppg/sittings/2026112553/details?meetingDate=11
  5/11/30\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0097411
- 4389273441264\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法
- 院官方公告為準。
+ 4389273441264\n11-6-7開會通知單及議事日程：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026112553/PPGB60500_2100_20977_1151209_0
+ 003.pdf\n金融監督管理委員會對於穩定股市措施之實施成
+ 效及後續因應作為：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026112553/62960021720100185002.pdf\n\n資料來源：LYAPI（OpenFu
+ n），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112558-2026-11-30@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261130T090000
 DTEND;TZID=Asia/Taipei:20261130T173000
 SUMMARY:考察活動
@@ -4423,7 +4728,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/30 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112771-2026-11-30@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261130T090000
 DTEND;TZID=Asia/Taipei:20261130T173000
 SUMMARY:交通委員會第8次全體委員會議
@@ -4443,7 +4748,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/30 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112772-2026-11-30@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261130T090000
 DTEND;TZID=Asia/Taipei:20261130T173000
 SUMMARY:教育及文化委員會
@@ -4456,7 +4761,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/30 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111842-2026-12-01@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261201T090000
 DTEND;TZID=Asia/Taipei:20261201T180000
 SUMMARY:院會 第8次會議
@@ -4480,7 +4785,7 @@ DESCRIPTION:時間：115/12/01 09:00-18:00\n\n會議事由：\n一、討論
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111948-2026-12-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261202T090000
 DTEND;TZID=Asia/Taipei:20261202T173000
 SUMMARY:★內政委員會第8次全體委員會議
@@ -4515,7 +4820,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/12/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112554-2026-12-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261202T090000
 DTEND;TZID=Asia/Taipei:20261202T173000
 SUMMARY:財政委員會第7次全體委員會議
@@ -4528,12 +4833,14 @@ DESCRIPTION:召集人：林德福委員\n時間：115/12/02 09:00-17:30\n\n
  、中央印製廠）。（處理）\n【11月30日、12月2日及3日三
  天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261125
  54/details?meetingDate=115/12/02\n會議影片：https://ivod.ly.gov.tw/De
- mand/Meetvod?Meet=00584680650753136681\n\n資料來源：LYAPI（OpenFun
- ），CC-BY-4.0；以立法院官方公告為準。
+ mand/Meetvod?Meet=00584680650753136681\n11-6-7開會通知單及議事日
+ 程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026112554/PPGB
+ 60500_2100_20977_1151209_0002.pdf\n\n資料來源：LYAPI（OpenFun），C
+ C-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112556-2026-12-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261202T090000
 DTEND;TZID=Asia/Taipei:20261202T173000
 SUMMARY:司法及法制委員會第8次全體委員會議
@@ -4562,7 +4869,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112662-2026-12-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261202T090000
 DTEND;TZID=Asia/Taipei:20261202T173000
 SUMMARY:社會福利及衛生環境委員會第8次全體委員會議
@@ -4581,7 +4888,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112663-2026-12-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261202T090000
 DTEND;TZID=Asia/Taipei:20261202T173000
 SUMMARY:經濟委員會第9次全體委員會議
@@ -4616,7 +4923,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112770-2026-12-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261202T090000
 DTEND;TZID=Asia/Taipei:20261202T173000
 SUMMARY:交通委員會第8次全體委員會議
@@ -4640,7 +4947,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/12/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112775-2026-12-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261202T090000
 DTEND;TZID=Asia/Taipei:20261202T173000
 SUMMARY:外交及國防委員會第15次全體委員會議【含秘密會
@@ -4661,7 +4968,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/12/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026113076-2026-12-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261202T090000
 DTEND;TZID=Asia/Taipei:20261202T173000
 SUMMARY:教育及文化委員會
@@ -4674,7 +4981,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/12/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112555-2026-12-03@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261203T090000
 DTEND;TZID=Asia/Taipei:20261203T173000
 SUMMARY:財政委員會第7次全體委員會議
@@ -4687,12 +4994,14 @@ DESCRIPTION:召集人：林德福委員\n時間：115/12/03 09:00-17:30\n\n
  、中央印製廠）。（處理）\n【11月30日、12月2日及3日三
  天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261125
  55/details?meetingDate=115/12/03\n會議影片：https://ivod.ly.gov.tw/De
- mand/Meetvod?Meet=00628384327994119147\n\n資料來源：LYAPI（OpenFun
- ），CC-BY-4.0；以立法院官方公告為準。
+ mand/Meetvod?Meet=00628384327994119147\n11-6-7開會通知單及議事日
+ 程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026112555/PPGB
+ 60500_2100_20977_1151209_0002.pdf\n\n資料來源：LYAPI（OpenFun），C
+ C-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112557-2026-12-03@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261203T090000
 DTEND;TZID=Asia/Taipei:20261203T173000
 SUMMARY:司法及法制委員會第8次全體委員會議
@@ -4730,7 +5039,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/03 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112661-2026-12-03@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261203T090000
 DTEND;TZID=Asia/Taipei:20261203T173000
 SUMMARY:社會福利及衛生環境委員會第8次全體委員會議
@@ -4749,7 +5058,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/03 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112665-2026-12-03@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261203T090000
 DTEND;TZID=Asia/Taipei:20261203T173000
 SUMMARY:經濟委員會第9次全體委員會議
@@ -4775,7 +5084,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/03 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112769-2026-12-03@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261203T090000
 DTEND;TZID=Asia/Taipei:20261203T173000
 SUMMARY:交通委員會第8次全體委員會議
@@ -4799,7 +5108,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/12/03 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112774-2026-12-03@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261203T090000
 DTEND;TZID=Asia/Taipei:20261203T173000
 SUMMARY:外交及國防委員會第15次全體委員會議【含秘密會
@@ -4820,7 +5129,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/12/03 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120177-2026-12-03@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261203T090000
 DTEND;TZID=Asia/Taipei:20261203T173000
 SUMMARY:教育及文化委員會
@@ -4832,7 +5141,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/12/03 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120178-2026-12-03@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261203T100000
 DTEND;TZID=Asia/Taipei:20261203T120000
 SUMMARY:第11屆修憲委員會公聽會（第7場）
@@ -4848,7 +5157,7 @@ DESCRIPTION:召集人：莊瑞雄委員\n時間：115/12/03 10:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120279-2026-12-04@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261204T090000
 DTEND;TZID=Asia/Taipei:20261204T180000
 SUMMARY:院會 第9次會議
@@ -4866,7 +5175,7 @@ DESCRIPTION:時間：115/12/04 09:00-18:00\n\n會議事由：\n對行政院
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120288-2026-12-07@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261207T090000
 DTEND;TZID=Asia/Taipei:20261207T120000
 SUMMARY:教育及文化委員會第11次全體委員會議
@@ -4893,7 +5202,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/07 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120306-2026-12-07@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261207T090000
 DTEND;TZID=Asia/Taipei:20261207T173000
 SUMMARY:交通委員會第9次全體委員會議
@@ -4909,7 +5218,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/12/07 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120311-2026-12-07@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261207T090000
 DTEND;TZID=Asia/Taipei:20261207T180000
 SUMMARY:考察「北部地區」
@@ -4923,7 +5232,7 @@ DESCRIPTION:召集人：徐巧芯委員\n時間：115/12/07 09:00-18:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120392-2026-12-07@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261207T090000
 DTEND;TZID=Asia/Taipei:20261207T180000
 SUMMARY:社會福利及衛生環境委員會考察
@@ -4941,7 +5250,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/12/07 09:00-18:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120393-2026-12-07@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261207T090000
 DTEND;TZID=Asia/Taipei:20261207T173000
 SUMMARY:內政委員會第9次全體委員會議
@@ -4958,7 +5267,7 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/12/07 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120397-2026-12-07@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261207T090000
 DTEND;TZID=Asia/Taipei:20261207T173000
 SUMMARY:考察屏東地區農經建設概況
@@ -4971,7 +5280,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/07 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120398-2026-12-07@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261207T090000
 DTEND;TZID=Asia/Taipei:20261207T173000
 SUMMARY:財政委員會第8次全體委員會議
@@ -4996,23 +5305,33 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/12/07 09:00-17:30\n\n
  案截止時間：12月14日（一）下午2時】\n\n詳細頁：https://
  ppg.ly.gov.tw/ppg/sittings/2026120398/details?meetingDate=115/12/07\n會
  議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0045777480960801057
- 5\n人事總處書面報告-116年度調整軍公教人員待遇準備報
- 告-核定：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261203
- 98/26021260035100614002.pdf\n116年度施政計畫及收支預算案口頭
- 報告(主總1151207)：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
- ad/2026120398/2049115060002821002.pdf\n116年度一般性補助款預算
- 報告(主總1151207)：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
- ad/2026120398/68172100220007114003.pdf\n審計部及所屬116年度施政
- 計畫及收支預算案報告(含附表)：https://ppg.ly.gov.tw/ppg/Sitt
- ingAttachment/download/2026120398/03112106008221034004.pdf\n1151207-列席
- 116會期財委會一般性補助款預算報告：https://ppg.ly.gov.tw/p
- pg/SittingAttachment/download/2026120398/86021028010302980002.pdf\n\n資
- 料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為
- 準。
+ 5\n11-6-8開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026120398/PPGB60500_2100_20977_1151209_0007.pdf\n人
+ 事總處書面報告-116年度調整軍公教人員待遇準備報告-核
+ 定：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026120398/2602
+ 1260035100614002.pdf\n116年度施政計畫及收支預算案口頭報告(
+ 主總1151207)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026
+ 120398/2049115060002821002.pdf\n116年度一般性補助款預算報告(
+ 主總1151207)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026
+ 120398/68172100220007114003.pdf\n審計部及所屬116年度施政計畫
+ 及收支預算案報告(含附表)：https://ppg.ly.gov.tw/ppg/SittingAtt
+ achment/download/2026120398/03112106008221034004.pdf\n1151207-列席116會
+ 期財委會一般性補助款預算報告：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026120398/86021028010302980002.pdf\n審計部_11-
+ 6-8財委會_答復賴士葆委員(函加附件)：https://ppg.ly.gov.tw/p
+ pg/SittingAttachment/download/2026120398/62500121204100625002.pdf\n審計
+ 部_11-6-8財委會_答復洪孟楷委員(函加附件)：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026120398/25051532021000216003.pdf\n
+ 審計部_11-6-8財委會_答復郭國文委員1(函加附件)：https://p
+ pg.ly.gov.tw/ppg/SittingAttachment/download/2026120398/1005051062103225400
+ 4.pdf\n審計部_11-6-8財委會_答復郭國文委員2(函加附件)：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026120398/202010228530
+ 01651005.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法
+ 院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120280-2026-12-07@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261207T133000
 DTEND;TZID=Asia/Taipei:20261207T143000
 SUMMARY:朝野黨團協商：一、協商(一)本院內政委員會報告
@@ -5064,7 +5383,7 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/12/07 13:30-14:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120289-2026-12-07@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261207T140000
 DTEND;TZID=Asia/Taipei:20261207T173000
 SUMMARY:教育及文化委員會第11次全體委員會議
@@ -5106,7 +5425,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/07 14:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120279-2026-12-08@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261208T090000
 DTEND;TZID=Asia/Taipei:20261208T180000
 SUMMARY:院會 第9次會議
@@ -5124,7 +5443,7 @@ DESCRIPTION:時間：115/12/08 09:00-18:00\n\n會議事由：\n對行政院
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120302-2026-12-08@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261208T120000
 DTEND;TZID=Asia/Taipei:20261208T140000
 SUMMARY:程序委員會第7次會議
@@ -5137,7 +5456,7 @@ DESCRIPTION:召集人：沈發惠委員\n時間：115/12/08 12:00-14:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120282-2026-12-08@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261208T140000
 DTEND;TZID=Asia/Taipei:20261208T143000
 SUMMARY:朝野黨團協商：本院台灣民眾黨黨團擬具「預算法
@@ -5154,7 +5473,7 @@ DESCRIPTION:召集人：洪毓祥委員\n時間：115/12/08 14:00-14:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120284-2026-12-08@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261208T143000
 DTEND;TZID=Asia/Taipei:20261208T150000
 SUMMARY:朝野黨團協商：本院台灣民眾黨黨團，提案要求行
@@ -5174,7 +5493,7 @@ DESCRIPTION:召集人：洪毓祥委員\n時間：115/12/08 14:30-15:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120286-2026-12-08@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261208T150000
 DTEND;TZID=Asia/Taipei:20261208T160000
 SUMMARY:朝野黨團協商：本院台灣民眾黨黨團擬具「法院組
@@ -5190,7 +5509,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/08 15:00-16:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120290-2026-12-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:教育及文化委員會第12次全體委員會議
@@ -5216,7 +5535,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120305-2026-12-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:交通委員會第9次全體委員會議
@@ -5233,7 +5552,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/12/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120308-2026-12-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:經濟委員會第10次全體委員會議
@@ -5255,7 +5574,7 @@ DESCRIPTION:召集人：鄭正鈐委員\n時間：115/12/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120310-2026-12-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:內政委員會「新住民公共服務平權：長照資格與公
@@ -5288,7 +5607,7 @@ DESCRIPTION:召集人：廖先翔【張智倫代理】委員\n時間：115/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120396-2026-12-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:社會福利及衛生環境委員會第9次全體委員會議
@@ -5351,7 +5670,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/12/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120399-2026-12-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:財政委員會第9次全體委員會議
@@ -5374,7 +5693,7 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/12/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120414-2026-12-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:司法及法制委員會第9次全體委員會議
@@ -5438,7 +5757,7 @@ DESCRIPTION:召集人：張雅琳委員\n時間：115/12/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120419-2026-12-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:外交及國防委員會第16次全體委員會議【含秘密會
@@ -5458,7 +5777,7 @@ DESCRIPTION:召集人：徐巧芯委員\n時間：115/12/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120291-2026-12-10@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261210T090000
 DTEND;TZID=Asia/Taipei:20261210T173000
 SUMMARY:教育及文化委員會第12次全體委員會議
@@ -5484,7 +5803,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/10 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120301-2026-12-10@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261210T090000
 DTEND;TZID=Asia/Taipei:20261210T173000
 SUMMARY:財政委員會第9次全體委員會議
@@ -5505,7 +5824,7 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/12/10 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120304-2026-12-10@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261210T090000
 DTEND;TZID=Asia/Taipei:20261210T173000
 SUMMARY:交通委員會第9次全體委員會議
@@ -5522,7 +5841,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/12/10 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120309-2026-12-10@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261210T090000
 DTEND;TZID=Asia/Taipei:20261210T173000
 SUMMARY:經濟委員會第10次全體委員會議
@@ -5542,7 +5861,7 @@ DESCRIPTION:召集人：鄭正鈐委員\n時間：115/12/10 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120395-2026-12-10@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261210T090000
 DTEND;TZID=Asia/Taipei:20261210T173000
 SUMMARY:社會福利及衛生環境委員會第9次全體委員會議
@@ -5602,7 +5921,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/12/10 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120415-2026-12-10@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261210T090000
 DTEND;TZID=Asia/Taipei:20261210T173000
 SUMMARY:司法及法制委員會第9次全體委員會議
@@ -5636,7 +5955,7 @@ DESCRIPTION:召集人：張雅琳委員\n時間：115/12/10 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120418-2026-12-10@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261210T090000
 DTEND;TZID=Asia/Taipei:20261210T173000
 SUMMARY:外交及國防委員會第16次全體委員會議【含秘密會
@@ -5654,7 +5973,7 @@ DESCRIPTION:召集人：徐巧芯委員\n時間：115/12/10 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120921-2026-12-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261211T090000
 DTEND;TZID=Asia/Taipei:20261211T180000
 SUMMARY:院會 第10次會議
@@ -5672,7 +5991,7 @@ DESCRIPTION:時間：115/12/11 09:00-18:00\n\n會議事由：\n一、對行
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120922-2026-12-14@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T130000
 SUMMARY:社會福利及衛生環境委員會公聽會
@@ -5700,7 +6019,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/14 09:00-13:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120929-2026-12-14@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:財政委員會第10次全體委員會議
@@ -5719,7 +6038,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121034-2026-12-14@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:經濟委員會
@@ -5732,7 +6051,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121040-2026-12-14@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:交通委員會第10次全體委員會議
@@ -5760,7 +6079,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121144-2026-12-14@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:考察活動
@@ -5774,7 +6093,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121145-2026-12-14@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:教育及文化委員會第13次全體委員會議
@@ -5799,7 +6118,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121151-2026-12-14@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:高雄地區考察
@@ -5813,7 +6132,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121158-2026-12-14@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:外交及國防委員會第17次全體委員會議【含秘密會
@@ -5834,7 +6153,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120921-2026-12-15@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261215T090000
 DTEND;TZID=Asia/Taipei:20261215T180000
 SUMMARY:院會 第10次會議
@@ -5852,7 +6171,7 @@ DESCRIPTION:時間：115/12/15 09:00-18:00\n\n會議事由：\n一、對行
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121043-2026-12-15@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261215T120000
 DTEND;TZID=Asia/Taipei:20261215T140000
 SUMMARY:程序委員會第8次會議
@@ -5865,7 +6184,7 @@ DESCRIPTION:召集人：葛如鈞委員\n時間：115/12/15 12:00-14:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120925-2026-12-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:社會福利及衛生環境委員會第10次全體委員會議
@@ -5886,7 +6205,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120930-2026-12-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:財政委員會第10次全體委員會議
@@ -5901,12 +6220,14 @@ DESCRIPTION:召集人：林德福委員\n時間：115/12/16 09:00-17:30\n\n
  止時間：12月21日（一）下午2時】\n【12月14日及16日兩天
  一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026120930/
  details?meetingDate=115/12/16\n會議影片：https://ivod.ly.gov.tw/Deman
- d/Meetvod?Meet=00701252594263162627\n\n資料來源：LYAPI（OpenFun）
- ，CC-BY-4.0；以立法院官方公告為準。
+ d/Meetvod?Meet=00701252594263162627\n116年度總預算案賦稅署、國
+ 稅局及土地銀行預算編列報告：https://ppg.ly.gov.tw/ppg/Sittin
+ gAttachment/download/2026120930/21300521200160372002.pdf\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121031-2026-12-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:經濟委員會第11次全體委員會議
@@ -5937,21 +6258,26 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/16 09:00-17:30\n\n
  ingAttachment/download/2026121031/PPGB60500_4200_21066_1151210_0001.pdf\n
  開會通知單(更新)_11-6公聽會(中小企業發展條例修正草案
  )：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026121031/PPGB60
- 500_4200_21066_1151214_0002.pdf\n【國家科學及技術委員會】中
+ 500_4200_21066_1151214_0002.pdf\n【經濟部】中小企業發展條例
+ 修正草案書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
+ nload/2026121031/PPGB60500_4200_21066_1151216_0007.pdf\n【行政院公共
+ 工程委員會】中小企業發展條例修正草案書面報告：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026121031/PPGB60500_4200_
+ 21066_1151216_0008.pdf\n【國家科學及技術委員會】中小企業
+ 發展條例修正草案書面報告：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026121031/62615701544613122002.pdf\n【農業部】中
  小企業發展條例修正草案書面報告：https://ppg.ly.gov.tw/ppg/
- SittingAttachment/download/2026121031/62615701544613122002.pdf\n【農業
- 部】中小企業發展條例修正草案書面報告：https://ppg.ly.go
- v.tw/ppg/SittingAttachment/download/2026121031/15305026661002012002.pdf\n
- 【國家發展委員會】中小企業發展條例修正草案書面報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026121031/0852
- 5620151661025002.pdf\n【財政部】中小企業發展條例修正草案
- 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202612
- 1031/71116522100101023002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY
- -4.0；以立法院官方公告為準。
+ SittingAttachment/download/2026121031/15305026661002012002.pdf\n【國家
+ 發展委員會】中小企業發展條例修正草案書面報告：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026121031/085256201516610
+ 25002.pdf\n【財政部】中小企業發展條例修正草案書面報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026121031/7111652
+ 2100101023002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
+ 立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121039-2026-12-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:交通委員會第10次全體委員會議
@@ -5979,7 +6305,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/12/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121041-2026-12-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:司法及法制、教育及文化委員會第1次聯席會議
@@ -6021,12 +6347,21 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/16 09:00-17:30\n\n
  ttings/2026121041/details?meetingDate=115/12/16\n會議影片：https://iv
  od.ly.gov.tw/Demand/Meetvod?Meet=00331754540564381968\n11-6-司教1開會
  通知單及議事日程：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
- nload/2026121041/PPGB60500_4300_21074_1151211_0001.pdf\n\n資料來源：L
- YAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ nload/2026121041/PPGB60500_4300_21074_1151211_0001.pdf\n1151216教育部
+ 書面報告_教師待遇條例：https://ppg.ly.gov.tw/ppg/SittingAttachm
+ ent/download/2026121041/01037611290070522002.pdf\n1151216教育部口頭
+ 報告_教師待遇條例：https://ppg.ly.gov.tw/ppg/SittingAttachment/do
+ wnload/2026121041/17268520016021350003.pdf\n1151216銓敘部書面報告_
+ 教師待遇條例部分條文修正草案：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026121041/11931150600012272004.pdf\n1151216法務
+ 部書面報告-教師待遇條例條文修正草案：https://ppg.ly.gov.
+ tw/ppg/SittingAttachment/download/2026121041/12221100002560500002.pdf\n\n
+ 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121147-2026-12-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:★教育及文化委員會第14次全體委員會議
@@ -6046,7 +6381,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/12/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121160-2026-12-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:外交及國防委員會第17次全體委員會議【含秘密會
@@ -6064,12 +6399,14 @@ DESCRIPTION:召集人：王義川委員\n時間：115/12/16 09:00-17:30\n\n
  .tw/ppg/sittings/2026121160/details?meetingDate=115/12/16\n會議影片：
  https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00444551274043869153\n1151216
  國安局116預算報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/dow
- nload/2026121160/76250061250200011002.pdf\n\n資料來源：LYAPI（OpenFu
- n），CC-BY-4.0；以立法院官方公告為準。
+ nload/2026121160/76250061250200011002.pdf\n1216國防部書面報告：htt
+ ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026121160/2910652101625
+ 0070002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法
+ 院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121464-2026-12-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:內政委員會第10次全體委員會議
@@ -6116,28 +6453,27 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/12/16 09:00-17:30\n\n
  」案。二十九、審查委員李坤城等18人擬具「災害防救法
  部分條文修正草案」\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sitti
  ngs/2026121464/details?meetingDate=115/12/16\n會議影片：https://ivod.
- ly.gov.tw/Demand/Meetvod?Meet=00685466376155841628\n\n資料來源：LYAPI
- （OpenFun），CC-BY-4.0；以立法院官方公告為準。
-END:VEVENT
-BEGIN:VEVENT
-UID:2026121465-2026-12-16@ly-calendar
-DTSTAMP:20261215T115955Z
-DTSTART;TZID=Asia/Taipei:20261216T150000
-DTEND;TZID=Asia/Taipei:20261216T150000
-SUMMARY:黨團協商：研商「中華民國115年度中央政府總預算
- 案附屬單位預算及綜計表－營業及非營業部分」
-LOCATION:紅樓302會議室
-DESCRIPTION:召集人：韓院長國瑜\n時間：115/12/16 15:00\n\n會議
- 事由：\n研商「中華民國115年度中央政府總預算案附屬單
- 位預算及綜計表－營業及非營業部分」案。\n\n詳細頁：h
- ttps://ppg.ly.gov.tw/ppg/sittings/2026121465/details?meetingDate=115/12/16
- \n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00431812627089
- 146234\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
- 方公告為準。
+ ly.gov.tw/Demand/Meetvod?Meet=00685466376155841628\n經濟部1151216(立
+ 法院書面報告)審查災害防救法(核定版)：https://ppg.ly.gov.t
+ w/ppg/SittingAttachment/download/2026121464/PPGB60500_4000_20959_1151215_0
+ 004.pdf\n原民會-內政委員會-災害防救法書面報告：https://p
+ pg.ly.gov.tw/ppg/SittingAttachment/download/2026121464/0240616316602012000
+ 2.pdf\n1151216內政委員會書面報告-個資會籌備處：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026121464/45012163762022106002.
+ pdf\n銓敘部書面報告-1151216：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026121464/12605241510520010002.pdf\n環境部化學物質
+ 管理署書面報告-1151216審查災防法修正條文：https://ppg.ly.
+ gov.tw/ppg/SittingAttachment/download/2026121464/05210671120002276002.pdf\
+ n1151216_主計總處_「災害防救法部分條文修正草案」書面
+ 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026121464/6
+ 1068243672226115002.pdf\n1151216交通部報告：https://ppg.ly.gov.tw/pp
+ g/SittingAttachment/download/2026121464/10705001220115296002.pdf\n\n資料
+ 來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準
+ 。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120720-2026-12-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T120000
 SUMMARY:財政委員會第1次公聽會
@@ -6150,7 +6486,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/12/17 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120924-2026-12-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T173000
 SUMMARY:社會福利及衛生環境委員會第10次全體委員會議
@@ -6171,7 +6507,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/17 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121035-2026-12-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T173000
 SUMMARY:經濟委員會第11次全體委員會議
@@ -6206,7 +6542,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/17 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121038-2026-12-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T173000
 SUMMARY:交通委員會第10次全體委員會議
@@ -6234,7 +6570,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/12/17 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121042-2026-12-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T173000
 SUMMARY:司法及法制委員會第10次全體委員會議
@@ -6260,7 +6596,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/17 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121148-2026-12-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T173000
 SUMMARY:★教育及文化委員會第14次全體委員會議
@@ -6286,7 +6622,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/12/17 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121159-2026-12-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T173000
 SUMMARY:外交及國防委員會第17次全體委員會議【含秘密會
@@ -6308,7 +6644,7 @@ DESCRIPTION:召集人：王義川委員\n時間：115/12/17 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121463-2026-12-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T173000
 SUMMARY:內政委員會第10次全體委員會議
@@ -6360,7 +6696,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/12/17 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121465-2026-12-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261217T134500
 DTEND;TZID=Asia/Taipei:20261217T134500
 SUMMARY:黨團協商：研商「中華民國115年度中央政府總預算
@@ -6370,12 +6706,13 @@ DESCRIPTION:召集人：韓院長國瑜\n時間：115/12/17 13:45\n\n會議
  事由：\n研商「中華民國115年度中央政府總預算案附屬單
  位預算及綜計表－營業及非營業部分」案。\n\n詳細頁：h
  ttps://ppg.ly.gov.tw/ppg/sittings/2026121465/details?meetingDate=115/12/17
- \n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
- 告為準。
+ \n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00431812627089
+ 146234\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121568-2026-12-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261221T090000
 DTEND;TZID=Asia/Taipei:20261221T173000
 SUMMARY:司法及法制委員會第11次全體委員會議
@@ -6394,7 +6731,7 @@ DESCRIPTION:召集人：張雅琳委員\n時間：115/12/21 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121569-2026-12-23@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261223T090000
 DTEND;TZID=Asia/Taipei:20261223T173000
 SUMMARY:司法及法制委員會第11次全體委員會議
@@ -6411,7 +6748,7 @@ DESCRIPTION:召集人：張雅琳委員\n時間：115/12/23 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121570-2026-12-24@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261224T090000
 DTEND;TZID=Asia/Taipei:20261224T173000
 SUMMARY:司法及法制委員會第11次全體委員會議

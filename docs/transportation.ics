@@ -17,7 +17,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026101527-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T090000
 DTEND;TZID=Asia/Taipei:20261019T173000
 SUMMARY:★1.袁被提名人秀慧-立法院交通、教育及文化委員
@@ -39,7 +39,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101653-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T090000
 DTEND;TZID=Asia/Taipei:20261019T173000
 SUMMARY:★2.蕭被提名人蘋-立法院交通、教育及文化委員會
@@ -61,7 +61,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101655-2026-10-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261019T090000
 DTEND;TZID=Asia/Taipei:20261019T173000
 SUMMARY:★3.王被提名人怡惠-立法院交通、教育及文化委員
@@ -83,7 +83,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101526-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:★4.游被提名人家牧-立法院交通、教育及文化委員
@@ -105,7 +105,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/21 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101656-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:★5.張被提名人春炎-立法院交通、教育及文化委員
@@ -127,7 +127,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/21 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101660-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:★6.張被提名人克豪-立法院交通、教育及文化委員
@@ -149,7 +149,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/21 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101661-2026-10-21@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:★7.陳被提名人春木-立法院交通、教育及文化委員
@@ -171,7 +171,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/21 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101525-2026-10-22@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261022T090000
 DTEND;TZID=Asia/Taipei:20261022T173000
 SUMMARY:★交通、教育及文化委員會第1次聯席會議
@@ -192,7 +192,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/10/22 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102296-2026-10-28@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:交通委員會第3次全體委員會議
@@ -212,23 +212,30 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/10/28 09:00-17:30\n\n
  案截止收件時間：11月13日中午12時】\n\n詳細頁：https://pp
  g.ly.gov.tw/ppg/sittings/2026102296/details?meetingDate=115/10/28\n會議
  影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00914910953863417379\n
- 1151028警政署專題報告-因應酒(毒)駕沒...：https://ppg.ly.gov.
- tw/ppg/SittingAttachment/download/2026102296/PPGB60500_2400_21091_1151027_
- 0003.pdf\n運安會業務報告1151012(核定)V3：https://ppg.ly.gov.tw/p
- pg/SittingAttachment/download/2026102296/20017202703060021002.pdf\n國防
- 部專案報告-1151028：https://ppg.ly.gov.tw/ppg/SittingAttachment/down
- load/2026102296/25769021081434112002.pdf\n1151028交通部報告(松山機
- 場)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/011
- 38261276140712002.pdf\n1151028交通部報告(毒駕沒入車輛及微電
- 車)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/147
- 07131062119227003.pdf\n1151027法務部出席交通委員會專報：https
- ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/862108006720021
- 62002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院
- 官方公告為準。
+ 公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/co
+ mmunique1/final/pdf/115/83/LCIDC01_1158301_00006.pdf\n公報紀錄DOC：ht
+ tps://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\83\\LCIDC01_11583
+ 01_00007.doc\n1151028警政署專題報告-因應酒(毒)駕沒...：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/PPGB60500_2400_
+ 21091_1151027_0003.pdf\n運安會業務報告1151012(核定)V3：https://p
+ pg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/2001720270306002100
+ 2.pdf\n國防部專案報告-1151028：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026102296/25769021081434112002.pdf\n1151028交通部報
+ 告(松山機場)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026102296/01138261276140712002.pdf\n1151028交通部報告(毒駕沒入車
+ 輛及微電車)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20
+ 26102296/14707131062119227003.pdf\n1151027法務部出席交通委員會
+ 專報：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102296/8
+ 6210800672002162002.pdf\n1151028-交通-11-6-3-何委員欣純-書面質
+ 詢-內政部：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261
+ 02296/80620002012051241002.pdf\n1151028-交通-11-6-3-傅委員崐萁-書
+ 面質詢-內政部：https://ppg.ly.gov.tw/ppg/SittingAttachment/download
+ /2026102296/20122661005231005002.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102917-2026-11-04@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
@@ -241,34 +248,52 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/11/04 09:00-17:30\n\n
  算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
  日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
  26102917/details?meetingDate=115/11/04\n會議影片：https://ivod.ly.gov
- .tw/Demand/Meetvod?Meet=00001404159775404394\n11-6財七會聯席(115追
- 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
- tingAttachment/download/2026102917/PPGB60500_2100_20977_1151029_0001.pdf\n
- 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
- /SittingAttachment/download/2026102917/02316110540263000002.pdf\n1104財
- 政聯席-115年度追加預算案報告-農業部-完整：https://ppg.ly
- .gov.tw/ppg/SittingAttachment/download/2026102917/00101210620061126002.pdf
- \n11511041105內政部財政委員會與各委員會聯席書面報告：h
- ttps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/20006420225
- 811100002.pdf\n115年追加預算報告：https://ppg.ly.gov.tw/ppg/Sittin
- gAttachment/download/2026102917/08016902006001221002.pdf\n1151104_人事
- 總處_115年度調整軍公教人員待遇準備報告：https://ppg.ly.g
- ov.tw/ppg/SittingAttachment/download/2026102917/00017253615392504002.pdf\n
- 115年度追加預算書面報告-經濟部：https://ppg.ly.gov.tw/ppg/Si
- ttingAttachment/download/2026102917/00701029610031021002.pdf\n115年度追
- 加預算案-核安會書面報告：https://ppg.ly.gov.tw/ppg/SittingAtta
- chment/download/2026102917/16200100619030062003.pdf\n1151104財政-115年
- 度追加預算書面報告書面報告(衛福部)：https://ppg.ly.gov.tw
- /ppg/SittingAttachment/download/2026102917/03100001186207122002.pdf\n11511
- 04交通部報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
- 026102917/72060011300126231002.pdf\n115年度中央政府總預算追加
- 預算案編列情形報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
- download/2026102917/72070340162012310003.pdf\n\n資料來源：LYAPI（Ope
- nFun），CC-BY-4.0；以立法院官方公告為準。
+ .tw/Demand/Meetvod?Meet=00001404159775404394\n公報紀錄：https://ppg.l
+ y.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/87/L
+ CIDC01_1158703_00001.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/down
+ load/communique1\\work\\115\\87\\LCIDC01_1158703_00002.doc\n11-6財七會
+ 聯席(115追加)第01次開會通知單及議事日程：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026102917/PPGB60500_2100_20977_11510
+ 29_0001.pdf\n教育部_115年度追加預算案書面報告：https://ppg.
+ ly.gov.tw/ppg/SittingAttachment/download/2026102917/02316110540263000002.p
+ df\n1104財政聯席-115年度追加預算案報告-農業部-完整：htt
+ ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/0010121062006
+ 1126002.pdf\n11511041105內政部財政委員會與各委員會聯席書
+ 面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610291
+ 7/20006420225811100002.pdf\n115年追加預算報告：https://ppg.ly.gov.
+ tw/ppg/SittingAttachment/download/2026102917/08016902006001221002.pdf\n115
+ 1104_人事總處_115年度調整軍公教人員待遇準備報告：https
+ ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/000172536153925
+ 04002.pdf\n115年度追加預算書面報告-經濟部：https://ppg.ly.go
+ v.tw/ppg/SittingAttachment/download/2026102917/00701029610031021002.pdf\n1
+ 15年度追加預算案-核安會書面報告：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026102917/16200100619030062003.pdf\n1151104財
+ 政-115年度追加預算書面報告書面報告(衛福部)：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026102917/03100001186207122002.
+ pdf\n1151104交通部報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026102917/72060011300126231002.pdf\n115年度中央政府總預
+ 算追加預算案編列情形報告：https://ppg.ly.gov.tw/ppg/SittingAt
+ tachment/download/2026102917/72070340162012310003.pdf\n立法院財政委
+ 員會第1次聯席會議書面答復(抄件)：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026102917/00218603100011205002.pdf\n財政部1
+ 15年11月10日台財庫字第11503758570號函及其附件：https://ppg.
+ ly.gov.tw/ppg/SittingAttachment/download/2026102917/10100612012067164002.p
+ df\n財政部115年11月10日台財庫字第11503758710號函及其附件
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102917/6011002
+ 1210607001003.pdf\n財政部115年11月11日台財庫字第11503758630號
+ 函及其附件：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6102917/00036112106100072002.pdf\n1151104-財政等7委員會聯席會議-
+ 徐富癸委員-口頭質詢-內政部：https://ppg.ly.gov.tw/ppg/Sitting
+ Attachment/download/2026102917/12119280010601121002.pdf\n財政部115年11
+ 月18日台財庫字第11503763050號函：https://ppg.ly.gov.tw/ppg/Sitti
+ ngAttachment/download/2026102917/10016072041210702002.pdf\n財政部115年
+ 12月1日台財庫字第11503769560號函：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026102917/12960020230011202002.pdf\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103032-2026-11-04@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:★交通委員會第4次全體委員會議
@@ -308,34 +333,37 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/04 09:00-17:30\n\n
  各案如經院會復議，則不予處理】\n【11月4日及5日二天
  一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026103032/
  details?meetingDate=115/11/04\n會議影片：https://ivod.ly.gov.tw/Deman
- d/Meetvod?Meet=00961150503891393697\n1151104通傳會-新增通過決議
- 第1項解凍報告(奉核版)：https://ppg.ly.gov.tw/ppg/SittingAttachme
- nt/download/2026103032/18274661210100723002.pdf\n1151104-1交通部業務
- 報告(口頭)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026
- 103032/25219152300128619002.pdf\n1151104-2交通部業務概況報告(書
- 面)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/202
- 61305111253116003.pdf\n1151104-3交通部116年度施政計畫及預算編
- 列口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
- 6103032/03221268211335015004.pdf\n1151104-4交通部氣象署116年預算
- 案口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
- 6103032/52173020546317211005.pdf\n1151104-5交通部觀光署116年預算
- 口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
- 3032/03502112551151462006.pdf\n1151104-6運研所116年度預算口頭報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/5261
- 5171308720214007.pdf\n1151104-7交通部公路局116年度預算口頭報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/5282
- 3154611420021008.pdf\n1151104-8航港局116年度預算口頭報告：http
- s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/10325502123511
- 365009.pdf\n1151104-9港務公司116年度營業預算口頭報告：https
- ://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/351063210221550
- 61010.pdf\n1151104-10高速公路局116年度國道基金預算口頭報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026103032/2302
- 6601151582512011.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
- 以立法院官方公告為準。
+ d/Meetvod?Meet=00961150503891393697\n公報紀錄：https://ppg.ly.gov.tw/
+ ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/86/LCIDC01_11
+ 58604_00002.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/comm
+ unique1\\work\\115\\86\\LCIDC01_1158604_00003.doc\n1151104通傳會-新增
+ 通過決議第1項解凍報告(奉核版)：https://ppg.ly.gov.tw/ppg/Sit
+ tingAttachment/download/2026103032/18274661210100723002.pdf\n1151104-1交
+ 通部業務報告(口頭)：https://ppg.ly.gov.tw/ppg/SittingAttachment/d
+ ownload/2026103032/25219152300128619002.pdf\n1151104-2交通部業務概
+ 況報告(書面)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026103032/20261305111253116003.pdf\n1151104-3交通部116年度施政計
+ 畫及預算編列口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026103032/03221268211335015004.pdf\n1151104-4交通部氣象
+ 署116年預算案口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026103032/52173020546317211005.pdf\n1151104-5交通部觀光
+ 署116年預算口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026103032/03502112551151462006.pdf\n1151104-6運研所116年度
+ 預算口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026103032/52615171308720214007.pdf\n1151104-7交通部公路局116年度
+ 預算口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026103032/52823154611420021008.pdf\n1151104-8航港局116年度預算口
+ 頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610303
+ 2/10325502123511365009.pdf\n1151104-9港務公司116年度營業預算口
+ 頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610303
+ 2/35106321022155061010.pdf\n1151104-10高速公路局116年度國道基金
+ 預算口頭報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026103032/23026601151582512011.pdf\n\n資料來源：LYAPI（OpenFun）
+ ，CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102918-2026-11-05@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
@@ -348,25 +376,29 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/05 09:00-17:30\n\n
  算提案截止時間：11月4日（三）下午2時】\n【11月4日及5
  日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
  26102918/details?meetingDate=115/11/05\n會議影片：https://ivod.ly.gov
- .tw/Demand/Meetvod?Meet=00564856889143193879\n11-6財七會聯席(115追
- 加)第01次開會通知單及議事日程：https://ppg.ly.gov.tw/ppg/Sit
- tingAttachment/download/2026102918/PPGB60500_2100_20977_1151029_0001.pdf\n
- 教育部_115年度追加預算案書面報告：https://ppg.ly.gov.tw/ppg
- /SittingAttachment/download/2026102918/6013209016210020002.pdf\n1151104財
- 政-115年度追加預算書面報告書面報告(衛福部)：https://ppg
- .ly.gov.tw/ppg/SittingAttachment/download/2026102918/20201110100360522002.
- pdf\n115年度中央政府總預算追加預算案口頭報告-原民會
- ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0696412
- 011120030002.pdf\n海洋委員會主管115年度追加預算案書面報
- 告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/0320
- 6101004295106002.pdf\n1151104財委會115年度中央政府總預算追加
- 預算案財源籌措情形報告：https://ppg.ly.gov.tw/ppg/SittingAttac
- hment/download/2026102918/80005006101211326002.pdf\n\n資料來源：LYAPI
- （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ .tw/Demand/Meetvod?Meet=00564856889143193879\n公報紀錄：https://ppg.l
+ y.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/87/L
+ CIDC01_1158703_00002.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/down
+ load/communique1\\work\\115\\87\\LCIDC01_1158703_00003.doc\n11-6財七會
+ 聯席(115追加)第01次開會通知單及議事日程：https://ppg.ly.g
+ ov.tw/ppg/SittingAttachment/download/2026102918/PPGB60500_2100_20977_11510
+ 29_0001.pdf\n教育部_115年度追加預算案書面報告：https://ppg.
+ ly.gov.tw/ppg/SittingAttachment/download/2026102918/6013209016210020002.pd
+ f\n1151104財政-115年度追加預算書面報告書面報告(衛福部)
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102918/2020111
+ 0100360522002.pdf\n115年度中央政府總預算追加預算案口頭報
+ 告-原民會：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261
+ 02918/0696412011120030002.pdf\n海洋委員會主管115年度追加預算
+ 案書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6102918/03206101004295106002.pdf\n1151104財委會115年度中央政府總
+ 預算追加預算案財源籌措情形報告：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026102918/80005006101211326002.pdf\n\n資料
+ 來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準
+ 。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103031-2026-11-05@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:★交通委員會第4次全體委員會議
@@ -435,7 +467,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/05 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110556-2026-11-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261109T090000
 DTEND;TZID=Asia/Taipei:20261109T173000
 SUMMARY:★交通委員會第5次全體委員會議
@@ -458,7 +490,24 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/11/09 09:00-17:30\n\n
  及資通安全署預算提案截止收件時間：12月4日(五)中午12
  時】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026110556/detail
  s?meetingDate=115/11/09\n會議影片：https://ivod.ly.gov.tw/Demand/Meet
- vod?Meet=00628187842299961235\n11-6立法院業務概況報告_通傳會
+ vod?Meet=00628187842299961235\n公報紀錄：https://ppg.ly.gov.tw/ppg/Si
+ ttingCommitteesInfo/download/communique1/final/pdf/115/88/LCIDC01_1158801_
+ 00002.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique
+ 1\\work\\115\\88\\LCIDC01_1158801_00003.doc\n待委員會議組成後審
+ 議案件清冊V4：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026110556/PPGB60500_2400_99999_1151116_0007.pdf\n游顥委員口頭或書
+ 面質詢附件v2：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
+ 026110556/64130720221126141002.pdf\nNCC-許委員智傑口頭質詢回復
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110556/8220000
+ 1655210314002.pdf\n口頭質詢答覆資料-通傳會_許委員智傑：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110556/002206520013
+ 51130003.pdf\n通傳會回復傅委員崐萁1151109書面質詢_函：http
+ s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110556/00101203620522
+ 610002.pdf\n通傳會回復傅委員崐萁1151109書面質詢_答覆資料
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110556/0206000
+ 1861522310003.pdf\n通傳會11551051310函復蔡委員春綢書面質詢
+ 答覆資料：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 0556/60200111045210420002.pdf\n11-6立法院業務概況報告_通傳會
  ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026110556/5010212
  0631521646002.pdf\n1151106_數發部主管115年度單位預算案解凍
  報告(12案)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261
@@ -471,7 +520,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/11/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110682-2026-11-11@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:交通委員會第6次全體委員會議
@@ -510,7 +559,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/11/11 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110681-2026-11-12@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:交通委員會第6次全體委員會議
@@ -550,7 +599,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/11/12 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111219-2026-11-18@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:★交通委員會第7次全體委員會議
@@ -570,18 +619,26 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/18 09:00-17:30\n\n
  業署預算提案截止收件時間：12月21日下午5時】\n【11月18
  日及19日二天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sit
  tings/2026111219/details?meetingDate=115/11/18\n會議影片：https://ivo
- d.ly.gov.tw/Demand/Meetvod?Meet=00172781583789566776\n116年度施政計
- 畫及收支預算報告(書面報告)-送印版：https://ppg.ly.gov.tw/p
- pg/SittingAttachment/download/2026111219/70810201467141020002.pdf\n工程
- 會-1151118業務報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/down
- load/2026111219/11626041712382428002.pdf\n工程會-116年預算案報告
- ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026111219/0218711
- 4146968292003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
- 立法院官方公告為準。
+ d.ly.gov.tw/Demand/Meetvod?Meet=00172781583789566776\n公報紀錄：https
+ ://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/
+ 115/91/LCIDC01_1159101_00009.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/
+ ppg/download/communique1\\work\\115\\91\\LCIDC01_1159101_00009.doc\n116年
+ 度施政計畫及收支預算報告(書面報告)-送印版：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026111219/70810201467141020002.
+ pdf\n工程會-1151118業務報告：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026111219/11626041712382428002.pdf\n工程會-116年預
+ 算案報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 1219/02187114146968292003.pdf\n王安祥委員口頭質詢：https://ppg.l
+ y.gov.tw/ppg/SittingAttachment/download/2026111219/11026860090220012002.pd
+ f\n發文抄本：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202
+ 6111219/20269106220010560003.pdf\n1150500554工程會函復傅委員崐萁
+ 書面質詢：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202611
+ 1219/60107291002235122002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY
+ -4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111218-2026-11-19@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261119T090000
 DTEND;TZID=Asia/Taipei:20261119T173000
 SUMMARY:★交通委員會第7次全體委員會議
@@ -615,7 +672,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112771-2026-11-30@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261130T090000
 DTEND;TZID=Asia/Taipei:20261130T173000
 SUMMARY:交通委員會第8次全體委員會議
@@ -635,7 +692,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/11/30 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112770-2026-12-02@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261202T090000
 DTEND;TZID=Asia/Taipei:20261202T173000
 SUMMARY:交通委員會第8次全體委員會議
@@ -659,7 +716,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/12/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026112769-2026-12-03@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261203T090000
 DTEND;TZID=Asia/Taipei:20261203T173000
 SUMMARY:交通委員會第8次全體委員會議
@@ -683,7 +740,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/12/03 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120306-2026-12-07@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261207T090000
 DTEND;TZID=Asia/Taipei:20261207T173000
 SUMMARY:交通委員會第9次全體委員會議
@@ -699,7 +756,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/12/07 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120305-2026-12-09@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:交通委員會第9次全體委員會議
@@ -716,7 +773,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/12/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120304-2026-12-10@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261210T090000
 DTEND;TZID=Asia/Taipei:20261210T173000
 SUMMARY:交通委員會第9次全體委員會議
@@ -733,7 +790,7 @@ DESCRIPTION:召集人：邱若華委員\n時間：115/12/10 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121040-2026-12-14@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:交通委員會第10次全體委員會議
@@ -761,7 +818,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121039-2026-12-16@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:交通委員會第10次全體委員會議
@@ -789,7 +846,7 @@ DESCRIPTION:召集人：林俊憲委員\n時間：115/12/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121038-2026-12-17@ly-calendar
-DTSTAMP:20261215T115955Z
+DTSTAMP:20261216T013850Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T173000
 SUMMARY:交通委員會第10次全體委員會議
