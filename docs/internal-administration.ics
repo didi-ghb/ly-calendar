@@ -17,7 +17,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026101966-2026-10-21@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261021T090000
 DTEND;TZID=Asia/Taipei:20261021T173000
 SUMMARY:內政委員會第3次全體委員會議
@@ -95,7 +95,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/10/21 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026101965-2026-10-22@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261022T090000
 DTEND;TZID=Asia/Taipei:20261022T173000
 SUMMARY:內政委員會第3次全體委員會議
@@ -136,7 +136,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/10/22 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102206-2026-11-04@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:內政委員會第4次全體委員會議
@@ -170,7 +170,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/04 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102917-2026-11-04@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
@@ -228,7 +228,7 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/11/04 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102205-2026-11-05@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:內政委員會第4次全體委員會議
@@ -253,7 +253,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/05 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102918-2026-11-05@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
@@ -288,7 +288,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/05 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110678-2026-11-11@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:內政委員會第5次全體委員會議
@@ -324,7 +324,7 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/11/11 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110677-2026-11-12@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:內政委員會第5次全體委員會議
@@ -361,7 +361,7 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/11/12 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110566-2026-11-16@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261116T090000
 DTEND;TZID=Asia/Taipei:20261116T173000
 SUMMARY:內政委員會第6次全體委員會議
@@ -407,7 +407,7 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/11/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110690-2026-11-18@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:內政委員會第7次全體委員會議
@@ -474,7 +474,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/18 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110689-2026-11-19@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261119T090000
 DTEND;TZID=Asia/Taipei:20261119T173000
 SUMMARY:內政委員會第7次全體委員會議
@@ -509,7 +509,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/19 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111949-2026-11-30@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261130T090000
 DTEND;TZID=Asia/Taipei:20261130T173000
 SUMMARY:★內政委員會第8次全體委員會議
@@ -568,7 +568,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/11/30 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111948-2026-12-02@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261202T090000
 DTEND;TZID=Asia/Taipei:20261202T173000
 SUMMARY:★內政委員會第8次全體委員會議
@@ -603,7 +603,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/12/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120393-2026-12-07@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261207T090000
 DTEND;TZID=Asia/Taipei:20261207T173000
 SUMMARY:內政委員會第9次全體委員會議
@@ -620,7 +620,7 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/12/07 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121464-2026-12-16@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:內政委員會第10次全體委員會議
@@ -687,7 +687,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/12/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121463-2026-12-17@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T173000
 SUMMARY:內政委員會第10次全體委員會議
@@ -743,7 +743,7 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/12/17 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121789-2026-12-21@ly-calendar
-DTSTAMP:20261218T013025Z
+DTSTAMP:20261218T110520Z
 DTSTART;TZID=Asia/Taipei:20261221T090000
 DTEND;TZID=Asia/Taipei:20261221T173000
 SUMMARY:內政委員會第11次全體委員會議
@@ -753,7 +753,79 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/12/21 09:00-17:30\n\n
  」等20案及「都市更新條例」等19案，詳見議事日程。【
  僅詢答】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026121789/
  details?meetingDate=115/12/21\n會議影片：https://ivod.ly.gov.tw/Deman
- d/Meetvod?Meet=00906928327465886232\n\n資料來源：LYAPI（OpenFun）
+ d/Meetvod?Meet=00906928327465886232\n議事日程：https://ppg.ly.gov.tw/
+ ppg/SittingAttachment/download/2026121789/PPGB60500_4000_20972_1151218_000
+ 1.docx\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官
+ 方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026121792-2026-12-23@ly-calendar
+DTSTAMP:20261218T110520Z
+DTSTART;TZID=Asia/Taipei:20261223T090000
+DTEND;TZID=Asia/Taipei:20261223T173000
+SUMMARY:內政委員會第12次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：廖先翔委員\n時間：115/12/23 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查116年度中央政府總預算案關於
+ 行政院部分。二、處理115年度中央政府總預算有關原住
+ 民族委員會主管部分預算凍結書面報告案計5案。三、繼
+ 續審查116年度中央政府總預算案關於原住民族委員會、
+ 原住民族文化發展中心部分。四、繼續審查116年度中央
+ 政府總預算案關於直轄市及縣市政府一般性補助款原住
+ 民族委員會、原住民族文化發展中心部分。五、繼續審
+ 查116年度中央政府總預算案附屬單位預算非營業部分關
+ 於原住民族委員會主管作業基金—原住民族綜合發展基
+ 金。六、繼續審查原住民族委員會函送財團法人原住民
+ 族文化事業基金會及財團法人原住民族語言研究發展基
+ 金會116年度預算書案。七、原住民身分法：(一)繼續審查
+ 委員鄭天財Sra Kacaw等18人擬具「原住民身分法第二條條文
+ 修正草案」案。(二)繼續審查委員伍麗華Saidhai Tahovecahe等
+ 18人擬具「原住民身分法部分條文修正草案」案。(三)繼
+ 續審查委員郭國文等16人擬具「原住民身分法修正草案」
+ 案。(四)繼續審查委員林宜瑾等22人擬具「原住民身分法
+ 第十一條條文修正草案」案。(五)繼續審查委員高金素梅
+ 等17人擬具「原住民身分法刪除第十一條條文草案」案。
+ (六)繼續審查委員鄭天財Sra Kacaw等20人擬具「原住民身分
+ 法第七條條文修正草案」案。(七)繼續委員黃仁等19人擬
+ 具「原住民身分法第二條條文修正草案」案。(八)繼續審
+ 查委員黃仁等18人擬具「原住民身分法第七條條文修正草
+ 案」案。(九)繼續審查委員盧縣一等17人擬具「原住民身
+ 分法第四條條文修正草案」案。(十)繼續審查委員陳瑩等
+ 16人擬具「原住民身分法第五條條文修正草案」案。(十
+ 一)繼續審查委員伍麗華Saidhai Tahovecahe等18人擬具「原住
+ 民身分法第七條條文修正草案」案。(十二)審查委員林倩
+ 綺等21人擬具「原住民身分法第二條及第七條條文修正草
+ 案」案。【處理預算提案及法案】【12月23日、24日兩天
+ 一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026121792/
+ details?meetingDate=115/12/23\n會議影片：https://ivod.ly.gov.tw/Deman
+ d/Meetvod?Meet=00564506563038266022\n\n資料來源：LYAPI（OpenFun）
  ，CC-BY-4.0；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026121791-2026-12-24@ly-calendar
+DTSTAMP:20261218T110520Z
+DTSTART;TZID=Asia/Taipei:20261224T090000
+DTEND;TZID=Asia/Taipei:20261224T173000
+SUMMARY:內政委員會第12次全體委員會議
+LOCATION:紅樓202會議室
+DESCRIPTION:召集人：廖先翔委員\n時間：115/12/24 09:00-17:30\n\n
+ 會議事由：\n一、繼續審查116年度中央政府總預算案關於
+ 警政署及所屬、中央警察大學、消防署及所屬、移民署
+ 、空中勤務總隊部分。二、繼續審查116年度中央政府總
+ 預算案關於直轄市及縣市政府一般性補助款消防署及所
+ 屬、移民署、警政署及所屬部分。三、繼續審查116年度
+ 中央政府總預算案附屬單位預算非營業部分關於內政部
+ 主管特別收入基金—新住民發展基金、警察消防海巡移
+ 民空勤人員及協勤民力安全基金。四、繼續審查116年度
+ 中央政府總預算案附屬單位預算非營業部分關於內政部
+ 主管信託基金—在校學生獎學基金、誠園獎學基金、劉
+ 竹琛先生警察子女獎學基金。五、繼續審查內政部函送
+ 財團法人義勇人員安全濟助基金會、財團法人警察學術
+ 研究基金會、財團法人義勇消防人員安全濟助基金會等3
+ 家財團法人116年度預算書案。【處理預算提案】【12月23
+ 日、24日兩天一次會】\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sit
+ tings/2026121791/details?meetingDate=115/12/24\n會議影片：https://ivo
+ d.ly.gov.tw/Demand/Meetvod?Meet=00148474964083387466\n\n資料來源：LYA
+ PI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 END:VCALENDAR
