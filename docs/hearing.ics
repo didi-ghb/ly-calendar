@@ -16,59 +16,8 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026101654-2026-10-21@ly-calendar
-DTSTAMP:20261219T012905Z
-DTSTART;TZID=Asia/Taipei:20261021T090000
-DTEND;TZID=Asia/Taipei:20261021T130000
-SUMMARY:社會福利及衛生環境委員會舉行「《就業服務法》
- 第五條薪資透明化制度」公聽會
-LOCATION:群賢樓801會議室
-DESCRIPTION:召集人：王正旭委員\n時間：115/10/21 09:00-13:00\n\n
- 會議事由：\n立法院第11屆第6會期社會福利及衛生環境委
- 員會舉行「《就業服務法》第五條薪資透明化制度」公
- 聽會\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026101654/detail
- s?meetingDate=115/10/21\n會議影片：https://ivod.ly.gov.tw/Demand/Meet
- vod?Meet=00379751775147051905\n公報紀錄：https://ppg.ly.gov.tw/ppg/Si
- ttingCommitteesInfo/download/communique1/final/pdf/115/80/LCIDC01_1158001_
- 00006.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communique
- 1\\work\\115\\80\\LCIDC01_1158001_00007.doc\n開會通知單：https://ppg
- .ly.gov.tw/ppg/SittingAttachment/download/2026101654/PPGB60500_4500_21081_
- 1151021_0004.docx\n1151015薪資透明公聽會書面報告v7-Final：http
- s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101654/10280562002122
- 00002.pdf\n薪資透明公聽會書面報告-勞動部：https://ppg.ly.go
- v.tw/ppg/SittingAttachment/download/2026101654/15010221602020690003.pdf\n1
- 151021「《就業服務法》第五條薪資透明化制度」公聽會
- 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101654/P
- PGB60500_4500_20688_1151102_0005.pdf\n\n資料來源：LYAPI（OpenFun）
- ，CC-BY-4.0；以立法院官方公告為準。
-END:VEVENT
-BEGIN:VEVENT
-UID:2026101659-2026-10-21@ly-calendar
-DTSTAMP:20261219T012905Z
-DTSTART;TZID=Asia/Taipei:20261021T143000
-DTEND;TZID=Asia/Taipei:20261021T170000
-SUMMARY:第11屆修憲委員會公聽會（第5場）
-LOCATION:群賢樓9樓大禮堂
-DESCRIPTION:召集人：王安祥委員\n時間：115/10/21 14:30-17:00\n\n
- 會議事由：\n討論提綱\n一、現行修憲雙重高門檻實質凍
- 結修憲可能性之因應措施與破除僵局之可行性。\n二、從
- 比較法觀察，部分國家對於修憲之公民複決具有不同議
- 題層級化之門檻規定，我國憲政體制是否適合此種修憲
- 門檻之建置？\n三、廢除監察院後之監察職權移轉與轉銜
- 機制：（一）審計權是否應設置獨立機關，抑或其獨立
- 性應如何保全？（二）國家人權委員會是否應遵循巴黎
- 原則保留其組織、預算、人事及運作之獨立性？（三）
- 彈劾權、糾舉權、糾正權、調查權於廢除監察院後之歸
- 屬，及相關權力行使後與懲戒法庭間之權力分立與救濟
- 程序是否有應調整之處？（四）現職公務人員之移撥、
- 權益保障與銜接條款之法制設計？\n\n詳細頁：https://ppg.l
- y.gov.tw/ppg/sittings/2026101659/details?meetingDate=115/10/21\n\n資料
- 來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準
- 。
-END:VEVENT
-BEGIN:VEVENT
 UID:2026102286-2026-10-28@ly-calendar
-DTSTAMP:20261219T012905Z
+DTSTAMP:20261221T015359Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:內政委員會「都市危險及老舊建築物加速重建條例
@@ -95,7 +44,7 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/10/28 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102295-2026-10-28@ly-calendar
-DTSTAMP:20261219T012905Z
+DTSTAMP:20261221T015359Z
 DTSTART;TZID=Asia/Taipei:20261028T090000
 DTEND;TZID=Asia/Taipei:20261028T173000
 SUMMARY:教育及文化委員會公聽會
@@ -138,7 +87,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/10/28 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102285-2026-10-29@ly-calendar
-DTSTAMP:20261219T012905Z
+DTSTAMP:20261221T015359Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:司法及法制委員會公聽會
@@ -171,7 +120,7 @@ DESCRIPTION:召集人：張雅琳委員\n時間：115/10/29 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102709-2026-10-29@ly-calendar
-DTSTAMP:20261219T012905Z
+DTSTAMP:20261221T015359Z
 DTSTART;TZID=Asia/Taipei:20261029T100000
 DTEND;TZID=Asia/Taipei:20261029T120000
 SUMMARY:第11屆修憲委員會公聽會（第6場）
@@ -191,7 +140,7 @@ DESCRIPTION:召集人：莊瑞雄委員\n時間：115/10/29 10:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102815-2026-11-02@ly-calendar
-DTSTAMP:20261219T012905Z
+DTSTAMP:20261221T015359Z
 DTSTART;TZID=Asia/Taipei:20261102T140000
 DTEND;TZID=Asia/Taipei:20261102T173000
 SUMMARY:經濟委員會
@@ -204,7 +153,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/02 14:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120178-2026-12-03@ly-calendar
-DTSTAMP:20261219T012905Z
+DTSTAMP:20261221T015359Z
 DTSTART;TZID=Asia/Taipei:20261203T100000
 DTEND;TZID=Asia/Taipei:20261203T120000
 SUMMARY:第11屆修憲委員會公聽會（第7場）
@@ -220,7 +169,7 @@ DESCRIPTION:召集人：莊瑞雄委員\n時間：115/12/03 10:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120310-2026-12-09@ly-calendar
-DTSTAMP:20261219T012905Z
+DTSTAMP:20261221T015359Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:內政委員會「新住民公共服務平權：長照資格與公
@@ -253,7 +202,7 @@ DESCRIPTION:召集人：廖先翔【張智倫代理】委員\n時間：115/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120922-2026-12-14@ly-calendar
-DTSTAMP:20261219T012905Z
+DTSTAMP:20261221T015359Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T130000
 SUMMARY:社會福利及衛生環境委員會公聽會
@@ -281,7 +230,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/14 09:00-13:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121034-2026-12-14@ly-calendar
-DTSTAMP:20261219T012905Z
+DTSTAMP:20261221T015359Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:經濟委員會
@@ -294,7 +243,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120720-2026-12-17@ly-calendar
-DTSTAMP:20261219T012905Z
+DTSTAMP:20261221T015359Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T120000
 SUMMARY:財政委員會第1次公聽會
@@ -307,7 +256,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/12/17 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121678-2026-12-21@ly-calendar
-DTSTAMP:20261219T012905Z
+DTSTAMP:20261221T015359Z
 DTSTART;TZID=Asia/Taipei:20261221T090000
 DTEND;TZID=Asia/Taipei:20261221T130000
 SUMMARY:社會福利及衛生環境委員會舉行「勞工退休金提繳
@@ -321,8 +270,15 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/12/21 09:00-13:00\n\n
  ?Meet=00171742737102820054\n勞動部「勞工退休金提繳制度及退
  休所得保障」公聽會本部說明資料：https://ppg.ly.gov.tw/ppg/
  SittingAttachment/download/2026121678/PPGB60500_4500_20688_1151218_0002.pd
- f\n開會通知單.docx：https://ppg.ly.gov.tw/ppg/SittingAttachment/down
- load/2026121678/PPGB60500_4500_21081_1151218_0003.docx\n\n資料來源：L
- YAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ f\n開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
+ 2026121678/PPGB60500_4500_21081_1151221_0007.docx\n1151221交通部報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026121678/0116960
+ 6101028202002.pdf\n1151221_主計總處_「勞退提繳制度及退休所
+ 得保障」公聽會書面報告：https://ppg.ly.gov.tw/ppg/SittingAttac
+ hment/download/2026121678/10182621120080012002.pdf\n勞工退休金提繳
+ 制度及退休所得保障公聽會-財政部書面說明：https://ppg.l
+ y.gov.tw/ppg/SittingAttachment/download/2026121678/11658231218520000003.pd
+ f\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公
+ 告為準。
 END:VEVENT
 END:VCALENDAR
