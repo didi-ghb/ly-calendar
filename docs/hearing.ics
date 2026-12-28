@@ -16,78 +16,8 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026102286-2026-10-28@ly-calendar
-DTSTAMP:20261224T111616Z
-DTSTART;TZID=Asia/Taipei:20261028T090000
-DTEND;TZID=Asia/Taipei:20261028T173000
-SUMMARY:內政委員會「都市危險及老舊建築物加速重建條例
- 」及「都市更新條例」修法公聽會
-LOCATION:紅樓202會議室
-DESCRIPTION:召集人：廖先翔委員\n時間：115/10/28 09:00-17:30\n\n
- 會議事由：\n立法院第11屆第6會期內政委員會「都市危險
- 及老舊建築物加速重建條例」及「都市更新條例」修法
- 公聽會\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102286/det
- ails?meetingDate=115/10/28\n會議影片：https://ivod.ly.gov.tw/Demand/M
- eetvod?Meet=00485916560181394908\n公報紀錄：https://ppg.ly.gov.tw/ppg
- /SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_11582
- 02_00002.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/communi
- que1\\work\\115\\82\\LCIDC01_1158202_00003.doc\n【定稿】1151028都更
- 及危老公聽會書面報告V1：https://ppg.ly.gov.tw/ppg/SittingAttach
- ment/download/2026102286/43271123012920465002.pdf\n【財政部】1151028
- 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
- 2286/57029240371468122003.pdf\n1151028都更條例公聽會（國家住都
- 中心出席意見)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download
- /2026102286/00293062019726011002.pdf\n1151028法務部書面報告-內政
- 委員會公聽會：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026102286/0222805602500117002.pdf\n\n資料來源：LYAPI（OpenFun），
- CC-BY-4.0；以立法院官方公告為準。
-END:VEVENT
-BEGIN:VEVENT
-UID:2026102295-2026-10-28@ly-calendar
-DTSTAMP:20261224T111616Z
-DTSTART;TZID=Asia/Taipei:20261028T090000
-DTEND;TZID=Asia/Taipei:20261028T173000
-SUMMARY:教育及文化委員會公聽會
-LOCATION:群賢樓101會議室
-DESCRIPTION:召集人：陳培瑜委員\n時間：115/10/28 09:00-17:30\n\n
- 會議事由：\n「國民體育法修法」公聽會\n\n詳細頁：https
- ://ppg.ly.gov.tw/ppg/sittings/2026102295/details?meetingDate=115/10/28\n
- 會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0060073923586859
- 7108\n公報紀錄：https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/downl
- oad/communique1/final/pdf/115/81/LCIDC01_1158102_00001.pdf\n公報紀錄DO
- C：https://ppg.ly.gov.tw/ppg/download/communique1\\work\\115\\81\\LCIDC01
- _1158102_00002.doc\n開會通知單：https://ppg.ly.gov.tw/ppg/SittingAtt
- achment/download/2026102295/PPGB60500_2300_21096_1151022_0001.pdf\n公聽
- 會提綱：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610229
- 5/PPGB60500_2300_21096_1151022_0002.pdf\n附件_國民體育法關係文
- 書(公聽會)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026
- 102295/PPGB60500_2300_21096_1151022_0003.pdf\n數位發展部書面資料-
- 「國民體育法修法」公聽會：https://ppg.ly.gov.tw/ppg/SittingAt
- tachment/download/2026102295/32006210110927004002.pdf\n1151028個資會籌
- 備處-「國民體育法修法」公聽會：https://ppg.ly.gov.tw/ppg/Si
- ttingAttachment/download/2026102295/0128660120027701002.pdf\n「國民體
- 育法修法」公聽會書面資料-原民會：https://ppg.ly.gov.tw/ppg
- /SittingAttachment/download/2026102295/15006177027280012002.pdf\n1151028
- 國民體育法公聽會_教育部書面報告：https://ppg.ly.gov.tw/ppg
- /SittingAttachment/download/2026102295/02607071161082302002.pdf\n1151028
- 財政部書面資料_國民體育法修正公聽會：https://ppg.ly.gov.
- tw/ppg/SittingAttachment/download/2026102295/12900058167208002002.pdf\n「
- 國民體育法修法」-文化部書面報告：https://ppg.ly.gov.tw/ppg
- /SittingAttachment/download/2026102295/73000501926610220003.pdf\n立法院
- 第11屆第6會期教文會國民體育法修法公聽會-經濟部書面
- 報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102295/2
- 1770001607009202004.pdf\n1151028 法務部書面報告-國民體育法修
- 法公聽會：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
- 2295/22136400026170020002.pdf\n1151028-「國民體育法修法公聽會
- 」-內政部書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/do
- wnload/2026102295/37206168802035427002.pdf\n「國民體育法修法」公
- 聽會報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202610
- 2295/PPGB60500_2300_21096_1151104_0013.pdf\n\n資料來源：LYAPI（OpenF
- un），CC-BY-4.0；以立法院官方公告為準。
-END:VEVENT
-BEGIN:VEVENT
 UID:2026102285-2026-10-29@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261029T090000
 DTEND;TZID=Asia/Taipei:20261029T173000
 SUMMARY:司法及法制委員會公聽會
@@ -120,7 +50,7 @@ DESCRIPTION:召集人：張雅琳委員\n時間：115/10/29 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102709-2026-10-29@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261029T100000
 DTEND;TZID=Asia/Taipei:20261029T120000
 SUMMARY:第11屆修憲委員會公聽會（第6場）
@@ -140,7 +70,7 @@ DESCRIPTION:召集人：莊瑞雄委員\n時間：115/10/29 10:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102815-2026-11-02@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261102T140000
 DTEND;TZID=Asia/Taipei:20261102T173000
 SUMMARY:經濟委員會
@@ -153,7 +83,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/02 14:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120178-2026-12-03@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261203T100000
 DTEND;TZID=Asia/Taipei:20261203T120000
 SUMMARY:第11屆修憲委員會公聽會（第7場）
@@ -169,7 +99,7 @@ DESCRIPTION:召集人：莊瑞雄委員\n時間：115/12/03 10:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120310-2026-12-09@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:內政委員會「新住民公共服務平權：長照資格與公
@@ -204,7 +134,7 @@ DESCRIPTION:召集人：廖先翔【張智倫代理】委員\n時間：115/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120922-2026-12-14@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T130000
 SUMMARY:社會福利及衛生環境委員會公聽會
@@ -232,7 +162,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/14 09:00-13:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121034-2026-12-14@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:經濟委員會
@@ -245,7 +175,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120720-2026-12-17@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T120000
 SUMMARY:財政委員會第1次公聽會
@@ -258,7 +188,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/12/17 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121678-2026-12-21@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261221T090000
 DTEND;TZID=Asia/Taipei:20261221T130000
 SUMMARY:社會福利及衛生環境委員會舉行「勞工退休金提繳
@@ -286,7 +216,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/12/21 09:00-13:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122211-2026-12-28@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261228T090000
 DTEND;TZID=Asia/Taipei:20261228T173000
 SUMMARY:司法及法制委員會公聽會
@@ -295,12 +225,24 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/28 09:00-17:30\n\n
  會議事由：\n「少年事件處理法部分條文修正草案」公聽
  會\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026122211/details?m
  eetingDate=115/12/28\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod
- ?Meet=00541201505870897415\n\n資料來源：LYAPI（OpenFun），CC-BY-4.
- 0；以立法院官方公告為準。
+ ?Meet=00541201505870897415\n1151228司法及法制公聽會書面報告(
+ 內政部)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/20261222
+ 11/02062223100641810002.pdf\n1151223少年事件處理法公聽會-教育
+ 部報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202612221
+ 1/26210014621825010003.pdf\n1151228司法委員會-法務部書面報告
+ ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026122211/2409062
+ 2200002319002.pdf\n1151228立法院司法及法制委員會公聽會-司
+ 法院書面報告(核定版)：https://ppg.ly.gov.tw/ppg/SittingAttachmen
+ t/download/2026122211/58610602180522002002.pdf\n1151228司法-少年事件
+ 處理法部分條文修正草案公聽會(衛福部)：https://ppg.ly.gov
+ .tw/ppg/SittingAttachment/download/2026122211/60012022280839070002.pdf\n11
+ 51228司法委員會勞動部書面報告：https://ppg.ly.gov.tw/ppg/Sitt
+ ingAttachment/download/2026122211/48020221220006891003.pdf\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122434-2026-12-28@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261228T090000
 DTEND;TZID=Asia/Taipei:20261228T120000
 SUMMARY:經濟委員會
@@ -313,7 +255,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/28 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122333-2026-12-30@ly-calendar
-DTSTAMP:20261224T111616Z
+DTSTAMP:20261228T014255Z
 DTSTART;TZID=Asia/Taipei:20261230T090000
 DTEND;TZID=Asia/Taipei:20261230T173000
 SUMMARY:內政委員會「災害防救法」修法公聽會
