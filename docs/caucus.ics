@@ -17,7 +17,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026110243-2026-11-05@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261105T140000
 DTEND;TZID=Asia/Taipei:20261105T150000
 SUMMARY:朝野黨團協商：一、（一）本院台灣民眾黨黨團擬
@@ -41,7 +41,7 @@ DESCRIPTION:召集人：洪毓祥委員\n時間：115/11/05 14:00-15:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110345-2026-11-06@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261106T123000
 DTEND;TZID=Asia/Taipei:20261106T133000
 SUMMARY:朝野黨團協商：(一)本院台灣民眾黨黨團擬具「產
@@ -60,7 +60,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/06 12:30-13:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110686-2026-11-09@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261109T090000
 DTEND;TZID=Asia/Taipei:20261109T113000
 SUMMARY:朝野黨團協商：一、本院教育及文化委員會報告併
@@ -114,7 +114,7 @@ DESCRIPTION:召集人：羅廷瑋委員\n時間：115/11/09 09:00-11:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110991-2026-11-10@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261110T140000
 DTEND;TZID=Asia/Taipei:20261110T150000
 SUMMARY:朝野黨團協商：一、本院台灣民眾黨黨團擬具「空
@@ -136,7 +136,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/11/10 14:00-15:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110996-2026-11-11@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261111T123000
 DTEND;TZID=Asia/Taipei:20261111T133000
 SUMMARY:朝野黨團協商：一、本院社會福利及衛生環境委員
@@ -190,7 +190,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/11/11 12:30-13:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110995-2026-11-11@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261111T140000
 DTEND;TZID=Asia/Taipei:20261111T160000
 SUMMARY:朝野黨團協商：一、本院社會福利及衛生環境委員
@@ -214,7 +214,7 @@ DESCRIPTION:召集人：林月琴委員\n時間：115/11/11 14:00-16:00接
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111216-2026-11-13@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261113T090000
 DTEND;TZID=Asia/Taipei:20261113T090000
 SUMMARY:黨團協商：一、研商「國民年金法部分條文修正草
@@ -236,7 +236,7 @@ DESCRIPTION:召集人：韓院長國瑜\n時間：115/11/13 09:00\n\n會議
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111630-2026-11-17@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261117T120000
 DTEND;TZID=Asia/Taipei:20261117T130000
 SUMMARY:朝野黨團協商：國民黨黨團擬具「全民共享經濟成
@@ -255,7 +255,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/17 12:00-13:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111740-2026-11-19@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261119T143000
 DTEND;TZID=Asia/Taipei:20261119T143000
 SUMMARY:黨團協商：研商 「115年度中央政府總預算追加預算
@@ -273,7 +273,7 @@ DESCRIPTION:召集人：韓院長國瑜\n時間：115/11/19 14:30\n\n會議
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111843-2026-11-20@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261120T090000
 DTEND;TZID=Asia/Taipei:20261120T090000
 SUMMARY:黨團協商：一、研商「學校供餐法草案」等案。
@@ -292,7 +292,7 @@ DESCRIPTION:召集人：韓院長國瑜\n時間：115/11/20 09:00\n\n會議
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120280-2026-12-07@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261207T133000
 DTEND;TZID=Asia/Taipei:20261207T143000
 SUMMARY:朝野黨團協商：一、協商(一)本院內政委員會報告
@@ -338,13 +338,14 @@ DESCRIPTION:召集人：廖先翔委員\n時間：115/12/07 13:30-14:30\n\n
  八)委員羅廷瑋等16人擬具「公職人員選舉罷免法第十四
  條條文修正草案」案。(九)委員翁\n\n詳細頁：https://ppg.ly
  .gov.tw/ppg/sittings/2026120280/details?meetingDate=115/12/07\n會議影
- 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00081431197403065000\n\n
- 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
- 為準。
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00081431197403065000\n公
+ 報紀錄：https://ppg.ly.gov.tw/ppg/SittingCappInfo/download/communique1
+ \\final\\pdf\\115\\95\\LCIDC01_1159503_00003.pdf\n\n資料來源：LYAPI
+ （OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120282-2026-12-08@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261208T140000
 DTEND;TZID=Asia/Taipei:20261208T143000
 SUMMARY:朝野黨團協商：本院台灣民眾黨黨團擬具「預算法
@@ -356,12 +357,17 @@ DESCRIPTION:召集人：洪毓祥委員\n時間：115/12/08 14:00-14:30\n\n
  條之一及第一百條條文修正草案」，請審議案。\n\n詳細
  頁：https://ppg.ly.gov.tw/ppg/sittings/2026120282/details?meetingDate=11
  5/12/08\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0063057
- 9301494859281\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法
- 院官方公告為準。
+ 9301494859281\n公報紀錄1：https://ppg.ly.gov.tw/ppg/SittingCappInfo/d
+ ownload/communique1\\final\\pdf\\115\\95\\LCIDC01_1159503_00004.pdf\n公
+ 報紀錄2：https://ppg.ly.gov.tw/ppg/SittingCappInfo/download/communique
+ 1\\final\\pdf\\115\\95\\LCIDC01_1159503_00005.pdf\n公報紀錄3：https:/
+ /ppg.ly.gov.tw/ppg/SittingCappInfo/download/communique1\\final\\pdf\\115\\
+ 95\\LCIDC01_1159503_00006.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY
+ -4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120284-2026-12-08@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261208T143000
 DTEND;TZID=Asia/Taipei:20261208T150000
 SUMMARY:朝野黨團協商：本院台灣民眾黨黨團，提案要求行
@@ -376,12 +382,17 @@ DESCRIPTION:召集人：洪毓祥委員\n時間：115/12/08 14:30-15:00\n\n
  ，悖離社會公義與公共利益，是否有當？請公決案。\n\n
  詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026120284/details?meetingD
  ate=115/12/08\n會議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0
- 0878156831333707115\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以
- 立法院官方公告為準。
+ 0878156831333707115\n公報紀錄1：https://ppg.ly.gov.tw/ppg/SittingCapp
+ Info/download/communique1\\final\\pdf\\115\\95\\LCIDC01_1159503_00004.pdf\
+ n公報紀錄2：https://ppg.ly.gov.tw/ppg/SittingCappInfo/download/commun
+ ique1\\final\\pdf\\115\\95\\LCIDC01_1159503_00005.pdf\n公報紀錄3：htt
+ ps://ppg.ly.gov.tw/ppg/SittingCappInfo/download/communique1\\final\\pdf\\1
+ 15\\95\\LCIDC01_1159503_00006.pdf\n\n資料來源：LYAPI（OpenFun），C
+ C-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120286-2026-12-08@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261208T150000
 DTEND;TZID=Asia/Taipei:20261208T160000
 SUMMARY:朝野黨團協商：本院台灣民眾黨黨團擬具「法院組
@@ -391,13 +402,18 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/08 15:00-16:00\n\n
  會議事由：\n本院台灣民眾黨黨團擬具「法院組織法第九
  十條條文修正草案」，請審議案。\n\n詳細頁：https://ppg.l
  y.gov.tw/ppg/sittings/2026120286/details?meetingDate=115/12/08\n會議影
- 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00497843851192924215\n\n
- 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
- 為準。
+ 片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=00497843851192924215\n公
+ 報紀錄1：https://ppg.ly.gov.tw/ppg/SittingCappInfo/download/communique
+ 1\\final\\pdf\\115\\95\\LCIDC01_1159503_00004.pdf\n公報紀錄2：https:/
+ /ppg.ly.gov.tw/ppg/SittingCappInfo/download/communique1\\final\\pdf\\115\\
+ 95\\LCIDC01_1159503_00005.pdf\n公報紀錄3：https://ppg.ly.gov.tw/ppg/S
+ ittingCappInfo/download/communique1\\final\\pdf\\115\\95\\LCIDC01_1159503_
+ 00006.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院
+ 官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121465-2026-12-17@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261217T134500
 DTEND;TZID=Asia/Taipei:20261217T134500
 SUMMARY:黨團協商：研商「中華民國115年度中央政府總預算
@@ -414,7 +430,7 @@ DESCRIPTION:召集人：韓院長國瑜\n時間：115/12/17 13:45\n\n會議
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121785-2026-12-18@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261218T113000
 DTEND;TZID=Asia/Taipei:20261218T150000
 SUMMARY:朝野黨團協商：一、本院社會福利及衛生環境委員
@@ -450,7 +466,7 @@ DESCRIPTION:召集人：劉建國委員\n時間：115/12/18 11:30-15:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121804-2026-12-18@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261218T114500
 DTEND;TZID=Asia/Taipei:20261218T114500
 SUMMARY:黨團協商：議案協商
@@ -465,7 +481,7 @@ DESCRIPTION:召集人：韓院長國瑜\n時間：115/12/18 11:45\n\n會議
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122106-2026-12-22@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261222T150000
 DTEND;TZID=Asia/Taipei:20261222T170000
 SUMMARY:朝野黨團協商：協商主題一：
@@ -484,7 +500,7 @@ DESCRIPTION:召集人：莊瑞雄委員\n時間：115/12/22 15:00-17:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122214-2026-12-24@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261224T150000
 DTEND;TZID=Asia/Taipei:20261224T160000
 SUMMARY:朝野黨團協商：本院台灣民眾黨黨團 ，建請院會作
@@ -504,7 +520,7 @@ DESCRIPTION:召集人：陳清龍委員\n時間：115/12/24 15:00-16:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122443-2026-12-29@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T111422Z
 DTSTART;TZID=Asia/Taipei:20261229T150000
 DTEND;TZID=Asia/Taipei:20261229T170000
 SUMMARY:朝野黨團協商：協商主題一：
