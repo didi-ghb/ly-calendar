@@ -16,61 +16,8 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026102285-2026-10-29@ly-calendar
-DTSTAMP:20261228T014255Z
-DTSTART;TZID=Asia/Taipei:20261029T090000
-DTEND;TZID=Asia/Taipei:20261029T173000
-SUMMARY:司法及法制委員會公聽會
-LOCATION:紅樓302會議室
-DESCRIPTION:召集人：張雅琳委員\n時間：115/10/29 09:00-17:30\n\n
- 會議事由：\n「民法親屬編裁判離婚制度及離婚後權益保
- 障」公聽會\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20261022
- 85/details?meetingDate=115/10/29\n會議影片：https://ivod.ly.gov.tw/De
- mand/Meetvod?Meet=00268094974320995027\n公報紀錄：https://ppg.ly.gov.
- tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01
- _1158202_00003.pdf\n公報紀錄DOC：https://ppg.ly.gov.tw/ppg/download/c
- ommunique1\\work\\115\\82\\LCIDC01_1158202_00004.doc\n「民法親屬編
- 裁判離婚制度及離婚後權益保障」公聽會報告：https://ppg
- .ly.gov.tw/ppg/SittingAttachment/download/2026102285/PPGB60500_4300_21040_
- 1151106_0007.pdf\n銓敘部書面資料，民法親屬編裁判離婚制
- 度及離婚後權益保障」公聽會：https://ppg.ly.gov.tw/ppg/Sittin
- gAttachment/download/2026102285/87201060220110016002.pdf\n1151029公聽會
- _司法院報告（民法親屬編）：https://ppg.ly.gov.tw/ppg/SittingA
- ttachment/download/2026102285/02200001680182612003.pdf\n1151029司法及
- 法制委員會公聽會書面報告(內政部)：https://ppg.ly.gov.tw/pp
- g/SittingAttachment/download/2026102285/1202801268302020002.pdf\n1151029
- 法務部書面報告-司法委員會公聽會：https://ppg.ly.gov.tw/ppg
- /SittingAttachment/download/2026102285/69240010019202058002.pdf\n1151029
- 司法-民法親屬編裁判離婚制度公聽會書面報告(衛福部)
- ：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102285/2050218
- 1406021012003.pdf\n1029司法及法制委員會_財政部書面報告：ht
- tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026102285/091006102226
- 71800002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法
- 院官方公告為準。
-END:VEVENT
-BEGIN:VEVENT
-UID:2026102709-2026-10-29@ly-calendar
-DTSTAMP:20261228T014255Z
-DTSTART;TZID=Asia/Taipei:20261029T100000
-DTEND;TZID=Asia/Taipei:20261029T120000
-SUMMARY:第11屆修憲委員會公聽會（第6場）
-LOCATION:紅樓201會議室
-DESCRIPTION:召集人：莊瑞雄委員\n時間：115/10/29 10:00-12:00\n\n
- 會議事由：\n討論提綱\n一、先檢討修憲門檻，再討論憲
- 政改革？論兩階段修憲之可行性？\n二、如何建構總統、
- 行政、立法間互動與僵局之解決機制？\n三、人民連署提
- 出憲法修正案之可行性？人民連署提議罷免總統、副總
- 統之可行性？\n四、將考試、監察兩院職權併入行政院與
- 立法院之可行性？應有何配套措施？\n五、憲法是否應納
- 入新世代人權保障清單，以符合當代人權保障水準？國
- 家人權委員會之未來歸屬？如何強化憲法人權保障機制
- ？\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/2026102709/details?m
- eetingDate=115/10/29\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；
- 以立法院官方公告為準。
-END:VEVENT
-BEGIN:VEVENT
 UID:2026102815-2026-11-02@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T022326Z
 DTSTART;TZID=Asia/Taipei:20261102T140000
 DTEND;TZID=Asia/Taipei:20261102T173000
 SUMMARY:經濟委員會
@@ -83,7 +30,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/02 14:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120178-2026-12-03@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T022326Z
 DTSTART;TZID=Asia/Taipei:20261203T100000
 DTEND;TZID=Asia/Taipei:20261203T120000
 SUMMARY:第11屆修憲委員會公聽會（第7場）
@@ -99,7 +46,7 @@ DESCRIPTION:召集人：莊瑞雄委員\n時間：115/12/03 10:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120310-2026-12-09@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T022326Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:內政委員會「新住民公共服務平權：長照資格與公
@@ -134,7 +81,7 @@ DESCRIPTION:召集人：廖先翔【張智倫代理】委員\n時間：115/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120922-2026-12-14@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T022326Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T130000
 SUMMARY:社會福利及衛生環境委員會公聽會
@@ -162,7 +109,7 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/14 09:00-13:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121034-2026-12-14@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T022326Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:經濟委員會
@@ -175,7 +122,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120720-2026-12-17@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T022326Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T120000
 SUMMARY:財政委員會第1次公聽會
@@ -188,7 +135,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/12/17 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121678-2026-12-21@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T022326Z
 DTSTART;TZID=Asia/Taipei:20261221T090000
 DTEND;TZID=Asia/Taipei:20261221T130000
 SUMMARY:社會福利及衛生環境委員會舉行「勞工退休金提繳
@@ -216,7 +163,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/12/21 09:00-13:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122211-2026-12-28@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T022326Z
 DTSTART;TZID=Asia/Taipei:20261228T090000
 DTEND;TZID=Asia/Taipei:20261228T173000
 SUMMARY:司法及法制委員會公聽會
@@ -242,7 +189,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/28 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122434-2026-12-28@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T022326Z
 DTSTART;TZID=Asia/Taipei:20261228T090000
 DTEND;TZID=Asia/Taipei:20261228T120000
 SUMMARY:經濟委員會
@@ -255,7 +202,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/28 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122333-2026-12-30@ly-calendar
-DTSTAMP:20261228T014255Z
+DTSTAMP:20261229T022326Z
 DTSTART;TZID=Asia/Taipei:20261230T090000
 DTEND;TZID=Asia/Taipei:20261230T173000
 SUMMARY:內政委員會「災害防救法」修法公聽會
