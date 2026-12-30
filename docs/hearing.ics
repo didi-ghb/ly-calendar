@@ -17,7 +17,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026102815-2026-11-02@ly-calendar
-DTSTAMP:20261230T013436Z
+DTSTAMP:20261230T110805Z
 DTSTART;TZID=Asia/Taipei:20261102T140000
 DTEND;TZID=Asia/Taipei:20261102T173000
 SUMMARY:經濟委員會
@@ -30,7 +30,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/11/02 14:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120178-2026-12-03@ly-calendar
-DTSTAMP:20261230T013436Z
+DTSTAMP:20261230T110805Z
 DTSTART;TZID=Asia/Taipei:20261203T100000
 DTEND;TZID=Asia/Taipei:20261203T120000
 SUMMARY:第11屆修憲委員會公聽會（第7場）
@@ -46,7 +46,7 @@ DESCRIPTION:召集人：莊瑞雄委員\n時間：115/12/03 10:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120310-2026-12-09@ly-calendar
-DTSTAMP:20261230T013436Z
+DTSTAMP:20261230T110805Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:內政委員會「新住民公共服務平權：長照資格與公
@@ -85,7 +85,7 @@ DESCRIPTION:召集人：廖先翔【張智倫代理】委員\n時間：115/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120922-2026-12-14@ly-calendar
-DTSTAMP:20261230T013436Z
+DTSTAMP:20261230T110805Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T130000
 SUMMARY:社會福利及衛生環境委員會公聽會
@@ -108,12 +108,14 @@ DESCRIPTION:召集人：王正旭委員\n時間：115/12/14 09:00-13:00\n\n
  報告(衛福部)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
  026120922/26100052410611227003.pdf\n1151214「社會救助法修法方向
  」公聽會 勞動部書面報告：https://ppg.ly.gov.tw/ppg/SittingAtta
- chment/download/2026120922/56020280201101214002.pdf\n\n資料來源：LYAP
- I（OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ chment/download/2026120922/56020280201101214002.pdf\n「社會救助法修
+ 法方向」公聽會報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/
+ download/2026120922/PPGB60500_4500_20688_1151230_0008.pdf\n\n資料來源
+ ：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121034-2026-12-14@ly-calendar
-DTSTAMP:20261230T013436Z
+DTSTAMP:20261230T110805Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:經濟委員會
@@ -126,7 +128,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/14 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120720-2026-12-17@ly-calendar
-DTSTAMP:20261230T013436Z
+DTSTAMP:20261230T110805Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T120000
 SUMMARY:財政委員會第1次公聽會
@@ -139,7 +141,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/12/17 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121678-2026-12-21@ly-calendar
-DTSTAMP:20261230T013436Z
+DTSTAMP:20261230T110805Z
 DTSTART;TZID=Asia/Taipei:20261221T090000
 DTEND;TZID=Asia/Taipei:20261221T130000
 SUMMARY:社會福利及衛生環境委員會舉行「勞工退休金提繳
@@ -167,7 +169,7 @@ DESCRIPTION:召集人：陳菁徽委員\n時間：115/12/21 09:00-13:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122211-2026-12-28@ly-calendar
-DTSTAMP:20261230T013436Z
+DTSTAMP:20261230T110805Z
 DTSTART;TZID=Asia/Taipei:20261228T090000
 DTEND;TZID=Asia/Taipei:20261228T173000
 SUMMARY:司法及法制委員會公聽會
@@ -193,7 +195,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/28 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122434-2026-12-28@ly-calendar
-DTSTAMP:20261230T013436Z
+DTSTAMP:20261230T110805Z
 DTSTART;TZID=Asia/Taipei:20261228T090000
 DTEND;TZID=Asia/Taipei:20261228T120000
 SUMMARY:經濟委員會
@@ -206,7 +208,7 @@ DESCRIPTION:召集人：鍾佳濱委員\n時間：115/12/28 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122333-2026-12-30@ly-calendar
-DTSTAMP:20261230T013436Z
+DTSTAMP:20261230T110805Z
 DTSTART;TZID=Asia/Taipei:20261230T090000
 DTEND;TZID=Asia/Taipei:20261230T173000
 SUMMARY:內政委員會「災害防救法」修法公聽會
@@ -217,20 +219,18 @@ DESCRIPTION:召集人：李柏毅委員\n時間：115/12/30 09:00-17:30\n\n
  26122333/details?meetingDate=115/12/30\n會議影片：https://ivod.ly.gov
  .tw/Demand/Meetvod?Meet=00081185995894764238\n1151230災害防救法修法
  公聽會書面報告_內政部：https://ppg.ly.gov.tw/ppg/SittingAttachm
- ent/download/2026122333/PPGB60500_4000_20706_1151230_0005.pdf\n1151230內
- 政委員會-災害防救法修法公聽會_書面報告(衛福部)：http
- s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026122333/PPGB60500_4000
- _20959_1151230_0006.pdf\n行政院人事行政總處災害防救法修法
- 公聽會書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/downlo
- ad/2026122333/20802021168022020002.pdf\n1151230內政委員會-法務部
- 書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/202612
- 2333/60100426022091362002.pdf\n「災害防救法」修法公聽會書面
- 報告(原民會)：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2
- 026122333/85002626020100192002.pdf\n農業部書面報告1151230內委會-
- 災防法公聽會：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/
- 2026122333/80260020701235921002.pdf\n1151230內政-災害防救法修法
- 公聽會_書面報告(衛福部)：https://ppg.ly.gov.tw/ppg/SittingAttac
- hment/download/2026122333/00310200632136920002.pdf\n\n資料來源：LYAPI
- （OpenFun），CC-BY-4.0；以立法院官方公告為準。
+ ent/download/2026122333/PPGB60500_4000_20706_1151230_0005.pdf\n行政院
+ 人事行政總處災害防救法修法公聽會書面報告：https://ppg
+ .ly.gov.tw/ppg/SittingAttachment/download/2026122333/20802021168022020002.
+ pdf\n1151230內政委員會-法務部書面報告：https://ppg.ly.gov.tw/
+ ppg/SittingAttachment/download/2026122333/60100426022091362002.pdf\n「災
+ 害防救法」修法公聽會書面報告(原民會)：https://ppg.ly.gov
+ .tw/ppg/SittingAttachment/download/2026122333/85002626020100192002.pdf\n
+ 農業部書面報告1151230內委會-災防法公聽會：https://ppg.ly.
+ gov.tw/ppg/SittingAttachment/download/2026122333/80260020701235921002.pdf\
+ n1151230內政-災害防救法修法公聽會_書面報告(衛福部)：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026122333/003102006321
+ 36920002.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法
+ 院官方公告為準。
 END:VEVENT
 END:VCALENDAR
