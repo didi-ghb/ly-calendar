@@ -17,7 +17,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026103027-2026-11-02@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261102T090000
 DTEND;TZID=Asia/Taipei:20261102T173000
 SUMMARY:教育及文化委員會第6次全體委員會議
@@ -61,7 +61,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/02 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102917-2026-11-04@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
@@ -119,7 +119,7 @@ DESCRIPTION:召集人：賴惠員委員\n時間：115/11/04 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103033-2026-11-04@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261104T090000
 DTEND;TZID=Asia/Taipei:20261104T173000
 SUMMARY:★教育及文化委員會第7次全體委員會議
@@ -167,7 +167,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/04 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026102918-2026-11-05@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:財政、內政、外交及國防、經濟、教育及文化、交
@@ -202,7 +202,7 @@ DESCRIPTION:召集人：林德福委員\n時間：115/11/05 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026103028-2026-11-05@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261105T090000
 DTEND;TZID=Asia/Taipei:20261105T173000
 SUMMARY:教育及文化委員會第8次全體委員會議
@@ -287,7 +287,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/05 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110562-2026-11-11@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261111T090000
 DTEND;TZID=Asia/Taipei:20261111T173000
 SUMMARY:教育及文化委員會第9次全體委員會議
@@ -348,7 +348,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/11/11 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026110563-2026-11-12@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261112T090000
 DTEND;TZID=Asia/Taipei:20261112T173000
 SUMMARY:教育及文化委員會第9次全體委員會議
@@ -390,7 +390,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/11/12 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111220-2026-11-16@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261116T090000
 DTEND;TZID=Asia/Taipei:20261116T173000
 SUMMARY:教育及文化委員會第10次全體委員會議
@@ -435,7 +435,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026111222-2026-11-18@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261118T090000
 DTEND;TZID=Asia/Taipei:20261118T173000
 SUMMARY:教育及文化委員會第10次全體委員會議
@@ -465,7 +465,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/11/18 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120288-2026-12-07@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261207T090000
 DTEND;TZID=Asia/Taipei:20261207T120000
 SUMMARY:教育及文化委員會第11次全體委員會議
@@ -495,7 +495,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/07 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120289-2026-12-07@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261207T140000
 DTEND;TZID=Asia/Taipei:20261207T173000
 SUMMARY:教育及文化委員會第11次全體委員會議
@@ -540,7 +540,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/07 14:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120290-2026-12-09@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261209T090000
 DTEND;TZID=Asia/Taipei:20261209T173000
 SUMMARY:教育及文化委員會第12次全體委員會議
@@ -566,7 +566,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/09 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026120291-2026-12-10@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261210T090000
 DTEND;TZID=Asia/Taipei:20261210T173000
 SUMMARY:教育及文化委員會第12次全體委員會議
@@ -592,7 +592,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/10 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121145-2026-12-14@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261214T090000
 DTEND;TZID=Asia/Taipei:20261214T173000
 SUMMARY:教育及文化委員會第13次全體委員會議
@@ -612,12 +612,26 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/12/14 09:00-17:30\n\n
  預算凍結案書面報告(5案)：https://ppg.ly.gov.tw/ppg/SittingAttac
  hment/download/2026121145/01122010692600124002.pdf\n教文11-6-13專題報
  告-國科會書面報告：https://ppg.ly.gov.tw/ppg/SittingAttachment/do
- wnload/2026121145/21000080124212061003.pdf\n\n資料來源：LYAPI（OpenF
- un），CC-BY-4.0；以立法院官方公告為準。
+ wnload/2026121145/21000080124212061003.pdf\n3、郭昱晴委員口頭質
+ 詢_淨零科技方案執行情形：https://ppg.ly.gov.tw/ppg/SittingAtta
+ chment/download/2026121145/60020182231132006002.pdf\n4、蔡春綢委員
+ 口頭質詢_台積電供電需求對接情形：https://ppg.ly.gov.tw/ppg
+ /SittingAttachment/download/2026121145/22131007020891620003.pdf\n5、伍
+ 麗華委員口頭質詢_科學園區參與RE100會員數：https://ppg.ly
+ .gov.tw/ppg/SittingAttachment/download/2026121145/1116002007282231004.pdf\
+ n6、洪孟楷委員口頭質詢_AI基本法國人相關使用指引規劃
+ 情形：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026121145/1
+ 1215000216327210005.pdf\n8、柯志恩委員書面質詢_國內電力供
+ 應與科技產業長期發展：https://ppg.ly.gov.tw/ppg/SittingAttachme
+ nt/download/2026121145/01036022161221201006.pdf\n11、吳沛憶委員書
+ 面質詢_火山地熱實證示範場域相關規劃與目標：https://pp
+ g.ly.gov.tw/ppg/SittingAttachment/download/2026121145/12302122100010362007
+ .pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方
+ 公告為準。
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121041-2026-12-16@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:司法及法制、教育及文化委員會第1次聯席會議
@@ -673,7 +687,7 @@ DESCRIPTION:召集人：陳昭姿委員\n時間：115/12/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121147-2026-12-16@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261216T090000
 DTEND;TZID=Asia/Taipei:20261216T173000
 SUMMARY:★教育及文化委員會第14次全體委員會議
@@ -693,7 +707,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/12/16 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121148-2026-12-17@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261217T090000
 DTEND;TZID=Asia/Taipei:20261217T173000
 SUMMARY:★教育及文化委員會第14次全體委員會議
@@ -719,7 +733,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/12/17 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121571-2026-12-21@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261221T090000
 DTEND;TZID=Asia/Taipei:20261221T120000
 SUMMARY:教育及文化委員會第15次全體委員會議
@@ -741,7 +755,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/21 09:00-12:00\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121572-2026-12-21@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261221T140000
 DTEND;TZID=Asia/Taipei:20261221T173000
 SUMMARY:教育及文化委員會第15次全體委員會議
@@ -761,7 +775,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/21 14:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121573-2026-12-23@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261223T090000
 DTEND;TZID=Asia/Taipei:20261223T173000
 SUMMARY:教育及文化委員會第15次全體委員會議
@@ -787,7 +801,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/23 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026121574-2026-12-24@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261224T090000
 DTEND;TZID=Asia/Taipei:20261224T173000
 SUMMARY:教育及文化委員會第15次全體委員會議
@@ -813,7 +827,7 @@ DESCRIPTION:召集人：陳培瑜委員\n時間：115/12/24 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122316-2026-12-28@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261228T090000
 DTEND;TZID=Asia/Taipei:20261228T173000
 SUMMARY:教育及文化委員會第16次全體委員會議
@@ -840,7 +854,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/12/28 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122322-2026-12-30@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261230T090000
 DTEND;TZID=Asia/Taipei:20261230T173000
 SUMMARY:★教育及文化委員會第17次全體委員會議
@@ -866,7 +880,7 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/12/30 09:00-17:30\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026122323-2026-12-31@ly-calendar
-DTSTAMP:20261231T012949Z
+DTSTAMP:20261231T110918Z
 DTSTART;TZID=Asia/Taipei:20261231T090000
 DTEND;TZID=Asia/Taipei:20261231T173000
 SUMMARY:★教育及文化委員會第17次全體委員會議
@@ -893,5 +907,109 @@ DESCRIPTION:召集人：葉元之委員\n時間：115/12/31 09:00-17:30\n\n
  s://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026122323/30172201020610
  114004.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院
  官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026123060-2027-01-06@ly-calendar
+DTSTAMP:20261231T110918Z
+DTSTART;TZID=Asia/Taipei:20270106T090000
+DTEND;TZID=Asia/Taipei:20270106T173000
+SUMMARY:教育及文化委員會第18次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳培瑜委員\n時間：116/01/06 09:00-17:30\n\n
+ 會議事由：\n一、	繼續審查\n(一)	委員范雲等16人擬具「
+ 大學法第七條條文修正草案」案。\n(二)	台灣民眾黨黨團
+ 擬具「大學法第二十五條條文修正草案」案。\n(三)	委員
+ 陳秀寳等22人擬具「大學法第七條條文修正草案」案。\n(
+ 四)	委員廖先翔等18人擬具「大學法第二十六條條文修正
+ 草案」案。\n(五)	委員柯志恩等21人擬具「大學法第七條
+ 條文修正草案」案。\n(六)	台灣民眾黨黨團擬具「大學法
+ 部分條文修正草案」案。\n(七)	委員翁曉玲等16人擬具「
+ 大學法第七條條文修正草案」案。\n(八)	委員伍麗華Saidha
+ i‧Tahovecahe等19人擬具「大學法第七條條文修正草案」案
+ 。\n(九)	委員范雲等16人擬具「大學法部分條文修正草案
+ 」案。\n(十)	委員林月琴等17人擬具「大學法第九條及第
+ 十五條條文修正草案」案。\n(十一)	委員林宜瑾等21人擬
+ 具「大學法部分條文修正草案」案。\n(十二)	委員林倩綺
+ 等23人擬具「大學法第七條及第三十五條條文修正草案」
+ 案。\n(十三)	委員洪孟楷等19人擬具「大學法第七條、第
+ 十六條及第三十五條條文修正草案」案。\n(十四)	委員伍
+ 麗華Saidhai‧Tahovecahe等16人擬具「大學法部分條文修正草
+ 案」案。\n(十五)	委員陳秀寳等19人擬具「大學法部分條
+ 文修正草案」案。\n(十六)	委員張雅琳等17人擬具「大學
+ 法部分條文修正草案」案。\n(十七)	委員吳思瑤等17人擬
+ 具「大學法部分條文修正草案」案。\n(十八)	委員羅美玲
+ 等16人擬具「大學法第二十五條條文修正草案」案。\n(十
+ 九)	委員羅廷瑋等18人擬具「大學法部分條文修正草案」
+ 案。\n二、	審查\n(一)	委員羅智強等18人擬具「大學法部
+ 分條文修正草案」案。\n(二)	委員葉元之等19人擬具「大
+ 學法部分條文修正草案」案。\n(三)	委員陳培瑜等18人擬
+ 具「大學法部分條文修正草案」案。\n(四)	委員林思銘等
+ 21人擬具「大學法第二十六條條文修正草案」案。\n(五)	
+ 委員羅廷瑋等16人擬具「大學法第二十六條條文修正草案
+ 」案。\n【1月6日及1月7日二天一次會】\n\n詳細頁：https:/
+ /ppg.ly.gov.tw/ppg/sittings/2026123060/details?meetingDate=116/01/06\n會
+ 議影片：https://ivod.ly.gov.tw/Demand/Meetvod?Meet=0008387338132610584
+ 1\n11-6-18開會通知單：https://ppg.ly.gov.tw/ppg/SittingAttachment/do
+ wnload/2026123060/PPGB60500_2300_21036_1151231_0001.pdf\n11-6-18議事日
+ 程：https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026123060/PPGB
+ 60500_2300_21036_1151231_0002.pdf\n附件-大學法關係文書(5案)：ht
+ tps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026123060/PPGB60500_23
+ 00_21036_1151231_0003.pdf\n\n資料來源：LYAPI（OpenFun），CC-BY-4.0
+ ；以立法院官方公告為準。
+END:VEVENT
+BEGIN:VEVENT
+UID:2026123062-2027-01-07@ly-calendar
+DTSTAMP:20261231T110918Z
+DTSTART;TZID=Asia/Taipei:20270107T090000
+DTEND;TZID=Asia/Taipei:20270107T173000
+SUMMARY:教育及文化委員會第18次全體委員會議
+LOCATION:群賢樓101會議室
+DESCRIPTION:召集人：陳培瑜委員\n時間：116/01/07 09:00-17:30\n\n
+ 會議事由：\n一、	審查\n(一) 行政院函請審議「國民體育
+ 法修正草案」案。\n(二) 委員范雲等18人擬具「國民體育
+ 法第三十九條條文修正草案」案。\n(三) 委員林宜瑾等30
+ 人擬具「國民體育法第二十三條條文修正草案」案。\n(
+ 四) 委員莊瑞雄等16人擬具「國民體育法第三十條及第三
+ 十三條條文修正草案」案。\n(五) 台灣民眾黨黨團擬具「
+ 國民體育法第十八條及第四十四條條文修正草案」案。\n
+ (六) 委員陳菁徽等16人擬具「國民體育法第二十五條條文
+ 修正草案」案。\n(七) 委員邱志偉等16人擬具「國民體育
+ 法第三十八條及第四十三條條文修正草案」案。\n(八) 委
+ 員陳瑩等17人擬具「國民體育法第三十八條條文修正草案
+ 」案。\n(九) 委員何欣純等23人擬具「國民體育法增訂第
+ 十五條之一、第十七條之一及第十八條之一條文草案」
+ 案。\n(十) 委員林倩綺等23人擬具「國民體育法第六條、
+ 第七條及第九條條文修正草案」案。\n(十一) 委員林倩綺
+ 等22人擬具「國民體育法第十九條條文修正草案」案。\n(
+ 十二) 委員李坤城等23人擬具「國民體育法第三十八條及
+ 第四十三條條文修正草案」案。\n(十三) 委員萬美玲等16
+ 人擬具「國民體育法第七條條文修正草案」案。\n(十四) 
+ 委員萬美玲等16人擬具「國民體育法第二十五條條文修正
+ 草案」案。\n(十五) 	委員萬美玲等17人擬具「國民體育法
+ 增訂第十六條之一條文草案」案。\n(十六) 	委員莊瑞雄
+ 等18人擬具「國民體育法第十條及第四十六條條文修正草
+ 案」案。\n(十七) 	委員林倩綺等19人擬具「國民體育法第
+ 三十八條條文修正草案」案。\n(十八) 	委員林倩綺等24人
+ 擬具「國民體育法第三十八條條文修正草案」案。\n(十
+ 九) 	委員林倩綺等25人擬具「國民體育法第四十三條條文
+ 修正草案」案。\n(二十) 委員莊瑞雄等17人擬具「國民體
+ 育法第六條條文修正草案」案。\n(二十一) 委員羅美玲等
+ 17人擬具「國民體育法第二十五條條文修正草案」案。\n(
+ 二十二) 委員徐欣瑩等18人擬具「國民體育法第十一條、
+ 第十六條之一及第三十八條條文修正草案」案。\n(二十
+ 三) 委員張雅琳等18人擬具「國民體育法第十條之一、第
+ 十條之二及第三十一條條文修正草案」案。\n(二十四) 委
+ 員黃捷等16人擬具「國民體育法第十條之一及第三十九條
+ 條文修正草案」案。\n(二十五) 委員徐欣瑩等24人擬具「
+ 國民體育法部分\n\n詳細頁：https://ppg.ly.gov.tw/ppg/sittings/20
+ 26123062/details?meetingDate=116/01/07\n會議影片：https://ivod.ly.gov
+ .tw/Demand/Meetvod?Meet=00858702028809710326\n11-6-18開會通知單：htt
+ ps://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026123062/PPGB60500_230
+ 0_21036_1151231_0001.pdf\n11-6-18議事日程：https://ppg.ly.gov.tw/ppg/
+ SittingAttachment/download/2026123062/PPGB60500_2300_21036_1151231_0002.pd
+ f\n附件-國體法關係文書(19案)：https://ppg.ly.gov.tw/ppg/Sitting
+ Attachment/download/2026123062/PPGB60500_2300_21036_1151231_0003.pdf\n\n
+ 資料來源：LYAPI（OpenFun），CC-BY-4.0；以立法院官方公告
+ 為準。
 END:VEVENT
 END:VCALENDAR
